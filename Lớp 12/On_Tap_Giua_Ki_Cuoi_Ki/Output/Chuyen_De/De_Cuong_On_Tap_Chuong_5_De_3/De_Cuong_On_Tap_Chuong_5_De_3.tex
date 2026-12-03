@@ -1,0 +1,329 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[Path=C:/Windows/Fonts/,UprightFont=times.ttf,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.7cm,headheight=17pt]{geometry}
+\usepackage{enumitem,array,graphicx,tikz,fancyhdr,needspace,booktabs}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textbf{ĐỀ CƯƠNG ÔN TẬP CHƯƠNG V (ĐỀ 3) -- PHƯƠNG PHÁP TỌA ĐỘ TRONG KHÔNG GIAN}}
+\rhead{\small\textit{Biên soạn: Dương Gia Bảo}}
+\rfoot{\small Trang \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=6pt,topsep=4pt}
+
+% Macro trắc nghiệm 4 phương án (giãn cách 8pt giữa hai hàng theo chuẩn nhánh)
+\newcommand{\bonpa}[4]{\par\nobreak\smallskip\nobreak\noindent
+\begin{tabular}{@{}p{0.48\linewidth}p{0.48\linewidth}@{}}
+\textbf{A.} #1 & \textbf{B.} #2\\[8pt]
+\textbf{C.} #3 & \textbf{D.} #4\end{tabular}}
+
+% Macro khung ô li viết bài làm trực tiếp (5mm x 5mm)
+\newcommand{\khungOli}[1][5.2cm]{%
+  \needspace{2.5cm}%
+  \par\nobreak\vspace{4pt}\noindent
+  \begin{tikzpicture}
+    \pgfmathsetmacro{\gridw}{\linewidth - 1.5pt}
+    \draw[step=0.5cm, line width=0.2pt, gray!32] (0,0) grid (\gridw pt, #1);
+    \draw[line width=0.6pt, gray!60] (0,0) rectangle (\gridw pt, #1);
+    \node[anchor=north east, font=\footnotesize\itshape\color{gray!60}, inner sep=4pt] at (\gridw pt, #1) {Bài làm của học sinh};
+  \end{tikzpicture}
+  \par\vspace{7pt}
+}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+\noindent
+\begin{minipage}[t]{0.36\textwidth}
+    \centering
+    {\fontsize{12}{14}\selectfont\textbf{ĐỀ CƯƠNG ÔN TẬP}}\\[4pt]
+    \textit{Biên soạn: Dương Gia Bảo}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}
+    \setlength{\fboxsep}{5pt}
+    \fbox{\begin{minipage}{0.88\linewidth}
+        \centering
+        {\fontsize{12}{14}\selectfont\textbf{CHƯƠNG V -- ĐỀ 3}}
+    \end{minipage}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.62\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{ĐỀ CƯƠNG ÔN TẬP CHƯƠNG V -- ĐỀ SỐ 3}}\\[3pt]
+    {\fontsize{12}{14}\selectfont\textbf{PHƯƠNG PHÁP TỌA ĐỘ TRONG KHÔNG GIAN}}\\[3pt]
+    {\fontsize{11}{13}\selectfont\textit{(GDPT 2018 -- 20 Trắc nghiệm, 5 Đúng/Sai, 25 Trả lời ngắn)}}
+\end{minipage}
+
+\par\vspace{4pt}
+\hrule height 0.6pt
+\vspace{4pt}
+\noindent\textit{Họ và tên học sinh:}\dotfill\hspace{0.8cm}\textit{Lớp:}\makebox[3.2cm]{\dotfill}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{6pt}
+
+%% ==============================================================
+%% PHẦN I: TRẮC NGHIỆM NHIỀU LỰA CHỌN (20 CÂU)
+%% ==============================================================
+\begin{center}
+    {\fontsize{13}{15}\selectfont\textbf{PHẦN I. CÂU TRẮC NGHIỆM NHIỀU LỰA CHỌN (20 CÂU)}}
+\end{center}
+\textit{Thí sinh trả lời từ Câu 1 đến Câu 20. Mỗi câu hỏi chỉ chọn một phương án.}
+
+\begin{enumerate}
+\item Trong không gian $Oxyz$, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $(P): 4x - y + 2z - 9 = 0$?
+\bonpa{$\vec{n}_1 = (4; 1; 2)$}{$\vec{n}_2 = (4; -1; -9)$}{$\vec{n}_3 = (-4; 1; -2)$}{$\vec{n}_4 = (4; 2; -9)$}
+
+\item Trong không gian $Oxyz$, phương trình mặt phẳng đi qua điểm $M(-1; 2; 0)$ và vuông góc với trục tọa độ $Oy$ là
+\bonpa{$y - 2 = 0$}{$x + 1 = 0$}{$z = 0$}{$x + y - 1 = 0$}
+
+\item Trong không gian $Oxyz$, mặt phẳng đi qua điểm $A(2; -1; 3)$ và nhận cặp vectơ $\vec{a} = (1; 0; -1)$, $\vec{b} = (0; 2; 1)$ làm cặp vectơ chỉ phương có phương trình tổng quát là
+\bonpa{$2x + y + 2z - 9 = 0$}{$2x - y + 2z + 11 = 0$}{$2x - y - 2z + 1 = 0$}{$2x - y + 2z - 11 = 0$}
+
+\item Trong không gian $Oxyz$, khoảng cách từ điểm $M(-2; 1; 4)$ đến mặt phẳng $(P): 2x - y - 2z + 1 = 0$ bằng
+\bonpa{$3$}{$4$}{$2$}{$\dfrac{12}{9}$}
+
+\item Trong không gian $Oxyz$, cho hai mặt phẳng $(P): x - 2y + mz - 3 = 0$ và $(Q): 2x + ny - 4z + 5 = 0$. Hai mặt phẳng $(P)$ và $(Q)$ song song với nhau khi cặp giá trị $(m; n)$ bằng
+\bonpa{$(2; -4)$}{$(-2; 4)$}{$(-2; -4)$}{$(4; -2)$}
+
+\item Trong không gian $Oxyz$, một vectơ chỉ phương của đường thẳng $d: \begin{cases} x = 5 \\ y = 1 - 3t \\ z = -2 + 4t \end{cases}$ ($t \in \mathbb{R}$) là
+\bonpa{$\vec{u}_1 = (5; 1; -2)$}{$\vec{u}_2 = (0; -3; 4)$}{$\vec{u}_3 = (5; -3; 4)$}{$\vec{u}_4 = (1; -3; 4)$}
+
+\item Trong không gian $Oxyz$, phương trình tham số của đường thẳng $d$ đi qua điểm $H(3; -1; 2)$ và vuông góc với mặt phẳng tọa độ $(Oxz)$ là
+\bonpa{$\begin{cases} x = 3 + t \\ y = -1 \\ z = 2 \end{cases}$}{$\begin{cases} x = 3 + t \\ y = -1 \\ z = 2 + t \end{cases}$}{$\begin{cases} x = 3 \\ y = -1 \\ z = 2 + t \end{cases}$}{$\begin{cases} x = 3 \\ y = -1 + t \\ z = 2 \end{cases}$}
+
+\item Trong không gian $Oxyz$, đường thẳng đi qua hai điểm $M(1; -1; 3)$ và $N(3; 1; 1)$ có phương trình chính tắc là
+\bonpa{$\dfrac{x-1}{1} = \dfrac{y+1}{1} = \dfrac{z-3}{-1}$}{$\dfrac{x+1}{1} = \dfrac{y-1}{1} = \dfrac{z+3}{-1}$}{$\dfrac{x-1}{2} = \dfrac{y+1}{2} = \dfrac{z-3}{2}$}{$\dfrac{x-3}{1} = \dfrac{y-1}{-1} = \dfrac{z-1}{1}$}
+
+\item Trong không gian $Oxyz$, cho đường thẳng $d: \dfrac{x-2}{1} = \dfrac{y+1}{-2} = \dfrac{z}{3}$ và mặt phẳng $(P): 2x - 2y - 2z + 1 = 0$. Vị trí tương đối của $d$ và $(P)$ là
+\bonpa{$d$ nằm trong $(P)$}{$d$ cắt và vuông góc với $(P)$}{$d$ song song với $(P)$}{$d$ cắt nhưng không vuông góc với $(P)$}
+
+\item Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $P(-3; 5; 2)$ lên mặt phẳng tọa độ $(Oxz)$ có tọa độ là
+\bonpa{$(0; 5; 0)$}{$(-3; 0; 2)$}{$(-3; 5; 0)$}{$(0; 5; 2)$}
+
+\item Trong không gian $Oxyz$, côsin của góc giữa hai đường thẳng $d_1: \dfrac{x}{1} = \dfrac{y-1}{-1} = \dfrac{z+2}{2}$ và $d_2: \dfrac{x+1}{2} = \dfrac{y}{1} = \dfrac{z-3}{-1}$ bằng
+\bonpa{$\dfrac{1}{2}$}{$\dfrac{5}{6}$}{$\dfrac{\sqrt{6}}{6}$}{$\dfrac{1}{6}$}
+
+\item Trong không gian $Oxyz$, góc giữa hai mặt phẳng $(P): x - \sqrt{2}y + z - 3 = 0$ và $(Q): x + z + 5 = 0$ bằng
+\bonpa{$45^\circ$}{$30^\circ$}{$60^\circ$}{$90^\circ$}
+
+\item Trong không gian $Oxyz$, góc giữa đường thẳng $d: \dfrac{x-1}{1} = \dfrac{y+2}{-\sqrt{3}} = \dfrac{z}{0}$ và mặt phẳng tọa độ $(Oyz)$ bằng
+\bonpa{$60^\circ$}{$30^\circ$}{$45^\circ$}{$90^\circ$}
+
+\item Trong không gian $Oxyz$, sin của góc giữa đường thẳng $d: \dfrac{x+1}{2} = \dfrac{y-2}{-1} = \dfrac{z}{2}$ và mặt phẳng $(P): 2x + y + 2z - 4 = 0$ bằng
+\bonpa{$\dfrac{1}{9}$}{$\dfrac{5}{9}$}{$\dfrac{7}{9}$}{$\dfrac{8}{9}$}
+
+\item Trong không gian $Oxyz$, giá trị của tham số $m$ để đường thẳng $d: \dfrac{x-1}{2} = \dfrac{y}{m} = \dfrac{z+3}{-1}$ song song hoặc nằm trong mặt phẳng $(P): 2x - y + 2z - 3 = 0$ là
+\bonpa{$m = 2$}{$m = -2$}{$m = 1$}{$m = 4$}
+
+\item Trong không gian $Oxyz$, tọa độ tâm $I$ và bán kính $R$ của mặt cầu $(S): (x+3)^2 + (y-1)^2 + (z+2)^2 = 20$ là
+\bonpa{$I(3; -1; 2), R = 2\sqrt{5}$}{$I(-3; 1; -2), R = 20$}{$I(-3; 1; -2), R = 4\sqrt{5}$}{$I(-3; 1; -2), R = 2\sqrt{5}$}
+
+\item Trong không gian $Oxyz$, phương trình mặt cầu nhận đoạn thẳng $AB$ làm đường kính với $A(1; -2; 4)$ và $B(3; 2; 0)$ là
+\bonpa{$(x-2)^2 + y^2 + (z-2)^2 = 3$}{$(x-2)^2 + y^2 + (z-2)^2 = 9$}{$(x+2)^2 + y^2 + (z+2)^2 = 9$}{$(x-2)^2 + y^2 + (z-2)^2 = 36$}
+
+\item Trong không gian $Oxyz$, bán kính $R$ của mặt cầu $(S): x^2 + y^2 + z^2 + 2x - 6y - 4z - 2 = 0$ bằng
+\bonpa{$4$}{$16$}{$\sqrt{12}$}{$\sqrt{14}$}
+
+\item Trong không gian $Oxyz$, phương trình mặt cầu tâm $I(3; -4; 2)$ và tiếp xúc với mặt phẳng tọa độ $(Oyz)$ là
+\bonpa{$(x-3)^2 + (y+4)^2 + (z-2)^2 = 4$}{$(x-3)^2 + (y+4)^2 + (z-2)^2 = 16$}{$(x-3)^2 + (y+4)^2 + (z-2)^2 = 3$}{$(x-3)^2 + (y+4)^2 + (z-2)^2 = 9$}
+
+\item Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), một trạm phát sóng 5G được đặt ở vị trí $I(3; -2; 5)$ với bán kính phủ sóng tối đa là $6\text{ km}$. Vị trí nào dưới đây KHÔNG nằm trong vùng phủ sóng của trạm phát 5G này?
+\bonpa{$A(3; -2; 0)$}{$B(5; 0; 7)$}{$C(-2; 2; 3)$}{$D(6; 1; 5)$}
+\end{enumerate}
+
+\newpage
+%% ==============================================================
+%% PHẦN II: TRẮC NGHIỆM ĐÚNG SAI (5 CÂU)
+%% ==============================================================
+\begin{center}
+    {\fontsize{13}{15}\selectfont\textbf{PHẦN II. CÂU TRẮC NGHIỆM ĐÚNG SAI (5 CÂU)}}
+\end{center}
+\textit{Thí sinh trả lời từ Câu 1 đến Câu 5. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=10pt,topsep=6pt}
+
+\begin{enumerate}
+\needspace{7cm}
+\item Trong không gian $Oxyz$ (đơn vị trên mỗi trục tọa độ là mét), một mái nhà kho có dạng hình lăng trụ đứng $ABC.A'B'C'$ nằm ngang sao cho mặt phẳng đáy $(BCC'B')$ thuộc mặt đất $(Oxy)$, gốc $O$ là trung điểm của đoạn thẳng $BC$, tia $Ox$ trùng với hướng của đoạn $BB'$ dài $10\text{ m}$, chiều rộng của mái là $BC = 6\text{ m}$ và chiều cao đỉnh mái là $OA = 4\text{ m}$, biết tọa độ các đỉnh $A(0; 0; 4)$, $B(0; -3; 0)$, $C(0; 3; 0)$, $A'(10; 0; 4)$, $B'(10; -3; 0)$, $C'(10; 3; 0)$.
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=3pt]
+    \item Trung điểm của đoạn thẳng $A'C$ có tọa độ là $\left(5; \dfrac{3}{2}; 2\right)$.
+    \item Phương trình tổng quát của mặt phẳng mái $(ACC'A')$ là $3y + 4z - 12 = 0$.
+    \item Côsin của góc giữa hai mặt phẳng mái $(ABB'A')$ và $(ACC'A')$ bằng $\dfrac{7}{25}$.
+    \item Khoảng cách từ gốc tọa độ $O(0; 0; 0)$ đến mặt phẳng mái $(ACC'A')$ bằng $2{,}4\text{ m}$.
+\end{enumerate}
+
+\needspace{6.5cm}
+\item Trong không gian $Oxyz$, cho điểm $A(4; 1; 3)$, mặt phẳng $(P): x + 2y - 2z + 9 = 0$ và đường thẳng $d: \dfrac{x-1}{2} = \dfrac{y+2}{-1} = \dfrac{z-1}{2}$.
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=3pt]
+    \item Đường thẳng $d$ vuông góc với mặt phẳng $(P)$.
+    \item Giao điểm $M$ của đường thẳng $d$ và mặt phẳng $(P)$ có tọa độ là $M(3; -3; 3)$.
+    \item Hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(P)$ là điểm $H(3; -1; 5)$.
+    \item Khoảng cách từ điểm $A$ đến mặt phẳng $(P)$ bằng $9$.
+\end{enumerate}
+
+\needspace{6.5cm}
+\item Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 6x + 2y - 4z - 11 = 0$ và mặt phẳng $(Q): 2x - y + 2z + 1 = 0$.
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=3pt]
+    \item Mặt cầu $(S)$ có tâm $I(3; -1; 2)$ và bán kính $R = 5$.
+    \item Điểm $K(0; 3; 2)$ nằm trên mặt cầu $(S)$.
+    \item Mặt phẳng $(Q)$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn có diện tích bằng $16\pi$.
+    \item Mặt phẳng tiếp diện của mặt cầu $(S)$ tại điểm $K(0; 3; 2)$ có phương trình là $3x - 4y + 12 = 0$.
+\end{enumerate}
+
+\needspace{6.5cm}
+\item Trong không gian $Oxyz$, cho hai đường thẳng $d_1: \begin{cases} x = 1 + t \\ y = 2 + 2t \\ z = 1 - 2t \end{cases}$ và $d_2: \begin{cases} x = 2s \\ y = 5 - s \\ z = -1 \end{cases}$ ($t, s \in \mathbb{R}$).
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=3pt]
+    \item Một vectơ chỉ phương của $d_1$ là $\vec{u}_1 = (1; 2; -2)$ và của $d_2$ là $\vec{u}_2 = (2; -1; 0)$.
+    \item Hai đường thẳng $d_1$ và $d_2$ vuông góc với nhau.
+    \item Hai đường thẳng $d_1$ và $d_2$ chéo nhau.
+    \item Mặt phẳng $(P)$ chứa cả hai đường thẳng $d_1$ và $d_2$ có phương trình là $2x + 4y + 5z + 15 = 0$.
+\end{enumerate}
+
+\needspace{6.5cm}
+\item Trong không gian $Oxyz$ (mỗi đơn vị độ dài trên các trục tọa độ tương ứng với $10\text{ km}$), một trạm ra-đa kiểm soát không lưu đặt tại gốc tọa độ $O(0; 0; 0)$ có tầm quét trong phạm vi một khối cầu bán kính $150\text{ km}$. Một máy bay bay thẳng đều với vận tốc không đổi $720\text{ km/h}$ xuất phát từ vị trí $A(-7; 16; 1)$ theo hướng vectơ chỉ phương $\vec{u} = (2; -2; 1)$.
+\begin{enumerate}[label=\alph*),leftmargin=*,itemsep=3pt]
+    \item Phương trình mặt cầu mô tả ranh giới vùng quét ra-đa là $x^2 + y^2 + z^2 = 15$.
+    \item Tại thời điểm xuất phát ở vị trí $A$, máy bay nằm bên ngoài vùng kiểm soát của trạm ra-đa.
+    \item Khoảng cách ngắn nhất từ trạm ra-đa $O$ đến đường bay của máy bay bằng $100\text{ km}$.
+    \item Tổng thời gian máy bay di chuyển trong vùng kiểm soát của trạm ra-đa là $20$ phút.
+\end{enumerate}
+\end{enumerate}
+
+\newpage
+%% ==============================================================
+%% PHẦN III: TRẢ LỜI NGẮN (25 CÂU)
+%% ==============================================================
+\begin{center}
+    {\fontsize{13}{15}\selectfont\textbf{PHẦN III. CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN KÈM Ô LI (25 CÂU)}}
+\end{center}
+\textit{Thí sinh trình bày lời giải và điền đáp số vào khung ô li làm bài tương ứng.}
+
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=6pt,topsep=4pt}
+
+\subsubsection*{Mạch 1. Phương trình mặt phẳng và khoảng cách (Câu 1 -- 6)}
+
+\begin{enumerate}
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, cho ba điểm $A(1; 2; 0)$, $B(2; 0; 1)$ và $C(0; 1; 3)$. Mặt phẳng $(ABC)$ có phương trình tổng quát dạng $Ax + By + Cz - 13 = 0$. Tính giá trị của tổng $A + B + C$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua điểm $M(2; -3; 1)$ và chứa trục tọa độ $Ox$ có phương trình dạng $By + Cz = 0$ với $B = 1$. Tìm giá trị của $C$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua hai điểm $A(2; 1; -1)$, $B(0; 3; 1)$ và song song với trục $Oz$ có phương trình dạng $x + By + D = 0$. Tính giá trị của biểu thức $B + D$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tính khoảng cách giữa hai mặt phẳng song song $(P): 2x - 3y + 6z - 5 = 0$ và $(Q): 4x - 6y + 12z + 32 = 0$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tìm giá trị dương của tham số $m$ để khoảng cách từ điểm $M(1; -2; 3)$ đến mặt phẳng $(P): 2x + y - 2z + m = 0$ bằng $5$.
+\khungOli[5.2cm]
+
+\needspace{7.8cm}
+\item Trong thiết kế một tòa nhà kính gắn hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), một tấm kính phẳng chắn nắng nằm trên mặt phẳng có phương trình $2x + y + 2z - 25 = 0$. Một cảm biến nhiệt được gắn tại vị trí $S(1; 2; 3)$. Tính khoảng cách từ cảm biến $S$ đến bề mặt tấm kính phẳng đó (đơn vị: mét).
+\khungOli[5.2cm]
+
+\subsubsection*{Mạch 2. Phương trình đường thẳng và vị trí tương đối (Câu 7 -- 12)}
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, gọi $M(x_0; y_0; z_0)$ là giao điểm của đường thẳng $d: \begin{cases} x = 2 + 3t \\ y = -1 + t \\ z = 4 - 2t \end{cases}$ và mặt phẳng $(P): x - 2y + z - 6 = 0$. Tính giá trị của $T = x_0 + y_0 + z_0$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, cho điểm $A(4; 3; -4)$ và đường thẳng $d: \dfrac{x-1}{2} = \dfrac{y}{1} = \dfrac{z+1}{-1}$. Gọi $H(x_0; y_0; z_0)$ là hình chiếu vuông góc của điểm $A$ lên đường thẳng $d$. Tính giá trị của biểu thức $S = x_0 + 2y_0 - z_0$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, cho điểm $M(1; -3; 4)$. Gọi $M_1$ là điểm đối xứng với điểm $M$ qua trục tọa độ $Ox$. Tính độ dài đoạn thẳng $MM_1$.
+\khungOli[5.2cm]
+
+\needspace{8.5cm}
+\item Trong không gian $Oxyz$, cho hai đường thẳng cắt nhau:
+\[
+d_1: \begin{cases} x = 1 + t \\ y = -2 + 2t \\ z = 3 - t \end{cases}\quad\text{và}\quad d_2: \begin{cases} x = 5 - s \\ y = 4 - s \\ z = -1 + s. \end{cases}
+\]
+Gọi $I(x_0; y_0; z_0)$ là giao điểm của $d_1$ và $d_2$. Tính tổng $x_0 + y_0 + z_0$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tính khoảng cách từ điểm $A(4; 2; 3)$ đến đường thẳng $d: \dfrac{x-1}{1} = \dfrac{y+1}{2} = \dfrac{z-3}{2}$.
+\khungOli[5.2cm]
+
+\needspace{8.5cm}
+\item Trong không gian $Oxyz$, tính khoảng cách giữa hai đường thẳng chéo nhau:
+\[
+d_1: \begin{cases} x = 1 + 2t \\ y = -t \\ z = 2 \end{cases}\quad\text{và}\quad d_2: \begin{cases} x = 3 \\ y = 2 + s \\ z = 5 - s. \end{cases}
+\]
+\khungOli[5.2cm]
+
+\subsubsection*{Mạch 3. Công thức tính góc trong không gian (Câu 13 -- 17)}
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tính số đo góc (theo độ, $^\circ$) giữa hai đường thẳng $d_1: \dfrac{x}{1} = \dfrac{y-2}{-1} = \dfrac{z+1}{0}$ và $d_2: \dfrac{x+1}{0} = \dfrac{y}{1} = \dfrac{z-3}{-1}$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tính số đo góc (theo độ, $^\circ$) giữa đường thẳng $d: \begin{cases} x = 1 + t \\ y = -2 \\ z = 3 + \sqrt{3}t \end{cases}$ và mặt phẳng $(P): \sqrt{3}x + z - 5 = 0$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, côsin của góc giữa hai mặt phẳng $(P): 2x - y + 2z - 1 = 0$ và $(Q): x + 2y + 2z + 3 = 0$ viết dưới dạng phân số tối giản $\dfrac{a}{b}$ với $a, b \in \mathbb{Z}^+$. Tính giá trị của $a + b$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tìm giá trị dương của tham số $m$ để góc giữa hai mặt phẳng $(P): x + 2y + mz - 5 = 0$ và $(Q): x + y - 1 = 0$ bằng $45^\circ$.
+\khungOli[5.2cm]
+
+\needspace{7.8cm}
+\item Một camera an ninh chiếu tia la-de theo đường thẳng $d: \begin{cases} x = 1 + t \\ y = 2 + \sqrt{2}t \\ z = 4 - t \end{cases}$ ($t \in \mathbb{R}$) hướng xuống mặt sàn nhà nằm trên mặt phẳng tọa độ $(Oxy): z = 0$. Tính số đo góc (theo độ, $^\circ$) hợp bởi tia la-de và mặt sàn nhà.
+\khungOli[5.2cm]
+
+\subsubsection*{Mạch 4. Phương trình mặt cầu và vị trí tương đối (Câu 18 -- 22)}
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-5; 10]$ để phương trình $x^2 + y^2 + z^2 - 4x + 2y - 2z + m = 0$ là phương trình của một mặt cầu?
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, mặt phẳng $(P): 2x - 2y + z + 15 = 0$ cắt mặt cầu $(S): (x-1)^2 + (y+2)^2 + (z-3)^2 = 100$ theo giao tuyến là một đường tròn. Tính bán kính $r$ của đường tròn giao tuyến đó.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, tính bán kính $R$ của mặt cầu đi qua bốn điểm $O(0; 0; 0)$, $A(2; 0; 0)$, $B(0; -4; 0)$ và $C(0; 0; 4)$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Một cảm biến đo áp suất dạng hình cầu có tâm đặt tại điểm $I(2; -1; 4)$ và tiếp xúc với mặt phẳng vách ngăn $(P): 2x + 2y - z - 7 = 0$ (đơn vị: cm). Thể tích của khối cầu cảm biến là $V = k\pi\ (\text{cm}^3)$. Tìm giá trị của $k$.
+\khungOli[5.2cm]
+
+\needspace{7.8cm}
+\item Trong không gian $Oxyz$, đường thẳng $d: \begin{cases} x = 4 + 2t \\ y = 3 + t \\ z = -1 - 2t \end{cases}$ cắt mặt cầu $(S): (x-1)^2 + y^2 + (z+1)^2 = 25$ tại hai điểm phân biệt $A$ và $B$. Tính độ dài dây cung $AB$.
+\khungOli[5.2cm]
+
+\subsubsection*{Mạch 5. Bài toán tổng hợp và cực trị hình học Oxyz (Câu 23 -- 25)}
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, cho hai điểm $A(1; 3; 2)$ và $B(4; 0; 1)$. Điểm $M(x_M; y_M; 0)$ di động trên mặt phẳng tọa độ $(Oxy)$ sao cho tổng khoảng cách $MA + MB$ đạt giá trị nhỏ nhất. Tính giá trị của $x_M + y_M$.
+\khungOli[5.2cm]
+
+\needspace{7.6cm}
+\item Trong không gian $Oxyz$, điểm $M$ di động trên mặt cầu $(S): (x-1)^2 + (y+2)^2 + (z-2)^2 = 4$. Tính khoảng cách lớn nhất từ điểm $M$ đến mặt phẳng $(P): 2x - y + 2z + 10 = 0$.
+\khungOli[5.2cm]
+
+\needspace{7.8cm}
+\item Trong dây chuyền lắp ráp tự động gắn hệ trục $Oxyz$ (đơn vị: dm), một tay gắp robot xuất phát từ điểm $A(1; -1; 2)$ cần di chuyển tới tiếp xúc với một chi tiết máy hình cầu có tâm $I(5; 7; 10)$ và bán kính $R = 3\text{ dm}$. Tính khoảng cách ngắn nhất từ vị trí xuất phát $A$ đến bề mặt chi tiết máy hình cầu đó (đơn vị: dm).
+\khungOli[5.2cm]
+\end{enumerate}
+
+\end{document}
