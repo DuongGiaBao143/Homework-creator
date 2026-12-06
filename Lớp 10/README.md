@@ -60,6 +60,7 @@ Thêm tài liệu lớp 10 vào đúng nhánh trong `Nguon_Tai_Lieu/`, rồi ch�
 | `Output/De N/` | Đề, hồ sơ nguồn, kiểm toán, PDF đầy đủ và hai bản tách |
 | `scripts/` | Lập chỉ mục, kiểm hồ sơ, tách PDF và kiểm thử |
 | `scripts/boc_cau_vector.py` | Bốc câu ứng viên cho đề vector từ 3 PDF vector bằng code (không tốn token): `python scripts/boc_cau_vector.py --out Output/De_On_Tap_Vector_8/_nguon --seed 8`; xuất ảnh từng câu và `ung_vien.md`. Điểm khó chỉ là heuristic từ từ khóa |
+| `scripts/md_sang_tex_on_thi.py` | Đổ đề Markdown (12+2+4+3, agent soạn) vào `templates/de_on_thi.tex`, kiểm đủ câu và cân bằng đáp án, tách PDF đề và đáp án (`--tach-pdf` sau khi chạy pdflatex hai lần) |
 | `templates/de_mau.tex` | Khung LaTeX để viết đề |
 | `templates/de_on_thi.tex` | Đề ôn thi có khoảng trống trình bày (12 TN + 2 Đ/S + 4 TLN + 3 TL) |
 | `templates/btvn.tex` | Bài tập về nhà, số câu không cố định; hỗ trợ tự luận, trắc nghiệm, đúng/sai, trả lời ngắn |

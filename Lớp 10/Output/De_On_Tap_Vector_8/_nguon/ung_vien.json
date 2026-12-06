@@ -1,0 +1,984 @@
+{
+  "seed": 8,
+  "per_slot": 2,
+  "pool_size": 1200,
+  "slots": [
+    {
+      "slot": "I.1",
+      "part": "I",
+      "topics": [
+        "khai_niem"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 0,
+      "candidates": [
+        {
+          "cid": "NL-p4-c5",
+          "source": "NL",
+          "page": 4,
+          "qnum": 5,
+          "qtype": "TN",
+          "topics": [
+            "tich_so",
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 5: A. AB. D. BA B. AB . C. AB . . M N P thẳng hàng, trong đó điểm N nằm giữa hai điểm M và P. Khi đó các cặp",
+          "heading": "Dạng 1: Xác định vectơ. Xác định phương, hướng, độ dài của vectơ",
+          "image": "I_1_NL-p4-c5.png"
+        },
+        {
+          "cid": "NL-p97-c12",
+          "source": "NL",
+          "page": 97,
+          "qnum": 12,
+          "qtype": "TN",
+          "topics": [
+            "khai_niem"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 12: Cho tam giác ABC có trực tâm H. Gọi D là điểm đối xứng với B qua tâm O của đường tròn ngoại tiếp tam giác ABC. Khẳng định nào sau đây là đúng? = = = = A",
+          "heading": "Dạng 2: Hai vectơ bằng nhau",
+          "image": "I_1_NL-p97-c12.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.2",
+      "part": "I",
+      "topics": [
+        "tong_hieu",
+        "khai_niem"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 0,
+      "candidates": [
+        {
+          "cid": "NL-p5-c17",
+          "source": "NL",
+          "page": 5,
+          "qnum": 17,
+          "qtype": "TN",
+          "topics": [
+            "tich_so",
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 17: Cho lục giác đều ABCDEF tâm O. Vectơ nào sau đây bằng với AB . BC CD DE EF FA , , , , FO OC ED , , A. . B. . BA FO OF OC CO ED DE , , , , , , FO AF BC ,",
+          "heading": "Dạng 1: Xác định vectơ. Xác định phương, hướng, độ dài của vectơ",
+          "image": "I_2_NL-p5-c17.png"
+        },
+        {
+          "cid": "NL-p128-c21",
+          "source": "NL",
+          "page": 128,
+          "qnum": 21,
+          "qtype": "TN",
+          "topics": [
+            "tong_hieu"
+          ],
+          "hard": 5,
+          "proof": false,
+          "snippet": "Câu 21: Trên đường tròn C O R lấy điểm cố định A; B là điểm di động trên đường tròn đó. Gọi M là ; = + điểm di động sao cho OM OA OB . Khi đó tập hợp điểm M là:",
+          "heading": "Dạng 1: Tính tổng và hiệu của hai vectơ",
+          "image": "I_2_NL-p128-c21.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.3",
+      "part": "I",
+      "topics": [
+        "tong_hieu"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 1,
+      "candidates": [
+        {
+          "cid": "KT-p25-c11",
+          "source": "KT",
+          "page": 25,
+          "qnum": 11,
+          "qtype": "TN",
+          "topics": [
+            "tong_hieu"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 11: Hai bạn An và Bình cùng di chuyển một xe đẩy trên đường phẳng bằng cách: bạn An đẩy xe từ 2 N F = phía sau theo hướng di chuyển của xe bằng một lực , bạ",
+          "heading": "",
+          "image": "I_3_KT-p25-c11.png"
+        },
+        {
+          "cid": "NL-p6-c21",
+          "source": "NL",
+          "page": 6,
+          "qnum": 21,
+          "qtype": "TN",
+          "topics": [
+            "tich_so",
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 21: Cho MA MB 0 , 2 NA 3 NC 0 và ABC ( ) = != . Giá trị k để ba điểm M, N, P thẳng hàng bằng BC kBP k 0 2 2 1 3 k = k = k = k = A. . B. . C. . D. . 5 3 3 5 ",
+          "heading": "Dạng 1: Xác định vectơ. Xác định phương, hướng, độ dài của vectơ",
+          "image": "I_3_NL-p6-c21.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.4",
+      "part": "I",
+      "topics": [
+        "tich_so"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 1,
+      "candidates": [
+        {
+          "cid": "NL-p5-c11",
+          "source": "NL",
+          "page": 5,
+          "qnum": 11,
+          "qtype": "TN",
+          "topics": [
+            "tich_so",
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 4,
+          "proof": false,
+          "snippet": "Câu 11: Cho tam giác không cân H O lần lượt là trực tâm, tâm đường tròn ngoại tiếp của tam , ABC Gọi . giác và M là trung điểm của BC Mệnh đề nào sau đây là đún",
+          "heading": "Dạng 1: Xác định vectơ. Xác định phương, hướng, độ dài của vectơ",
+          "image": "I_4_NL-p5-c11.png"
+        },
+        {
+          "cid": "NL-p69-c21",
+          "source": "NL",
+          "page": 69,
+          "qnum": 21,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong",
+            "tich_so"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 21: Cho ba điểm A B C phân biệt. Tập hợp những điểm M mà ,, là: CM CB . CACB . A. Đường tròn đường kính AB. B. Đường thẳng đi qua A và vuông góc với BC. C. ",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_4_NL-p69-c21.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.5",
+      "part": "I",
+      "topics": [
+        "tich_so"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p16-c2",
+          "source": "NL",
+          "page": 16,
+          "qnum": 2,
+          "qtype": "TN",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 2: Cho tam giác ABC có H là trực tâm và O là tâm đường tròn ngoại tiếp. Gọi D là điểm đối xứng với B qua O. Câu nào sau đây đúng? = = = = A. AH DC B. AB DC ",
+          "heading": "Dạng 3: Điểm thoả mãn đẳng thức vectơ",
+          "image": "I_5_NL-p16-c2.png"
+        },
+        {
+          "cid": "KT-p13-c7",
+          "source": "KT",
+          "page": 13,
+          "qnum": 7,
+          "qtype": "TN",
+          "topics": [
+            "tich_so",
+            "tong_hieu"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 7: Cho hình bình hành ABCD tâm O. Gọi P, Q, R lần lượt là trung điểm của AB, BC, AD. Lấy 8 điểm trên là gốc hoặc ngọn của các vectơ. Tìm mệnh đề sai? A. Có ",
+          "heading": "",
+          "image": "I_5_KT-p13-c7.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.6",
+      "part": "I",
+      "topics": [
+        "tich_so",
+        "tong_hieu"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p166-c30",
+          "source": "NL",
+          "page": 166,
+          "qnum": 30,
+          "qtype": "TN",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 30: Tập hợp điểm M thỏa mãn hệ thức: 3 là: MA 2 MB 2 MC MB MC AB CB A. Một đường tròn có bán kính là 2 B. Một đường tròn có bán kính là 3 C. Một điểm. D. M",
+          "heading": "Dạng 1: Xác định tích của một vectơ với một số",
+          "image": "I_6_NL-p166-c30.png"
+        },
+        {
+          "cid": "KT-p105-c11",
+          "source": "KT",
+          "page": 105,
+          "qnum": 11,
+          "qtype": "TN",
+          "topics": [
+            "tich_vo_huong",
+            "tich_so"
+          ],
+          "hard": 4,
+          "proof": false,
+          "snippet": "Câu 11: Cho ba điểm A B C phân biệt không thẳng hàng. Tập hợp những điểm M khác A B C thoả ,, ,, . . 0 AM AB AC AB - = mãn là . A. đường tròn đường kính AB B. đ",
+          "heading": "",
+          "image": "I_6_KT-p105-c11.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.7",
+      "part": "I",
+      "topics": [
+        "toa_do"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 1,
+      "candidates": [
+        {
+          "cid": "NL-p52-c28",
+          "source": "NL",
+          "page": 52,
+          "qnum": 28,
+          "qtype": "TN",
+          "topics": [
+            "toa_do"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 28: Sự chuyển động của một ca nô được thể hiện trên một mặt phẳng tọa độ như sau: Ca nô khởi hành từ vị trí ( ) A 2;3 chuyển động thẳng đều với vận tốc (tín",
+          "heading": "Dạng 2: Biểu thức toạ độ của các phép toán vectơ",
+          "image": "I_7_NL-p52-c28.png"
+        },
+        {
+          "cid": "NL-p52-c26",
+          "source": "NL",
+          "page": 52,
+          "qnum": 26,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_so"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 26: Trong mặt phẳng Oxy, cho các điểm ( ) - C - D - A 1; 2 B 0;3 3;4 1;8 , , . Ba điểm nào trong 4 điểm đã cho thẳng hàng? A B C. B C D. A B D. A C D. A. B.",
+          "heading": "Dạng 2: Biểu thức toạ độ của các phép toán vectơ",
+          "image": "I_7_NL-p52-c26.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.8",
+      "part": "I",
+      "topics": [
+        "toa_do"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p69-c22",
+          "source": "NL",
+          "page": 69,
+          "qnum": 22,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 4,
+          "proof": false,
+          "snippet": "Câu 22: Cho tam giác ABC, điểm J thỏa mãn AK 3 KJ + + = mãn . KA KB 2 KC 0 Một điểm M thay đổi nhưng luôn thỏa mãn ( ) ( ) + + + = . 3 MK AK . MA MB 2 MC 0 Tập ",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_8_NL-p69-c22.png"
+        },
+        {
+          "cid": "NL-p68-c13",
+          "source": "NL",
+          "page": 68,
+          "qnum": 13,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu13. Trong mặt phẳng với hệ tọa độ Oxy, cho hai vectơ v 4;2 m m 2 và . Tìm m để vectơ 1;2 vuông góc với v . u 1 1 m = m = - m =. m = -. A. . B. . C. D. 1 1 2 ",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_8_NL-p68-c13.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.9",
+      "part": "I",
+      "topics": [
+        "toa_do"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p237-c10",
+          "source": "NL",
+          "page": 237,
+          "qnum": 10,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 10: Cho hai vecto a sao cho a 2 , b , và hai véc tơ x , vuông góc với 2 a b nhau. Tính góc giữa hai véc tơ a và b . A. 120°. B. 60°. C. 90°. D. 30°.",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_9_NL-p237-c10.png"
+        },
+        {
+          "cid": "NL-p68-c10",
+          "source": "NL",
+          "page": 68,
+          "qnum": 10,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 10: Cho hai vecto a y 2 a b , b sao cho a , và hai véc tơ x , vuông góc với 2 2 a b nhau. Tính góc giữa hai véc tơ a và b . A. 120°. B. 60°. C. 90°. D. 30°.",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_9_NL-p68-c10.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.10",
+      "part": "I",
+      "topics": [
+        "tich_vo_huong"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 1,
+      "candidates": [
+        {
+          "cid": "NL-p144-c26",
+          "source": "NL",
+          "page": 144,
+          "qnum": 26,
+          "qtype": "TN",
+          "topics": [
+            "tich_vo_huong",
+            "tong_hieu"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 26: Cho 2 lực N. Tìm cường độ F F có cùng điểm đặt tại O và có cường độ lần lượt bằng 6 , N , 8 1 2 F F biết góc giữa chúng bằng 90°. lực tổng hợp của , 1 2",
+          "heading": "Dạng 2: Bài toán liên quan đến vectơ đối và hiệu của hai vectơ",
+          "image": "I_10_NL-p144-c26.png"
+        },
+        {
+          "cid": "KT-p105-c9",
+          "source": "KT",
+          "page": 105,
+          "qnum": 9,
+          "qtype": "TN",
+          "topics": [
+            "tich_vo_huong",
+            "tich_so"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 9: Cho tam giác ABC có góc A nhọn. Vẽ bên ngoài tam giác ABC các tam giác vuông cân đỉnh A là ABD và ACE. Gọi M trung điểm của đoạn BC. Khẳng định nào sau đ",
+          "heading": "",
+          "image": "I_10_KT-p105-c9.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.11",
+      "part": "I",
+      "topics": [
+        "tich_vo_huong"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p68-c11",
+          "source": "NL",
+          "page": 68,
+          "qnum": 11,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong",
+            "khai_niem"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 11: Trong mặt phẳng tọa độ Oxy, cho hai vectơ 3;4 8;6 và . Khẳng định nào đúng? = - A. u . B. u vuông góc với v . v = C. u . D. u và v cùng phương. v",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_11_NL-p68-c11.png"
+        },
+        {
+          "cid": "NL-p239-c17",
+          "source": "NL",
+          "page": 239,
+          "qnum": 17,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 17: Tìm bán kính đường tròn đi qua ba điểm ( ) ( ) ( ) . A 0;4, B 3;4, C 3;0 A. 5 B. 10 C. 5. D. 3. 2. . 2",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "I_11_NL-p239-c17.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "I.12",
+      "part": "I",
+      "topics": [
+        "tich_vo_huong",
+        "toa_do"
+      ],
+      "types": [
+        "TN"
+      ],
+      "min_hard": 3,
+      "candidates": [
+        {
+          "cid": "NL-p45-c15",
+          "source": "NL",
+          "page": 45,
+          "qnum": 15,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_so"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 15: Trên mặt phẳng tọa độ Oxy, cho 4 điểm ( ) ( ) ( ) ( ) - - - Ba điểm nào trong A 3;0, B 4; 3, C 8; 1, D 2;1. bốn điểm đã cho thẳng hàng ? B C D. A C D. ,",
+          "heading": "Dạng 1: Toạ độ của điểm và toạ độ của vectơ",
+          "image": "I_12_NL-p45-c15.png"
+        },
+        {
+          "cid": "NL-p51-c17",
+          "source": "NL",
+          "page": 51,
+          "qnum": 17,
+          "qtype": "TN",
+          "topics": [
+            "toa_do",
+            "tich_so"
+          ],
+          "hard": 1,
+          "proof": false,
+          "snippet": "Câu 17: Cho A 1;2, 2;6 . Điểm M trên trục Oy sao cho ba điểm A B M thẳng hàng thì tọa độ ,, điểm M là: ( ) ( ) ( ) ( ) 10;0 10 10 C. 10;0 - - A. . B. . . D. . 0",
+          "heading": "Dạng 2: Biểu thức toạ độ của các phép toán vectơ",
+          "image": "I_12_NL-p51-c17.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "II.1",
+      "part": "II",
+      "topics": [
+        "tich_so",
+        "tong_hieu"
+      ],
+      "types": [
+        "DS"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p7-c4",
+          "source": "NL",
+          "page": 7,
+          "qnum": 4,
+          "qtype": "DS",
+          "topics": [
+            "tich_so",
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 4: Cho tam giác ABC. Gọi AB AC và P là điểm thỏa mãn M N lần lượt là trung điểm các cạnh , , = . Các mệnh đề sau đúng hay sai? MB NP A B C M N P có 5 vectơ ",
+          "heading": "Dạng 1: Xác định vectơ. Xác định phương, hướng, độ dài của vectơ",
+          "image": "II_1_NL-p7-c4.png"
+        },
+        {
+          "cid": "KT-p2-c2",
+          "source": "KT",
+          "page": 2,
+          "qnum": 2,
+          "qtype": "DS",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 2: M N P Q lần lượt là trung điểm , , , a) MN là đường trung bình của tam giác ACD 1 PQ AC b) = 2 c) Tứ giác MNPQ là hình thang MN QP d) = có trực tâm H và ",
+          "heading": "",
+          "image": "II_1_KT-p2-c2.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "II.2",
+      "part": "II",
+      "topics": [
+        "tich_vo_huong",
+        "toa_do"
+      ],
+      "types": [
+        "DS"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p53-c6",
+          "source": "NL",
+          "page": 53,
+          "qnum": 6,
+          "qtype": "DS",
+          "topics": [
+            "toa_do",
+            "tich_so",
+            "tong_hieu"
+          ],
+          "hard": 4,
+          "proof": false,
+          "snippet": "Câu 6: . Xét tính đúng sai của các khẳng định sau: A 4;1, B 2;4, C 2; 2 ( ) a) ABCD là hình bình hành khi D 4;5 ( ) b) Tọa độ điểm E để tam giác BCE nhận điểm A",
+          "heading": "Dạng 2: Biểu thức toạ độ của các phép toán vectơ",
+          "image": "II_2_NL-p53-c6.png"
+        },
+        {
+          "cid": "NL-p41-c4",
+          "source": "NL",
+          "page": 41,
+          "qnum": 4,
+          "qtype": "DS",
+          "topics": [
+            "toa_do"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Bài tập 4: Thực hiện các yêu cầu sau đây: ( ) a = - . Hãy biểu diễn vectơ a qua hai vectơ i 3; 7 a) Trong mặt phẳng tọa độ Oxy, cho vectơ và j . ( ) A - 2;5 . H",
+          "heading": "Dạng 1: Toạ độ của điểm và toạ độ của vectơ",
+          "image": "II_2_NL-p41-c4.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "III.1",
+      "part": "III",
+      "topics": [
+        "tich_so"
+      ],
+      "types": [
+        "TLN",
+        "TN",
+        "TL"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p15-c6",
+          "source": "NL",
+          "page": 15,
+          "qnum": 6,
+          "qtype": "TL",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Bài tập 6: Cho tam giác ABC và đường thẳng d. Gọi O là điểm thỏa mãn hệ thức OA OB 2 OC 0 . = + + Tìm điểm M trên đường thẳng d sao cho vectơ v MA MB 2 MC có độ",
+          "heading": "Dạng 3: Điểm thoả mãn đẳng thức vectơ",
+          "image": "III_1_NL-p15-c6.png"
+        },
+        {
+          "cid": "NL-p108-c6",
+          "source": "NL",
+          "page": 108,
+          "qnum": 6,
+          "qtype": "TL",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Bài tập 6: Cho tam giác ABC và đường thẳng d. Gọi O là điểm thỏa mãn hệ thức OA OB 2 OC 0 . = + + Tìm điểm M trên đường thẳng d sao cho vectơ v MA MB 2 MC có độ",
+          "heading": "Dạng 3: Điểm thoả mãn đẳng thức vectơ",
+          "image": "III_1_NL-p108-c6.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "III.2",
+      "part": "III",
+      "topics": [
+        "toa_do"
+      ],
+      "types": [
+        "TLN",
+        "TN",
+        "TL"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p71-c4",
+          "source": "NL",
+          "page": 71,
+          "qnum": 4,
+          "qtype": "TLN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 4: Trong mặt phẳng tọa độ Oxy cho điểm b là hai điểm sao cho B 0; M 3;1 A a ;0 = + 2 2 T a b tam giác MAB vuông tại M và có diện tích nhỏ nhất. Tính giá trị",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "III_2_NL-p71-c4.png"
+        },
+        {
+          "cid": "NL-p56-c2",
+          "source": "NL",
+          "page": 56,
+          "qnum": 2,
+          "qtype": "TLN",
+          "topics": [
+            "toa_do"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 2: Trong mặt phẳng tọa độ Oxy, cho tam giác ABC có A 1;3, B 3;1, C 5; 6 . Biết rằng điểm ( ) + - a + F 0; a trên Oy thỏa mãn đạt giá trị nhỏ nhất. Tính 2 FA",
+          "heading": "Dạng 2: Biểu thức toạ độ của các phép toán vectơ",
+          "image": "III_2_NL-p56-c2.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "III.3",
+      "part": "III",
+      "topics": [
+        "tich_vo_huong"
+      ],
+      "types": [
+        "TLN",
+        "TN",
+        "TL"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p67-c9",
+          "source": "NL",
+          "page": 67,
+          "qnum": 9,
+          "qtype": "TL",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Bài tập 9: Cho 3 điểm ( ) ( ) ( ) C - A 1;3, B 2;4, 3;5 . = + - a) Xác định toạ độ điểm M trên trục hoành sao cho nhỏ nhất. P MA 3 MB 5 MC = + + + b) Xác định t",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "III_3_NL-p67-c9.png"
+        },
+        {
+          "cid": "NL-p64-c4",
+          "source": "NL",
+          "page": 64,
+          "qnum": 4,
+          "qtype": "TLN",
+          "topics": [
+            "tich_vo_huong",
+            "tich_so"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 4: Cho đoạn thẳng BC cố định có độ dài bằng 4. Gọi M N lần lượt là trung điểm của các đoạn , BC BM. Trên đường thẳng vuông góc BC tại N lấy điểm A bất kì. G",
+          "heading": "Dạng 1: Xác định tích vô hướng của hai vectơ",
+          "image": "III_3_NL-p64-c4.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "III.4",
+      "part": "III",
+      "topics": [
+        "tich_vo_huong",
+        "tong_hieu"
+      ],
+      "types": [
+        "TLN",
+        "TN",
+        "TL"
+      ],
+      "min_hard": 3,
+      "candidates": [
+        {
+          "cid": "NL-p24-c21",
+          "source": "NL",
+          "page": 24,
+          "qnum": 21,
+          "qtype": "TN",
+          "topics": [
+            "tong_hieu"
+          ],
+          "hard": 5,
+          "proof": false,
+          "snippet": "Câu 21: Trên đường tròn C O R lấy điểm cố định A; B là điểm di động trên đường tròn đó. Gọi M là ; = + điểm di động sao cho OM . Khi đó tập hợp điểm M là: OA OB",
+          "heading": "Dạng 1: Tính tổng và hiệu của hai vectơ",
+          "image": "III_4_NL-p24-c21.png"
+        },
+        {
+          "cid": "NL-p14-c3",
+          "source": "NL",
+          "page": 14,
+          "qnum": 3,
+          "qtype": "TLN",
+          "topics": [
+            "tong_hieu",
+            "khai_niem"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 3: Một máy bay có vectơ vận tốc chỉ theo hướng bắc, vận tốc gió là một vectơ theo hướng đông + = + như hình minh hoạ dưới đây. Biết rằng AB BC AC . Tính độ ",
+          "heading": "Dạng 2: Hai vectơ bằng nhau",
+          "image": "III_4_NL-p14-c3.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "IV.1",
+      "part": "IV",
+      "topics": [
+        "tich_so"
+      ],
+      "types": [
+        "TL",
+        "TLN"
+      ],
+      "min_hard": 2,
+      "candidates": [
+        {
+          "cid": "NL-p18-c3",
+          "source": "NL",
+          "page": 18,
+          "qnum": 3,
+          "qtype": "TLN",
+          "topics": [
+            "tich_so"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 3: Một vật đồng chất được thả vào một cốc chất lỏng. Ở trạng thái cân bằng, vật chìm một nửa thể tích trong chất lỏng. Tìm mối liên hệ giữa trọng lực P của ",
+          "heading": "Dạng 3: Điểm thoả mãn đẳng thức vectơ",
+          "image": "IV_1_NL-p18-c3.png"
+        },
+        {
+          "cid": "KT-p154-c2",
+          "source": "KT",
+          "page": 154,
+          "qnum": 2,
+          "qtype": "TLN",
+          "topics": [
+            "tich_so",
+            "tong_hieu"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 2: Cho hình bình hành ABCD. Gọi M, N là các điểm lần lượt nằm trên các đoạn thẳng AB và 1 1 AM CN CD sao cho . Gọi G là trọng tâm của tam giác BMN, I là điể",
+          "heading": "",
+          "image": "IV_1_KT-p154-c2.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "IV.2",
+      "part": "IV",
+      "topics": [
+        "toa_do"
+      ],
+      "types": [
+        "TL",
+        "TLN"
+      ],
+      "min_hard": 3,
+      "candidates": [
+        {
+          "cid": "KT-p84-c1",
+          "source": "KT",
+          "page": 84,
+          "qnum": 1,
+          "qtype": "TLN",
+          "topics": [
+            "toa_do"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Câu 1: , Tọa độ của điểm M m n thuộc 0;3 1;0 3; 5. ; A B C - - bằng ? trục Ox sao cho 2 nhỏ nhất khi đó giá trị của m 3 2 MA MB MC n - + + ) ( 0",
+          "heading": "",
+          "image": "IV_2_KT-p84-c1.png"
+        },
+        {
+          "cid": "NL-p234-c9",
+          "source": "NL",
+          "page": 234,
+          "qnum": 9,
+          "qtype": "TL",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 2,
+          "proof": false,
+          "snippet": "Bài tập 9: Cho 3 điểm ( ) ( ) ( ) C - A 1;3, B 2;4, 3;5 . = + - P MA 3 MB 5 MC a) Xác định toạ độ điểm M trên trục hoành sao cho nhỏ nhất. = + + + b) Xác định t",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "IV_2_NL-p234-c9.png"
+        }
+      ],
+      "short": 0
+    },
+    {
+      "slot": "IV.3",
+      "part": "IV",
+      "topics": [
+        "tich_vo_huong"
+      ],
+      "types": [
+        "TL",
+        "TLN"
+      ],
+      "min_hard": 3,
+      "candidates": [
+        {
+          "cid": "NL-p71-c5",
+          "source": "NL",
+          "page": 71,
+          "qnum": 5,
+          "qtype": "TLN",
+          "topics": [
+            "toa_do",
+            "tich_vo_huong"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 5: Mặt phẳng với hệ tọa độ Oxy cho các điểm . Điểm + + đường phân giác thứ hai của hệ tọa độ Oxy sao cho nhỏ nhất. Khi đó tính MA 2 MB 3 MC = - S 12 a 8. b ",
+          "heading": "Dạng 2: Góc giữa hai vectơ. Biểu thức tọa độ và tính chất của tích vô hướng",
+          "image": "IV_3_NL-p71-c5.png"
+        },
+        {
+          "cid": "NL-p26-c5",
+          "source": "NL",
+          "page": 26,
+          "qnum": 5,
+          "qtype": "TLN",
+          "topics": [
+            "tich_vo_huong",
+            "tong_hieu"
+          ],
+          "hard": 3,
+          "proof": false,
+          "snippet": "Câu 5: Hai ô tô cùng xuất phát từ A theo hai hướng vuông góc với nhau, vận tốc tương ứng của hai xe là x (km/h) và ( ) - (km/h). Hỏi x bằng bao nhiêu để vận tốc",
+          "heading": "Dạng 1: Tính tổng và hiệu của hai vectơ",
+          "image": "IV_3_NL-p26-c5.png"
+        }
+      ],
+      "short": 0
+    }
+  ]
+}
