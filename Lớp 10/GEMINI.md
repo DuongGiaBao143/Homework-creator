@@ -182,6 +182,16 @@ SGK tập 1, bài 1–6: trang in 5–45, tương ứng trang PDF 6–46 trong b
   - Đủ cả 3 mạch kiến thức; Phần II chọn 2 mạch khác nhau.
   - Dạng bài thuộc `skill_pool` hợp lệ, có nguồn bài tập dataset và căn cứ bài học SGK chuẩn xác.
 
+## Chọn template theo yêu cầu
+
+| Yêu cầu của người dùng | Template |
+|---|---|
+| Đề giữa kì chính thức (22 câu, đúng 3 trang + đáp án, header khẩu hiệu) | `templates/de_mau.tex`, theo toàn bộ quy chuẩn ở trên |
+| Đề ôn thi có khoảng trống để giáo viên trình bày (12 TN + 2 Đ/S + 4 TLN + 3 TL, 90 phút) | `templates/de_on_thi.tex` |
+| Bài tập về nhà (BTVN), số câu tùy ý | `templates/btvn.tex` |
+
+Hai template `de_on_thi.tex` và `btvn.tex` có hướng dẫn dùng ngay ở đầu file; bản demo ở `Output/Demo_Template/`. Quy chuẩn 3 trang và slogan header chỉ bắt buộc với `de_mau.tex`. Không rõ loại nào thì hỏi lại người dùng.
+
 ## Nguồn và phạm vi
 
 - `Nguon_Tai_Lieu/sgk/` là chuẩn nội dung: Toán 10 Kết nối tri thức hai tập do người dùng cung cấp. `config/curriculum.json` ghi 13 nhóm kiến thức cùng khoảng trang từ mục lục.

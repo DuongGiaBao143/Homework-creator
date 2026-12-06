@@ -60,6 +60,8 @@ Thêm tài liệu lớp 10 vào đúng nhánh trong `Nguon_Tai_Lieu/`, rồi ch�
 | `Output/De N/` | Đề, hồ sơ nguồn, kiểm toán, PDF đầy đủ và hai bản tách |
 | `scripts/` | Lập chỉ mục, kiểm hồ sơ, tách PDF và kiểm thử |
 | `templates/de_mau.tex` | Khung LaTeX để viết đề |
+| `templates/de_on_thi.tex` | Đề ôn thi có khoảng trống trình bày (12 TN + 2 Đ/S + 4 TLN + 3 TL) |
+| `templates/btvn.tex` | Bài tập về nhà, số câu không cố định; hỗ trợ tự luận, trắc nghiệm, đúng/sai, trả lời ngắn |
 
 Chỉ mục dùng **SQLite FTS5/BM25**, tìm từ khóa tiếng Việt có/không dấu; chưa có embedding hay LLM local tự sinh lời giải. Đây là cơ chế truy xuất tương tự bộ lớp 12, thêm SGK đối chiếu và kiểm soát phạm vi. Không cài vector database hay tải model.
 
