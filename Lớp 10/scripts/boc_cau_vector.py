@@ -68,6 +68,7 @@ TOPIC_KEYWORDS = [
     ("khai_niem", ["cung phuong", "cung huong", "nguoc huong", "vecto khong", "bang nhau", "doi nhau",
                    "bao nhieu vecto", "xac dinh vecto"]),
 ]
+PLANE_FIGURE_WORDS = ["hinh vuong", "hinh chu nhat", "vuong tai", "hinh thang vuong", "tam giac deu", "hinh thoi"]
 HARD_KEYWORDS = [
     ("tap hop diem", 2), ("quy tich", 2), ("di dong", 2), ("lon nhat", 2), ("nho nhat", 2),
     ("tim m", 1), ("tham so", 1), ("thang hang", 1), ("vuong goc", 1), ("duong tron", 1),
@@ -123,7 +124,11 @@ def classify_type(text: str) -> str:
 
 def detect_topics(text: str) -> list[str]:
     folded = fold(text)
-    return [name for name, words in TOPIC_KEYWORDS if any(w in folded for w in words)]
+    topics = [name for name, words in TOPIC_KEYWORDS if any(w in folded for w in words)]
+    # Hình phẳng chưa có tọa độ (hình vuông, chữ nhật...): nền để biến thành bài tự gắn hệ trục Oxy.
+    if "toa_do" not in topics and any(w in folded for w in PLANE_FIGURE_WORDS):
+        topics.append("hinh_phang")
+    return topics
 
 
 def is_proof(text: str) -> bool:
