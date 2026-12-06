@@ -1,0 +1,116 @@
+% =========================================================================
+% TEMPLATE BÀI TẬP VỀ NHÀ (BTVN) — TOÁN 10
+% Biên dịch: pdflatex, chạy 2 lần. Số câu KHÔNG cố định: cứ thêm/bớt khối
+% \begin{cau} ... \end{cau}; số câu và số trang tự cập nhật.
+%
+% Cách dùng nhanh:
+%   \dang{Tên dạng / phần}{Ghi chú ngắn (có thể để trống)}   % mở một phần mới
+%   \begin{cau}[khoảng trống]  ...  \end{cau}                % một câu, đánh số liên tục
+%   \ycau{...}                                               % ý a), b), c)... trong câu
+%   \four / \two / \one                                      % phương án A-D nếu là trắc nghiệm
+%   \begin{cau*} ... \end{cau*}                              % câu đánh dấu nâng cao (ngôi sao)
+% Công tắc: \khoangtrongfalse = bỏ chỗ trống; \dongketrue = kẻ dòng chấm mờ;
+%           \hiendapanfalse = bỏ trang đáp án.
+% =========================================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage[margin=1.8cm,top=1.2cm,bottom=1.4cm,includehead,includefoot,headheight=18pt,headsep=8pt,footskip=20pt]{geometry}
+\usepackage{amsmath,amssymb,array,tabularx,fancyhdr,tikz,xcolor}
+\usetikzlibrary{calc,angles,quotes,arrows.meta,babel}
+
+% ===================== THIẾT LẬP NHANH =====================
+\newcommand{\tieuDe}{BÀI TẬP VỀ NHÀ}
+\newcommand{\chuDe}{Tên chuyên đề / bài học}
+\newcommand{\soBuoi}{N}
+\newcommand{\hanNop}{......../......../........}
+\newif\ifkhoangtrong \khoangtrongtrue
+\newif\ifdongke      \dongketrue
+\newif\ifhiendapan   \hiendapantrue
+\newcommand{\ktMacDinh}{4cm}   % chiều cao khoảng trống mỗi câu
+% ===========================================================
+
+\raggedbottom
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Toán 10 -- \chuDe}
+\fancyhead[R]{\small\itshape Dương Gia Bảo}
+\fancyfoot[C]{\small Trang \thepage/\pageref{hetBai}}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{dauTrang}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small Trang \thepage/\pageref{hetBai}}}
+\fancypagestyle{dapan}{\fancyhf{}%
+  \fancyhead[L]{\small\itshape Toán 10 -- Đáp án: \chuDe}\fancyhead[R]{\small\itshape Dương Gia Bảo}%
+  \fancyfoot[C]{\small Đáp án -- Trang \thepage/\pageref{hetDapAn}}}
+
+\newcommand{\khoangtrong}[1]{\ifkhoangtrong\par\vspace{2pt}\noindent
+  \ifdongke\begin{tikzpicture}\path (0,0) rectangle (\linewidth,-#1);
+    \pgfmathtruncatemacro{\soDong}{(#1)/(0.9cm)}%
+    \foreach \i in {1,...,\soDong}{\draw[black!25,dash pattern=on 1pt off 2pt] (0,-\i*0.9cm)--(\linewidth,-\i*0.9cm);}%
+  \end{tikzpicture}\else\rule{0pt}{#1}\fi\par\fi}
+
+\newcounter{cau}\newcounter{ycau}
+\newcommand{\dang}[2]{\par\vspace{8pt}\nopagebreak\noindent{\bfseries\large #1}\par\nopagebreak\noindent\rule{\linewidth}{0.4pt}\par\nopagebreak
+  \ifx\relax#2\relax\else{\small\itshape #2}\par\fi\nopagebreak\vspace{4pt}}
+\newenvironment{cau}[1][\ktMacDinh]{\def\cauKT{#1}\def\cauNhan{}\refstepcounter{cau}\setcounter{ycau}{0}%
+  \par\noindent\begin{minipage}{\linewidth}\textbf{Bài \thecau.}\ }%
+  {\par\khoangtrong{\cauKT}\end{minipage}\par\penalty-50\vspace{6pt}}
+\newenvironment{cau*}[1][\ktMacDinh]{\def\cauKT{#1}\refstepcounter{cau}\setcounter{ycau}{0}%
+  \par\noindent\begin{minipage}{\linewidth}\textbf{Bài \thecau}$^{\star}$\textbf{.}\ }%
+  {\par\khoangtrong{\cauKT}\end{minipage}\par\penalty-50\vspace{6pt}}
+\newcommand{\ycau}[1]{\stepcounter{ycau}\par\noindent\hangindent=2.6em\hangafter=1\hspace*{1.2em}\makebox[1.4em][l]{\alph{ycau})}#1}
+\newcommand{\four}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{4}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2&\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
+\newcommand{\two}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{2}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2\\[5pt]\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
+\newcommand{\one}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{}}\textbf{A.} #1\\[4pt]\textbf{B.} #2\\[4pt]\textbf{C.} #3\\[4pt]\textbf{D.} #4\end{tabularx}}
+
+\begin{document}
+\thispagestyle{dauTrang}
+\noindent
+\begin{minipage}[c]{0.62\textwidth}
+  {\Large\bfseries \tieuDe{} -- BUỔI \soBuoi}\\[3pt]
+  {\large Chủ đề: \chuDe}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.34\textwidth}\raggedleft
+  {\small Người biên soạn: Dương Gia Bảo}\\[2pt]
+  {\small Hạn nộp: \hanNop}
+\end{minipage}
+
+\vspace{6pt}
+\noindent\textbf{Họ và tên:}\,\dotfill\ \textbf{Lớp:}\,\makebox[3cm]{\dotfill}
+\par\vspace{2pt}\noindent{\small\itshape Trình bày lời giải vào khoảng trống dưới mỗi bài. Bài đánh dấu $^{\star}$ là bài nâng cao.}
+
+%%% ----- NỘI DUNG: sao chép/bớt các khối dưới đây -----
+\dang{Dạng 1. Tên dạng}{Ghi chú / nhắc công thức ngắn (nếu cần).}
+
+\begin{cau}
+Nội dung bài 1 ...
+\end{cau}
+
+\begin{cau}[3cm]
+Bài có nhiều ý, khoảng trống riêng 3cm ...
+\ycau{...}
+\ycau{...}
+\end{cau}
+
+\begin{cau*}[6cm]
+Bài nâng cao ...
+\end{cau*}
+
+\dang{Dạng 2. Tên dạng}{}
+
+\begin{cau}
+Bài trắc nghiệm ...
+\two{...}{...}{...}{...}
+\end{cau}
+%%% ----- HẾT NỘI DUNG -----
+
+\label{hetBai}
+
+\ifhiendapan
+\newpage\pagestyle{dapan}\setcounter{page}{1}
+\begin{center}\textbf{\large ĐÁP ÁN -- \chuDe}\end{center}
+\textbf{Bài 1.} ...\par
+\textbf{Bài 2.} ...\par
+\label{hetDapAn}
+\fi
+\end{document}

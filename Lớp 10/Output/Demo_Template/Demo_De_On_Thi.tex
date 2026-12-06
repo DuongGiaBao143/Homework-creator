@@ -1,0 +1,263 @@
+% =========================================================================
+% TEMPLATE ĐỀ ÔN THI — TOÁN 10 (bản có khoảng trống để giáo viên trình bày)
+% Biên dịch: pdflatex, chạy 2 lần để số trang "Trang x/y" đúng.
+%
+% MA TRẬN MẶC ĐỊNH (giữa kì I, 90 phút) — cấu trúc gặp nhiều nhất trong 20 đề
+% giữa kì I lớp 10 đã khảo sát (xem ma_tran/phan_tich_giua_ki_1.md):
+%   Phần I   Trắc nghiệm nhiều lựa chọn : 12 câu x 0,25 = 3,0 điểm
+%   Phần II  Trắc nghiệm đúng/sai       :  2 câu x 4 ý = 2,0 điểm
+%   Phần III Trả lời ngắn               :  4 câu x 0,5  = 2,0 điểm
+%   Phần IV  Tự luận                    :  3 câu x 1,0  = 3,0 điểm
+% Bộ đề hiện tại trong project (GEMINI.md) dùng 4 câu tự luận: chỉ cần thêm
+% một khối \begin{cau}...\end{cau} ở Phần IV và sửa điểm ghi ở \phan.
+% Số câu được đánh tự động, nên thêm/bớt câu ở phần nào cũng được.
+% =========================================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage[margin=1.6cm,top=1.1cm,bottom=1.3cm,includehead,includefoot,headheight=18pt,headsep=8pt,footskip=20pt]{geometry}
+\usepackage{amsmath,amssymb,array,tabularx,fancyhdr,tikz,xcolor,needspace}
+\usetikzlibrary{calc,angles,quotes,arrows.meta,babel}
+
+% ===================== THIẾT LẬP NHANH =====================
+\newcommand{\tenKiThi}{ĐỀ ÔN THI GIỮA KÌ I}
+\newcommand{\namHoc}{2026 -- 2027}
+\newcommand{\soDe}{DEMO}
+\newcommand{\thoiGian}{90}
+\newif\ifkhoangtrong \khoangtrongtrue  % \khoangtrongfalse: bản in gọn cho học sinh
+\newif\ifdongke      \dongkefalse      % \dongketrue: kẻ dòng chấm mờ trong khoảng trống
+\newif\ifhiendapan   \hiendapantrue    % \hiendapanfalse: bỏ trang đáp án
+% Chiều cao khoảng trống mặc định của từng phần (sửa riêng từng câu bằng \begin{cau}[6cm])
+\newcommand{\ktTN}{2.5cm}
+\newcommand{\ktDS}{5cm}
+\newcommand{\ktTLN}{4.5cm}
+\newcommand{\ktTL}{7cm}
+% ===========================================================
+
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Toán 10 -- \tenKiThi}
+\fancyhead[R]{\small\itshape Người biên soạn: Dương Gia Bảo}
+\fancyfoot[C]{\small Trang \thepage/\pageref{hetDe}}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{dauTrang}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small Trang \thepage/\pageref{hetDe}}}
+\fancypagestyle{dapan}{\fancyhf{}%
+  \fancyhead[L]{\small\itshape Toán 10 -- Đáp án \tenKiThi}%
+  \fancyhead[R]{\small\itshape Người biên soạn: Dương Gia Bảo}%
+  \fancyfoot[C]{\small Đáp án -- Trang \thepage/\pageref{hetDapAn}}}
+
+% ---------- Khoảng trống trình bày ----------
+\newcommand{\khoangtrong}[1]{\ifkhoangtrong\par\vspace{3pt}\noindent{\small\itshape\color{black!50}Lời giải:}\par\nointerlineskip\noindent
+  \ifdongke\begin{tikzpicture}\path (0,0) rectangle (\linewidth,-#1);
+    \pgfmathtruncatemacro{\soDong}{(#1)/(0.9cm)}%
+    \foreach \i in {1,...,\soDong}{\draw[black!25,dash pattern=on 1pt off 2pt] (0,-\i*0.9cm)--(\linewidth,-\i*0.9cm);}%
+  \end{tikzpicture}\else\rule{0pt}{#1}\fi\par\fi}
+
+% ---------- Phần và câu ----------
+% \phan[khoảng trống mặc định]{Tên phần}{điểm}{lời dẫn}
+\newcounter{cau}\newcounter{ycau}
+\newcommand{\ktHienTai}{\ktTN}
+\newcommand{\phan}[4][\ktTN]{\renewcommand{\ktHienTai}{#1}\setcounter{cau}{0}%
+  \par\vspace{8pt}%
+  \noindent{\bfseries #2}\hfill{\itshape #3}\par\vspace{1pt}\noindent\rule{\linewidth}{0.4pt}\par\vspace{2pt}%
+  \noindent{\small\itshape #4}\par\nopagebreak\vspace{5pt}\nopagebreak}
+% Mỗi câu cùng khoảng trống của nó là một khối, không bị cắt giữa hai trang.
+\newenvironment{cau}[1][\ktHienTai]{\def\cauKT{#1}\refstepcounter{cau}\setcounter{ycau}{0}%
+  \par\noindent\begin{minipage}{\linewidth}\textbf{Câu \thecau.}\ }%
+  {\par\khoangtrong{\cauKT}\end{minipage}\par\vspace{6pt}}
+% Ý a), b), c), d) của câu đúng/sai hoặc câu tự luận nhiều ý
+\newcommand{\ycau}[1]{\stepcounter{ycau}\par\noindent\hangindent=2.6em\hangafter=1\hspace*{1.2em}\makebox[1.4em][l]{\alph{ycau})}#1}
+% Phương án trắc nghiệm: 4 cột / 2 cột / 1 cột
+\newcommand{\four}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{4}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2&\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
+\newcommand{\two}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{2}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2\\[5pt]\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
+\newcommand{\one}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{}}\textbf{A.} #1\\[4pt]\textbf{B.} #2\\[4pt]\textbf{C.} #3\\[4pt]\textbf{D.} #4\end{tabularx}}
+\newcommand{\dapso}{\par\vspace{2pt}\hfill\textit{Đáp số:}~\fbox{\rule{0pt}{11pt}\hspace{2.6cm}}}
+
+\begin{document}
+\thispagestyle{dauTrang}
+\noindent
+\begin{minipage}[c]{0.40\textwidth}\centering
+  \textbf{LÀM TOÁN ĐỂ HẠNH PHÚC}\\[-1pt]\rule{3cm}{0.5pt}\\[1pt]
+  {\small Người biên soạn: Dương Gia Bảo}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.56\textwidth}\centering
+  \textbf{\tenKiThi{} -- ĐỀ SỐ \soDe}\\
+  \textbf{NĂM HỌC \namHoc}\\
+  \textbf{Môn: TOÁN -- Lớp 10}\\
+  {\small\itshape Thời gian làm bài: \thoiGian{} phút (không kể thời gian phát đề)}
+\end{minipage}
+
+\vspace{8pt}
+\noindent\textbf{Họ và tên:}\,\dotfill\ \textbf{Lớp:}\,\makebox[3cm]{\dotfill}
+\vspace{2pt}
+
+\phan[\ktTN]{PHẦN I. Trắc nghiệm nhiều lựa chọn}{(3,0 điểm)}{Mỗi câu hỏi chỉ có một phương án đúng.}
+
+\begin{cau}
+Câu nào sau đây là một mệnh đề?
+\two{Hôm nay trời đẹp quá!}{$x+1>2$.}{$2$ là số nguyên tố.}{Bạn học lớp mấy?}
+\end{cau}
+
+\begin{cau}
+Mệnh đề phủ định của mệnh đề ``$\forall x\in\mathbb{R},\ x^2\ge 0$'' là
+\four{$\exists x\in\mathbb{R},\ x^2<0$.}{$\forall x\in\mathbb{R},\ x^2<0$.}{$\exists x\in\mathbb{R},\ x^2\le 0$.}{$\forall x\in\mathbb{R},\ x^2\le 0$.}
+\end{cau}
+
+\begin{cau}
+Cho $A=\{1;2;3;4\}$ và $B=\{3;4;5\}$. Tập hợp $A\cap B$ là
+\four{$\{1;2\}$.}{$\{3;4\}$.}{$\{1;2;3;4;5\}$.}{$\{5\}$.}
+\end{cau}
+
+\begin{cau}
+Tập hợp $\{a;b;c\}$ có bao nhiêu tập con?
+\four{$3$.}{$6$.}{$7$.}{$8$.}
+\end{cau}
+
+\begin{cau}
+Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?
+\four{$x^2+y>1$.}{$2x-3y\le 5$.}{$xy>2$.}{$x+\dfrac{1}{y}<0$.}
+\end{cau}
+
+\begin{cau}
+Cặp số nào sau đây là nghiệm của bất phương trình $x+2y<4$?
+\four{$(1;2)$.}{$(2;1)$.}{$(0;1)$.}{$(4;0)$.}
+\end{cau}
+
+\begin{cau}
+Hệ nào sau đây là hệ bất phương trình bậc nhất hai ẩn?
+\four{$\begin{cases}x+y>1\\x-y<2\end{cases}$}{$\begin{cases}x^2+y>0\\x<1\end{cases}$}{$\begin{cases}xy\ge 1\\x+y<3\end{cases}$}{$\begin{cases}x+y=2\\x>0\end{cases}$}
+\end{cau}
+
+\begin{cau}
+Điểm nào sau đây thuộc miền nghiệm của hệ $\begin{cases}x\ge 0,\ y\ge 0\\x+y\le 3\end{cases}$?
+\four{$(2;2)$.}{$(-1;1)$.}{$(1;3)$.}{$(1;1)$.}
+\end{cau}
+
+\begin{cau}
+Giá trị của $\sin 150^\circ$ bằng
+\four{$-\dfrac12$.}{$\dfrac12$.}{$\dfrac{\sqrt3}{2}$.}{$-\dfrac{\sqrt3}{2}$.}
+\end{cau}
+
+\begin{cau}
+Cho góc $\alpha$ thỏa mãn $90^\circ<\alpha<180^\circ$. Khẳng định nào sau đây đúng?
+\four{$\cos\alpha<0$.}{$\sin\alpha<0$.}{$\tan\alpha>0$.}{$\cot\alpha>0$.}
+\end{cau}
+
+\begin{cau}
+Tam giác $ABC$ có $b=3$, $c=4$, $\widehat{A}=60^\circ$. Độ dài cạnh $a$ bằng
+\four{$5$.}{$\sqrt{37}$.}{$\sqrt{13}$.}{$13$.}
+\end{cau}
+
+\begin{cau}
+Tam giác $ABC$ có $b=6$, $c=5$, $\widehat{A}=30^\circ$. Diện tích tam giác $ABC$ bằng
+\four{$15$.}{$\dfrac{15\sqrt3}{2}$.}{$30$.}{$7{,}5$.}
+\end{cau}
+
+\phan[\ktDS]{PHẦN II. Trắc nghiệm đúng/sai}{(2,0 điểm)}{Trong mỗi ý a), b), c), d) ở mỗi câu, chọn đúng hoặc sai.}
+
+\begin{cau}
+Cho hai tập hợp $A=[-2;3)$ và $B=(1;5]$.
+\ycau{$A\cap B=(1;3)$.}
+\ycau{$A\cup B=[-2;5]$.}
+\ycau{$A\setminus B=[-2;1)$.}
+\ycau{Có đúng $2$ số nguyên thuộc tập $A\cap B$.}
+\end{cau}
+
+\begin{cau}
+Một xưởng mộc làm $x$ cái bàn và $y$ cái ghế trong một tuần. Làm một cái bàn mất $2$ giờ, một cái ghế mất $1$ giờ; mỗi tuần xưởng làm việc không quá $40$ giờ.
+\ycau{Cặp số $(10;15)$ thỏa mãn điều kiện về thời gian của xưởng.}
+\ycau{Điều kiện về thời gian được biểu diễn bởi bất phương trình $2x+y\le 40$.}
+\ycau{Trong một tuần, xưởng có thể làm $15$ cái bàn và $12$ cái ghế.}
+\ycau{Nếu làm $12$ cái bàn thì xưởng làm được tối đa $16$ cái ghế.}
+\end{cau}
+
+\phan[\ktTLN]{PHẦN III. Trả lời ngắn}{(2,0 điểm)}{Ghi kết quả vào ô đáp số.}
+
+\begin{cau}
+Lớp 10A có $40$ học sinh, trong đó $25$ bạn thích môn Toán, $18$ bạn thích môn Văn và $8$ bạn thích cả hai môn. Hỏi lớp 10A có bao nhiêu bạn không thích môn nào trong hai môn trên?
+\dapso
+\end{cau}
+
+\begin{cau}
+Cho $\sin\alpha=\dfrac35$ với $90^\circ<\alpha<180^\circ$. Tính $\cos\alpha$ (viết dưới dạng số thập phân).
+\dapso
+\end{cau}
+
+\begin{cau}
+Tìm giá trị lớn nhất của $F=x+2y$ trên miền nghiệm của hệ $\begin{cases}x\ge 0,\ y\ge 0\\x+y\le 4\\x\le 3\end{cases}$
+\dapso
+\end{cau}
+
+\begin{cau}
+Tam giác $ABC$ có $a=7$, $b=5$, $c=3$. Tính số đo góc $A$ (đơn vị: độ).
+\dapso
+\end{cau}
+
+\phan[\ktTL]{PHẦN IV. Tự luận}{(3,0 điểm)}{Trình bày lời giải chi tiết.}
+
+\begin{cau}
+\textit{(1,0 điểm)} Cho hai tập hợp $A=[1;5]$ và $B=(m;m+3)$. Tìm tất cả giá trị của tham số $m$ để $A\cap B=\varnothing$.
+\end{cau}
+
+\begin{cau}
+\textit{(1,0 điểm)} Biểu diễn miền nghiệm của hệ bất phương trình $\begin{cases}x+y\le 5\\x-y\ge -1\\y\ge 0\end{cases}$ trên mặt phẳng tọa độ $Oxy$ và tính diện tích miền nghiệm đó.
+\end{cau}
+
+\begin{cau}[6cm]
+\textit{(1,0 điểm)} Từ điểm $A$ trên mặt đất, một người nhìn đỉnh $C$ của một tháp với góc nâng $30^\circ$. Người đó đi thẳng thêm $20$ m về phía chân tháp đến điểm $B$ thì nhìn đỉnh tháp với góc nâng $45^\circ$. Tính chiều cao của tháp (làm tròn đến hàng phần trăm của mét).
+\begin{center}
+\begin{tikzpicture}[scale=0.75,line width=0.8pt]
+  \coordinate (A) at (0,0); \coordinate (B) at (3,0); \coordinate (H) at (7,0); \coordinate (C) at (7,4);
+  \draw (-0.5,0)--(7.8,0);
+  \draw (H)--(C);
+  \draw[dashed] (A)--(C) (B)--(C);
+  \draw (6.7,0)--(6.7,0.3)--(7,0.3);
+  \pic[draw,angle radius=0.9cm,"$30^\circ$",angle eccentricity=1.6] {angle=H--A--C};
+  \pic[draw,angle radius=0.7cm,"$45^\circ$",angle eccentricity=1.7] {angle=H--B--C};
+  \foreach \p/\pos in {A/below,B/below,H/below,C/above} \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+  \path (A)--node[below] {$20$ m} (B);
+\end{tikzpicture}
+\end{center}
+\end{cau}
+
+\label{hetDe}
+
+\ifhiendapan
+\newpage\pagestyle{dapan}\setcounter{page}{1}
+\begin{center}\textbf{\large ĐÁP ÁN -- ĐỀ SỐ \soDe}\end{center}
+
+\textbf{Phần I.}\par\vspace{3pt}
+\begin{center}
+\begin{tabular}{|c|*{12}{c|}}\hline
+Câu & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12\\\hline
+Đáp án & C & A & B & D & B & C & A & D & B & A & C & D\\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Phần II.}\par\vspace{3pt}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & a) & b) & c) & d)\\\hline
+1 & Đ & Đ & S & S\\\hline
+2 & Đ & Đ & S & Đ\\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Phần III.}\par\vspace{3pt}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & 1 & 2 & 3 & 4\\\hline
+Đáp số & $5$ & $-0{,}8$ & $8$ & $120$\\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Phần IV.}\par\vspace{3pt}
+\textbf{Câu 1.} $A\cap B=\varnothing\iff m+3\le 1$ hoặc $m\ge 5\iff m\le -2$ hoặc $m\ge 5$.\par\vspace{3pt}
+\textbf{Câu 2.} Miền nghiệm là tam giác với các đỉnh $(-1;0)$, $(5;0)$, $(2;3)$; diện tích bằng $9$.\par\vspace{3pt}
+\textbf{Câu 3.} Đặt $BH=x$ thì $CH=x$ và $x=\dfrac{x+20}{\sqrt3}$, suy ra $CH=10(\sqrt3+1)\approx 27{,}32$ m.
+\label{hetDapAn}
+\fi
+\end{document}
