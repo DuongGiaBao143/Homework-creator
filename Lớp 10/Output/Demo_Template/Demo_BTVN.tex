@@ -8,6 +8,8 @@
 %   \begin{cau}[khoảng trống]  ...  \end{cau}                % một câu, đánh số liên tục
 %   \ycau{...}                                               % ý a), b), c)... trong câu
 %   \four / \two / \one                                      % phương án A-D nếu là trắc nghiệm
+%   \ycau{...}\ds                                       % ý đúng/sai, có ô điền Đ/S cuối dòng
+%   \dapso                                               % ô đáp số cho câu trả lời ngắn
 %   \begin{cau*} ... \end{cau*}                              % câu đánh dấu nâng cao (ngôi sao)
 % Công tắc: \khoangtrongfalse = bỏ chỗ trống; \dongketrue = kẻ dòng chấm mờ;
 %           \hiendapanfalse = bỏ trang đáp án.
@@ -63,6 +65,9 @@
 \newcommand{\two}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{2}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2\\[5pt]\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
 \newcommand{\one}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{}}\textbf{A.} #1\\[4pt]\textbf{B.} #2\\[4pt]\textbf{C.} #3\\[4pt]\textbf{D.} #4\end{tabularx}}
 
+\newcommand{\dapso}{\par\vspace{2pt}\hfill\textit{Đáp số:}~\fbox{\rule{0pt}{11pt}\hspace{2.6cm}}}
+\newcommand{\ds}{\hfill\fbox{\rule{0pt}{9pt}\hspace{0.5cm}}\ \,\textit{(Đ/S)}}
+
 \begin{document}
 \thispagestyle{dauTrang}
 \noindent
@@ -116,6 +121,21 @@ Hai tàu cùng xuất phát từ cảng $O$, đi theo hai hướng tạo với n
 \end{center}
 \end{cau}
 
+\dang{Dạng 4. Đúng/sai và trả lời ngắn}{}
+
+\begin{cau}[2cm]
+Cho tam giác $ABC$ có $a=7$, $b=8$, $c=5$.
+\ycau{$A=60^\circ$.}\ds
+\ycau{Diện tích tam giác $ABC$ bằng $10\sqrt3$.}\ds
+\ycau{Bán kính đường tròn ngoại tiếp $R=7\sqrt3/3$.}\ds
+\ycau{Tam giác $ABC$ có góc tù.}\ds
+\end{cau}
+
+\begin{cau}[2.5cm]
+Tam giác $ABC$ có $AB=4$, $AC=6$, $\widehat{A}=60^\circ$. Tính độ dài $BC$ (làm tròn đến hàng phần mười).
+\dapso
+\end{cau}
+
 \begin{cau*}[6cm]
 Cho tam giác $ABC$ có $AB=6$, $AC=9$, $\widehat{A}=120^\circ$. Đường phân giác trong $AD$ ($D\in BC$). Tính độ dài $AD$.
 \end{cau*}
@@ -129,7 +149,8 @@ Cho tam giác $ABC$ có $AB=6$, $AC=9$, $\widehat{A}=120^\circ$. Đường phân
 \textbf{Bài 1.} $a=7$. \quad \textbf{Bài 2.} $R=6$.\par
 \textbf{Bài 3.} a) $A=60^\circ$; b) $S=10\sqrt3$.\par
 \textbf{Bài 4.} A. \quad \textbf{Bài 5.} $20\sqrt7\approx 52{,}9$ km.\par
-\textbf{Bài 6}$^{\star}$. $AD=\dfrac{2\cdot 6\cdot 9\cos 60^\circ}{6+9}=3{,}6$.\par
+\textbf{Bài 6.} a) S; b) Đ; c) Đ; d) S.  \textbf{Bài 7.} $BC=2\sqrt7\approx 5{,}3$.\par
+\textbf{Bài 8}$^{\star}$. $AD=\dfrac{2\cdot 6\cdot 9\cos 60^\circ}{6+9}=3{,}6$.\par
 \label{hetDapAn}
 \fi
 \end{document}

@@ -8,6 +8,8 @@
 %   \begin{cau}[khoảng trống]  ...  \end{cau}                % một câu, đánh số liên tục
 %   \ycau{...}                                               % ý a), b), c)... trong câu
 %   \four / \two / \one                                      % phương án A-D nếu là trắc nghiệm
+%   \ycau{...}\ds                                       % ý đúng/sai, có ô điền Đ/S cuối dòng
+%   \dapso                                               % ô đáp số cho câu trả lời ngắn
 %   \begin{cau*} ... \end{cau*}                              % câu đánh dấu nâng cao (ngôi sao)
 % Công tắc: \khoangtrongfalse = bỏ chỗ trống; \dongketrue = kẻ dòng chấm mờ;
 %           \hiendapanfalse = bỏ trang đáp án.
@@ -62,6 +64,9 @@
 \newcommand{\four}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{4}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2&\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
 \newcommand{\two}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}*{2}{>{\raggedright\arraybackslash}X}@{}}\textbf{A.} #1&\textbf{B.} #2\\[5pt]\textbf{C.} #3&\textbf{D.} #4\end{tabularx}}
 \newcommand{\one}[4]{\par\vspace{2pt}\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{}}\textbf{A.} #1\\[4pt]\textbf{B.} #2\\[4pt]\textbf{C.} #3\\[4pt]\textbf{D.} #4\end{tabularx}}
+
+\newcommand{\dapso}{\par\vspace{2pt}\hfill\textit{Đáp số:}~\fbox{\rule{0pt}{11pt}\hspace{2.6cm}}}
+\newcommand{\ds}{\hfill\fbox{\rule{0pt}{9pt}\hspace{0.5cm}}\ \,\textit{(Đ/S)}}
 
 \begin{document}
 \thispagestyle{dauTrang}
