@@ -216,8 +216,8 @@ def render_exam(questions: list[Question]) -> tuple[str, str]:
     return exam_text, "\n".join(answer_tex)
 
 
-def build_tex(questions: list[Question], so_de: str, ten_ki_thi: str, nam_hoc: str) -> str:
-    template = TEMPLATE.read_text(encoding="utf-8")
+def build_tex(questions: list[Question], so_de: str, ten_ki_thi: str, nam_hoc: str, template_path: Path = TEMPLATE) -> str:
+    template = template_path.read_text(encoding="utf-8")
     head = template[: template.index("% ===================== PHẦN I =====================")]
     head = re.sub(r"\\newcommand\{\\tenKiThi\}\{.*?\}", lambda m: "\\newcommand{\\tenKiThi}{" + ten_ki_thi + "}", head)
     head = re.sub(r"\\newcommand\{\\soDe\}\{.*?\}", lambda m: "\\newcommand{\\soDe}{" + so_de + "}", head)
@@ -225,8 +225,9 @@ def build_tex(questions: list[Question], so_de: str, ten_ki_thi: str, nam_hoc: s
     exam, answers = render_exam(questions)
     return (
         head + exam + "\n\\label{hetDe}\n\n% ===================== ĐÁP ÁN =====================\n"
+        "\\providecommand{\\bangDapAnStyle}{}% template cũ không có kiểu bảng riêng\n"
         "\\ifhiendapan\n\\newpage\\pagestyle{dapan}\\setcounter{page}{1}\n"
-        "\\begin{center}\\textbf{\\large ĐÁP ÁN -- ĐỀ SỐ \\soDe}\\end{center}\n\n"
+        "\\begin{center}\\textbf{\\large ĐÁP ÁN -- ĐỀ SỐ \\soDe}\\end{center}\n\\bangDapAnStyle\n\n"
         + answers + "\n\\label{hetDapAn}\n\\fi\n\\end{document}\n"
     )
 
@@ -279,6 +280,8 @@ def main() -> int:
     parser.add_argument("--so-de", default="N")
     parser.add_argument("--ten-ki-thi", default="ĐỀ ÔN THI GIỮA KÌ I")
     parser.add_argument("--nam-hoc", default="2026 -- 2027")
+    parser.add_argument("--template", type=Path, default=TEMPLATE,
+                        help="mặc định templates/de_on_thi.tex; dùng templates/de_on_thi_minimal.tex cho khung lời giải có ô li")
     parser.add_argument("--tach-pdf", action="store_true", help="tách PDF đã biên dịch thành _Exam.pdf và _Ans.pdf")
     args = parser.parse_args()
 
@@ -293,7 +296,8 @@ def main() -> int:
         print("\n".join(errors), file=sys.stderr)
         return 1
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(build_tex(questions, args.so_de, args.ten_ki_thi, args.nam_hoc), encoding="utf-8")
+    template = args.template if args.template.is_absolute() else BASE_DIR / args.template
+    args.out.write_text(build_tex(questions, args.so_de, args.ten_ki_thi, args.nam_hoc, template), encoding="utf-8")
     print(f"Đã ghi {args.out} ({len(questions)} câu)")
     return 0
 

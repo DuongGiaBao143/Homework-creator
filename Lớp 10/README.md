@@ -63,6 +63,7 @@ Thêm tài liệu lớp 10 vào đúng nhánh trong `Nguon_Tai_Lieu/`, rồi ch�
 | `scripts/md_sang_tex_on_thi.py` | Đổ đề Markdown (12+2+4+3, agent soạn) vào `templates/de_on_thi.tex`, kiểm đủ câu và cân bằng đáp án, tách PDF đề và đáp án (`--tach-pdf` sau khi chạy pdflatex hai lần) |
 | `templates/de_mau.tex` | Khung LaTeX để viết đề |
 | `templates/de_on_thi.tex` | Đề ôn thi có khoảng trống trình bày (12 TN + 2 Đ/S + 4 TLN + 3 TL) |
+| `templates/de_on_thi_minimal.tex` | Như `de_on_thi.tex` nhưng giao diện Slate-Navy của `de_mau_minimal.tex`, khung "Lời giải" bo tròn có ô li 5 mm (`\olifalse` bỏ ô li, `\khoangtrongfalse` bỏ khung). Dùng với `md_sang_tex_on_thi.py --template templates/de_on_thi_minimal.tex` |
 | `templates/btvn.tex` | Bài tập về nhà, số câu không cố định; hỗ trợ tự luận, trắc nghiệm, đúng/sai, trả lời ngắn |
 
 Chỉ mục dùng **SQLite FTS5/BM25**, tìm từ khóa tiếng Việt có/không dấu; chưa có embedding hay LLM local tự sinh lời giải. Đây là cơ chế truy xuất tương tự bộ lớp 12, thêm SGK đối chiếu và kiểm soát phạm vi. Không cài vector database hay tải model.
