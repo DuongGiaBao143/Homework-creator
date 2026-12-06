@@ -78,13 +78,13 @@
 ### I.9
 - Nguồn: `I_9_NL-p5-c14.png`
 - Mức độ: VD
-- Đề: Cho hình bình hành $ABCD$ có $AB = 6$, $AD = 4$ và góc $\widehat{BAD} = 60^\circ$. Gọi $M$ là trung điểm của cạnh $BC$, $N$ là điểm thuộc cạnh $CD$ sao cho $CN = 1$. Giá trị của tích vô hướng $ec{AM}\cdotec{BN}$ bằng
+- Đề: Cho hình bình hành $ABCD$ có $AB = 6$, $AD = 4$ và góc $\widehat{BAD} = 60^\circ$. Gọi $M$ là trung điểm của cạnh $BC$, $N$ là điểm thuộc cạnh $CD$ sao cho $CN = 1$. Giá trị của tích vô hướng $\vec{AM}\cdot\vec{BN}$ bằng
 - A. $13$. B. $11$. C. $-13$. D. $15$.
 - Đáp án: A
-- Lời giải: Chọn hệ trục tọa độ $Oxy$ với gốc $O$ tại đỉnh $A(0; 0)$, tia $Ox$ trùng tia $AB$, tia $Oy$ vuông góc với $AB$ tại $A$ và hướng về nửa mặt phẳng bờ $AB$ chứa điểm $D$. Khi đó $B(6; 0)$, $D(4\cos 60^\circ; 4\sin 60^\circ) = (2; 2\sqrt{3})$, $C = B + ec{AD} = (8; 2\sqrt{3})$.
+- Lời giải: Chọn hệ trục tọa độ $Oxy$ với gốc $O$ tại đỉnh $A(0; 0)$, tia $Ox$ trùng tia $AB$, tia $Oy$ vuông góc với $AB$ tại $A$ và hướng về nửa mặt phẳng bờ $AB$ chứa điểm $D$. Khi đó $B(6; 0)$, $D(4\cos 60^\circ; 4\sin 60^\circ) = (2; 2\sqrt{3})$, $C = B + \vec{AD} = (8; 2\sqrt{3})$.
   - $M$ là trung điểm $BC$ nên $M(7; \sqrt{3})$.
-  - $N$ thuộc cạnh $CD$ với $CN = 1$, $ec{CD} = (-6; 0)$ nên $ec{CN} = rac{1}{6}ec{CD} = (-1; 0) \implies N(7; 2\sqrt{3})$.
-  Suy ra $ec{AM} = (7; \sqrt{3})$ và $ec{BN} = (1; 2\sqrt{3})$. Vậy $ec{AM}\cdotec{BN} = 7\cdot 1 + \sqrt{3}\cdot 2\sqrt{3} = 13$.
+  - $N$ thuộc cạnh $CD$ với $CN = 1$, $\vec{CD} = (-6; 0)$ nên $\vec{CN} = \frac{1}{6}\vec{CD} = (-1; 0) \implies N(7; 2\sqrt{3})$.
+  Suy ra $\vec{AM} = (7; \sqrt{3})$ và $\vec{BN} = (1; 2\sqrt{3})$. Vậy $\vec{AM}\cdot\vec{BN} = 7\cdot 1 + \sqrt{3}\cdot 2\sqrt{3} = 13$.
 
 ### I.10
 - Nguồn: `I_10_NL-p5-c19.png`
@@ -113,15 +113,14 @@
 
 ### I.12
 - Nguồn: `I_12_NL-p11-c4.png`
-- Mức độ: VDC
-- Đề: Cho hình vuông $ABCD$ cạnh bằng $6$. Gọi $E$ là trung điểm của cạnh $AB$ và $F$ là trung điểm của cạnh $BC$. Khi điểm $M$ di động trên đường tròn nội tiếp hình vuông $ABCD$ (đường tròn tiếp xúc với cả bốn cạnh của hình vuông), giá trị lớn nhất của biểu thức $P = 4ME^2 + 3MF^2$ bằng
-- A. $198$. B. $216$. C. $252$. D. $315$.
+- Mức độ: VD
+- Đề: Cho hình vuông $ABCD$ cạnh bằng $6$. Gọi $E$ là trung điểm của cạnh $AB$ và $F$ là trung điểm của cạnh $BC$. Khi điểm $M$ di động trên cạnh $CD$, giá trị nhỏ nhất của biểu thức $T = ME^2 + 2MF^2$ bằng
+- A. $54$. B. $60$. C. $63$. D. $72$.
 - Đáp án: B
-- Lời giải: Chọn hệ trục tọa độ $Oxy$ có gốc $O$ là tâm hình vuông $ABCD$, tia $Ox$ song song với $\vec{AB}$, tia $Oy$ song song với $\vec{DA}$. Khi đó $A(-3; 3)$, $B(3; 3)$, $C(3; -3)$, $D(-3; -3)$, trung điểm $E$ của $AB$ là $E(0; 3)$ và trung điểm $F$ của $BC$ là $F(3; 0)$.
-  Đường tròn nội tiếp hình vuông có tâm $O(0; 0)$, bán kính $r = 3$ nên $M(x; y)$ thỏa mãn $x^2 + y^2 = 9$.
-  Ta có $P = 4[x^2 + (y - 3)^2] + 3[(x - 3)^2 + y^2] = 7(x^2 + y^2) - 18x - 24y + 63 = 126 - 6(3x + 4y)$.
-  Áp dụng bất đẳng thức Bunyakovsky (Cauchy–Schwarz): $|3x + 4y| \le \sqrt{(3^2 + 4^2)(x^2 + y^2)} = 5\cdot 3 = 15$, suy ra $-15 \le 3x + 4y \le 15$.
-  Do đó $P \le 126 - 6(-15) = 216$. Dấu bằng xảy ra tại $M\left(-\frac{9}{5}; -\frac{12}{5}\right)$. Vậy $P_{\max} = 216$.
+- Lời giải: Chọn hệ trục tọa độ $Oxy$ có gốc $O$ là tâm hình vuông $ABCD$, tia $Ox$ song song với $\vec{AB}$, tia $Oy$ song song với $\vec{DA}$. Khi đó $A(-3; 3)$, $B(3; 3)$, $C(3; -3)$, $D(-3; -3)$, $E(0; 3)$ và $F(3; 0)$.
+  Vì $M$ thuộc cạnh $CD$ nên $M(x; -3)$ với $-3 \le x \le 3$. Ta có $ME^2 = x^2 + 36$ và $MF^2 = (x - 3)^2 + 9 = x^2 - 6x + 18$.
+  Suy ra $T = x^2 + 36 + 2(x^2 - 6x + 18) = 3x^2 - 12x + 72 = 3(x - 2)^2 + 60$.
+  Hàm số bậc hai này đạt giá trị nhỏ nhất tại đỉnh $x = 2 \in [-3; 3]$, và $T_{\min} = 60$.
 
 ### II.1
 - Nguồn: `II_1_NL-p53-c2.png`
@@ -162,35 +161,30 @@
 
 ### III.4
 - Nguồn: `III_4_NL-p4-c7.png`
-- Mức độ: VDC
-- Đề: Cho hình chữ nhật $ABCD$ có $AB = 8$ và $AD = 6$. Xét điểm $M$ thay đổi trong mặt phẳng $(ABCD)$ sao cho $\vec{MA}\cdot\vec{MC} + \vec{MB}\cdot\vec{MD} = -32$. Giá trị lớn nhất của biểu thức $T = 2MA^2 - MC^2$ bằng bao nhiêu?
-- Đáp số: `124`
-- Lời giải: Chọn hệ trục tọa độ $Oxy$ có gốc $O$ là tâm hình chữ nhật $ABCD$, tia $Ox$ song song với $\vec{AB}$, tia $Oy$ song song với $\vec{DA}$. Khi đó $A(-4; 3)$, $B(4; 3)$, $C(4; -3)$, $D(-4; -3)$. Đặt $M(x; y)$, ta có:
-  $\vec{MA}\cdot\vec{MC} = (-4-x)(4-x) + (3-y)(-3-y) = x^2 + y^2 - 25$, và tương tự $\vec{MB}\cdot\vec{MD} = x^2 + y^2 - 25$.
-  Giả thiết suy ra $2(x^2 + y^2) - 50 = -32 \iff x^2 + y^2 = 9$.
-  Khi đó $T = 2[(x+4)^2 + (y-3)^2] - [(x-4)^2 + (y+3)^2] = (x^2 + y^2) + 24x - 18y + 25 = 34 + 6(4x - 3y)$.
-  Theo bất đẳng thức Bunyakovsky (Cauchy–Schwarz): $|4x - 3y| \le \sqrt{(4^2 + (-3)^2)(x^2 + y^2)} = \sqrt{25\cdot 9} = 15$, nên $T \le 34 + 6\cdot 15 = 124$. Dấu bằng đạt được tại $M\left(\frac{12}{5}; -\frac{9}{5}\right)$. Vậy $T_{\max} = 124$.
+- Mức độ: VD
+- Đề: Cho hình chữ nhật $ABCD$ có $AB = 8$ và $AD = 6$. Hai điểm $M, N$ chuyển động lần lượt trên các cạnh $AB$ và $BC$ sao cho $AM = BN = x$ ($0 \le x \le 6$). Giá trị nhỏ nhất của $MN^2$ bằng bao nhiêu?
+- Đáp số: `32`
+- Lời giải: Chọn hệ trục tọa độ $Oxy$ có gốc $O$ trùng $A$, tia $Ox$ trùng tia $AB$, tia $Oy$ trùng tia $AD$. Khi đó $A(0; 0)$, $B(8; 0)$, $C(8; 6)$, $M(x; 0)$ và $N(8; x)$. Suy ra $\vec{MN} = (8 - x; x)$ và $MN^2 = (8 - x)^2 + x^2 = 2x^2 - 16x + 64 = 2(x - 4)^2 + 32$. Hàm số bậc hai này đạt giá trị nhỏ nhất tại đỉnh $x = 4 \in [0; 6]$, nên $MN^2_{\min} = 32$.
 
 ### IV.1
 - Nguồn: `IV_1_KT-p85-c6.png`
 - Mức độ: VD
 - Đề: Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(1; 2)$ và $B(10; 10)$.
     a) Tìm tọa độ các điểm $C$ thuộc trục $Ox$ sao cho tam giác $ABC$ vuông tại $C$.
-    b) Tìm tọa độ điểm $M$ thuộc trục $Ox$ sao cho chu vi tam giác $ABM$ đạt giá trị nhỏ nhất và tính giá trị nhỏ nhất đó.
-    c) Tìm tọa độ điểm $P$ thuộc trục $Ox$ sao cho $|PA - PB|$ đạt giá trị lớn nhất và tính giá trị lớn nhất đó.
+    b) Tìm tọa độ điểm $M$ thuộc trục $Ox$ sao cho $MA^2 + MB^2$ đạt giá trị nhỏ nhất và tính giá trị nhỏ nhất đó.
+    c) Tính diện tích tam giác $ABC$, với $C$ là điểm có hoành độ nhỏ hơn trong hai điểm tìm được ở câu a).
 - Lời giải:
     a) Gọi $C(c; 0) \in Ox$. Ta có $\vec{CA} = (1 - c; 2)$, $\vec{CB} = (10 - c; 10)$.
     Tam giác $ABC$ vuông tại $C$ khi và chỉ khi $\vec{CA}\cdot\vec{CB} = 0$ (và $A, B, C$ không thẳng hàng, luôn thỏa do $y_A, y_B > 0$).
     Phương trình: $(1 - c)(10 - c) + 2\cdot 10 = 0 \iff c^2 - 11c + 30 = 0 \iff c = 5$ hoặc $c = 6$.
     Vậy có hai điểm thỏa mãn là $C(5; 0)$ và $C(6; 0)$.
-    b) Chu vi tam giác $ABM$ là $AB + MA + MB$. Vì $AB = \sqrt{(10-1)^2 + (10-2)^2} = \sqrt{145}$ không đổi nên chu vi nhỏ nhất khi và chỉ khi $MA + MB$ nhỏ nhất.
-    Vì $A(1; 2)$ và $B(10; 10)$ nằm cùng phía đối với trục $Ox$ ($y_A > 0, y_B > 0$), gọi $A'(1; -2)$ là điểm đối xứng với $A$ qua $Ox$. Với mọi $M(m; 0) \in Ox$, ta có $MA = MA'$, nên $MA + MB = MA' + MB \ge A'B = \sqrt{(10-1)^2 + (10+2)^2} = \sqrt{81 + 144} = 15$.
-    Dấu bằng xảy ra khi $M$ là giao điểm của đoạn $A'B$ với $Ox$, tức $\vec{A'M} = (m - 1; 2)$ cùng phương $\vec{A'B} = (9; 12) \iff \frac{m-1}{9} = \frac{2}{12} \iff m = \frac{5}{2}$.
-    Vậy $M\left(\frac{5}{2}; 0\right)$ và chu vi nhỏ nhất của $\triangle ABM$ là $15 + \sqrt{145}$.
-    c) Theo bất đẳng thức tam giác, với mọi $P(p; 0) \in Ox$ ta có $|PA - PB| \le AB = \sqrt{145}$.
-    Dấu bằng xảy ra khi $P, A, B$ thẳng hàng (vì $A, B$ cùng phía với $Ox$ nên đường thẳng $AB$ cắt $Ox$ tại một điểm nằm ngoài đoạn $AB$).
-    Ta có $\vec{AP} = (p - 1; -2)$ cùng phương $\vec{AB} = (9; 8) \iff \frac{p-1}{9} = \frac{-2}{8} \iff p = -\frac{5}{4}$.
-    Vậy $P\left(-\frac{5}{4}; 0\right)$ và giá trị lớn nhất của $|PA - PB|$ bằng $\sqrt{145}$.
+    b) Gọi $M(m; 0) \in Ox$. Ta có $MA^2 = (m - 1)^2 + 4$ và $MB^2 = (m - 10)^2 + 100$.
+    Suy ra $MA^2 + MB^2 = 2m^2 - 22m + 205 = 2\left(m - \frac{11}{2}\right)^2 + \frac{289}{2}$.
+    Hàm số bậc hai này đạt giá trị nhỏ nhất tại đỉnh $m = \frac{11}{2}$.
+    Vậy $M\left(\frac{11}{2}; 0\right)$ và giá trị nhỏ nhất của $MA^2 + MB^2$ bằng $\frac{289}{2}$.
+    c) Điểm có hoành độ nhỏ hơn là $C(5; 0)$. Khi đó $\vec{CA} = (-4; 2)$, $\vec{CB} = (5; 10)$ và $\vec{CA}\cdot\vec{CB} = -20 + 20 = 0$ nên tam giác $ABC$ vuông tại $C$.
+    Ta có $CA = \sqrt{16 + 4} = 2\sqrt{5}$ và $CB = \sqrt{25 + 100} = 5\sqrt{5}$.
+    Diện tích $S_{\triangle ABC} = \frac{1}{2}CA\cdot CB = \frac{1}{2}\cdot 2\sqrt{5}\cdot 5\sqrt{5} = 25$.
 
 ### IV.2
 - Nguồn: `IV_2_NL-p25-c2.png`
@@ -221,7 +215,7 @@
 - Đề: Trong mặt phẳng tọa độ $Oxy$, cho điểm $M(2; 4)$ và hai điểm $A(a; 0)$, $B(0; b)$ thay đổi trên hai tia $Ox, Oy$ ($a > 0, b > 0$) sao cho tam giác $MAB$ vuông tại $M$.
     a) Tìm hệ thức liên hệ giữa $a$ và $b$, và tính giá trị của $T = a^2 + b^2$ khi diện tích tam giác $MAB$ đạt giá trị nhỏ nhất.
     b) Tìm tọa độ các điểm $A, B$ khi diện tích tam giác $OAB$ đạt giá trị lớn nhất.
-    c) Tìm giá trị nhỏ nhất của tỉ số $K = \frac{S_{\triangle MAB}}{S_{\triangle OAB}}$ (với $S_{\triangle MAB}, S_{\triangle OAB}$ lần lượt là diện tích của hai tam giác $MAB$ và $OAB$).
+    c) Tìm tọa độ các điểm $A, B$ để tam giác $OAB$ cân tại $O$ và tính diện tích tam giác $OAB$ khi đó.
 - Lời giải:
     a) Ta có $\vec{MA} = (a - 2; -4)$ và $\vec{MB} = (-2; b - 4)$.
     Tam giác $MAB$ vuông tại $M$ khi và chỉ khi $\vec{MA}\cdot\vec{MB} = 0 \iff -2(a - 2) - 4(b - 4) = 0 \iff 2a + 4b = 20 \iff a + 2b = 10$.
@@ -232,8 +226,6 @@
     b) Diện tích tam giác vuông $OAB$ là $S_{\triangle OAB} = \frac{1}{2}ab = \frac{1}{2}(10 - 2b)b = b(5 - b) = -\left(b - \frac{5}{2}\right)^2 + \frac{25}{4} \le \frac{25}{4}$.
     Dấu bằng xảy ra khi $b = \frac{5}{2} \implies a = 5$ (thỏa mãn $0 < \frac{5}{2} < 5$).
     Vậy $S_{\triangle OAB}$ lớn nhất khi $A(5; 0)$ và $B\left(0; \frac{5}{2}\right)$.
-    c) Với $b \in (0; 5)$, ta có $K = \frac{S_{\triangle MAB}}{S_{\triangle OAB}} = \frac{(b - 4)^2 + 4}{b(5 - b)} = \frac{b^2 - 8b + 20}{5b - b^2} > 0$.
-    Xét hiệu:
-    $K - \frac{4}{5} = \frac{b^2 - 8b + 20}{5b - b^2} - \frac{4}{5} = \frac{9b^2 - 60b + 100}{5b(5 - b)} = \frac{(3b - 10)^2}{5b(5 - b)} \ge 0$.
-    Dấu bằng xảy ra khi $3b - 10 = 0 \iff b = \frac{10}{3} \in (0; 5)$ (khi đó $a = \frac{10}{3}$).
-    Vậy giá trị nhỏ nhất của $K$ bằng $\frac{4}{5}$.
+    c) Tam giác $OAB$ vuông tại $O$ và cân tại $O$ khi và chỉ khi $OA = OB \iff a = b$.
+    Thay vào hệ thức $a + 2b = 10$ ta được $3b = 10 \iff a = b = \frac{10}{3}$ (thỏa mãn $a, b > 0$).
+    Vậy $A\left(\frac{10}{3}; 0\right)$, $B\left(0; \frac{10}{3}\right)$ và $S_{\triangle OAB} = \frac{1}{2}ab = \frac{1}{2}\cdot\frac{100}{9} = \frac{50}{9}$.
