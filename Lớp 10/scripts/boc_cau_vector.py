@@ -43,6 +43,19 @@ SOURCES = {
         "label": "Trắc nghiệm đúng/sai vector - Giang Sơn",
         "margin": (5, 765),
     },
+    # Nguồn ngoài chương vectơ: cả file thuộc một chủ đề ("topic"), dùng cho đề tổng hợp cuối kì.
+    "HT": {
+        "file": "de-kiem-tra-theo-bai-hoc-chu-de-he-thuc-luong-trong-tam-giac.pdf",
+        "label": "Đề kiểm tra theo bài học - hệ thức lượng",
+        "margin": (40, 780),
+        "topic": "he_thuc_luong",
+    },
+    "BP": {
+        "file": "de-kiem-tra-theo-bai-hoc-chu-de-bpt-va-he-bpt-bac-nhat-hai-an.pdf",
+        "label": "Đề kiểm tra theo bài học - BPT bậc nhất hai ẩn",
+        "margin": (40, 780),
+        "topic": "bpt",
+    },
 }
 
 START_RE = re.compile(r"^\s*(Câu|Bài tập)\s*(\d+)\s*[.:]", re.IGNORECASE)
@@ -277,7 +290,7 @@ def extract_candidates(keep_proof: bool = False, sources: dict | None = None) ->
                     page=page,
                     qnum=region.qnum,
                     qtype=qtype,
-                    topics=detect_topics(region.text + " " + region.heading),
+                    topics=[info["topic"]] if "topic" in info else detect_topics(region.text + " " + region.heading),
                     hard=hard_score(region.text),
                     proof=is_proof(region.text),
                     snippet=re.sub(r"\s+", " ", region.text)[:160],
@@ -345,7 +358,7 @@ def build(out_dir: Path, plan: list[dict], seed: int, per_slot: int, keep_proof:
             entries.append({k: v for k, v in asdict(cand).items() if k != "segments"})
         result["slots"].append({**slot, "candidates": entries, "short": per_slot - len(entries)})
     (out_dir / "ung_vien.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    lines = [f"# Câu ứng viên đề vector (seed {seed})", "",
+    lines = [f"# Câu ứng viên (seed {seed})", "",
              f"Kho {len(pool)} câu. Ảnh trong `img/`. Điểm khó là heuristic, không phải mức độ thật.", ""]
     for slot in result["slots"]:
         lines.append(f"## {slot['slot']} - chủ đề {', '.join(slot['topics'])} - nguồn {'/'.join(slot['types'])} - khó >= {slot['min_hard']}")

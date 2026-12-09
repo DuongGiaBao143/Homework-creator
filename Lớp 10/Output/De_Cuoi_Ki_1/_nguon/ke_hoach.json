@@ -1,0 +1,246 @@
+[
+ {
+  "slot": "I.1",
+  "part": "I",
+  "topics": [
+   "he_thuc_luong"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.2",
+  "part": "I",
+  "topics": [
+   "he_thuc_luong"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.3",
+  "part": "I",
+  "topics": [
+   "he_thuc_luong"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "I.4",
+  "part": "I",
+  "topics": [
+   "bpt"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.5",
+  "part": "I",
+  "topics": [
+   "bpt"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.6",
+  "part": "I",
+  "topics": [
+   "khai_niem"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.7",
+  "part": "I",
+  "topics": [
+   "tong_hieu"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "I.8",
+  "part": "I",
+  "topics": [
+   "tich_so"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "I.9",
+  "part": "I",
+  "topics": [
+   "toa_do"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.10",
+  "part": "I",
+  "topics": [
+   "toa_do"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "I.11",
+  "part": "I",
+  "topics": [
+   "tich_vo_huong"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 0
+ },
+ {
+  "slot": "I.12",
+  "part": "I",
+  "topics": [
+   "tich_vo_huong"
+  ],
+  "types": [
+   "TN"
+  ],
+  "min_hard": 2
+ },
+ {
+  "slot": "II.1",
+  "part": "II",
+  "topics": [
+   "bpt"
+  ],
+  "types": [
+   "DS"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "II.2",
+  "part": "II",
+  "topics": [
+   "toa_do",
+   "tich_vo_huong"
+  ],
+  "types": [
+   "DS"
+  ],
+  "min_hard": 2
+ },
+ {
+  "slot": "III.1",
+  "part": "III",
+  "topics": [
+   "he_thuc_luong"
+  ],
+  "types": [
+   "TLN",
+   "TN",
+   "TL"
+  ],
+  "min_hard": 2
+ },
+ {
+  "slot": "III.2",
+  "part": "III",
+  "topics": [
+   "bpt"
+  ],
+  "types": [
+   "TLN",
+   "TN",
+   "TL"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "III.3",
+  "part": "III",
+  "topics": [
+   "tong_hieu",
+   "tich_so"
+  ],
+  "types": [
+   "TLN",
+   "TN",
+   "TL"
+  ],
+  "min_hard": 2
+ },
+ {
+  "slot": "III.4",
+  "part": "III",
+  "topics": [
+   "tich_vo_huong"
+  ],
+  "types": [
+   "TLN",
+   "TN",
+   "TL"
+  ],
+  "min_hard": 2
+ },
+ {
+  "slot": "IV.1",
+  "part": "IV",
+  "topics": [
+   "he_thuc_luong"
+  ],
+  "types": [
+   "TL",
+   "TLN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "IV.2",
+  "part": "IV",
+  "topics": [
+   "bpt"
+  ],
+  "types": [
+   "TL",
+   "TLN"
+  ],
+  "min_hard": 1
+ },
+ {
+  "slot": "IV.3",
+  "part": "IV",
+  "topics": [
+   "toa_do"
+  ],
+  "types": [
+   "TL",
+   "TLN"
+  ],
+  "min_hard": 2
+ }
+]

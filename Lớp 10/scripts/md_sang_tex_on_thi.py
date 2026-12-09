@@ -56,8 +56,9 @@ def parse_markdown(text: str) -> list[Question]:
             continue
         if current is None:
             continue
-        # Dòng thụt lề là phần tiếp theo của trường trước (nhiều ý, công thức nhiều dòng).
-        if raw.startswith("  ") or not raw.strip():
+        # Dòng không mở trường mới (thụt lề hoặc không bắt đầu bằng "- ") là phần tiếp theo của
+        # trường trước: liệt kê khẳng định, công thức nhiều dòng, lời giải nhiều đoạn.
+        if raw.startswith("  ") or not raw.startswith("- "):
             if key and raw.strip():
                 if key.startswith("stmt:"):
                     letter = key[5:]
@@ -66,8 +67,6 @@ def parse_markdown(text: str) -> list[Question]:
                     current.statements[idx] = (a, b, c, d + "\n" + raw.strip())
                 else:
                     current.fields[key] += "\n" + raw.rstrip()
-            continue
-        if not raw.startswith("- "):
             continue
         body = raw[2:]
         stmt = re.match(r"^([a-d])\)\s+(.*?)\s*\((Đúng|Sai)\)\s*-\s*(.*)$", body, re.DOTALL)
