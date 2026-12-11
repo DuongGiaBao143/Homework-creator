@@ -1,0 +1,688 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[Path=C:/Windows/Fonts/,UprightFont=times.ttf,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.7cm,headheight=17pt]{geometry}
+\usepackage{enumitem,array,graphicx,tikz,fancyhdr,needspace}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% Sửa số đề và số trang đề thực tế sau khi biên dịch/tách PDF.
+\newcommand{\soDe}{19}
+\newcommand{\soTrangDe}{4}
+\newcommand{\maDe}{\ifnum\soDe<1000 0\fi\ifnum\soDe<100 0\fi\ifnum\soDe<10 0\fi\soDe}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textbf{HƯỚNG TỚI THPTQG 2027}}
+\rhead{\small\textit{Biên soạn: Dương Gia Bảo}}
+\rfoot{\small Trang \thepage/\soTrangDe\ - Mã đề: \maDe}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{answers}{\rfoot{\small Trang \thepage\ - Mã đề: \maDe}}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=8pt,topsep=5pt}
+\setlist[enumerate,2]{label=\alph*),leftmargin=*,itemsep=3pt,topsep=3pt}
+\newcommand{\bonpa}[4]{\par\nobreak\smallskip\nobreak\noindent
+\begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+\textbf{A.} #1 & \textbf{B.} #2\\[8pt]
+\textbf{C.} #3 & \textbf{D.} #4\end{tabular}}
+\newcommand{\loigiai}[1]{\par\medskip\Needspace{4\baselineskip}\noindent\textbf{#1}\par\nobreak}
+\newcommand{\dd}{\,\mathrm{d}x}
+\begin{document}
+\thispagestyle{firstpage}
+\noindent
+\begin{minipage}[t]{0.35\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{HƯỚNG TỚI THPTQG 2027}}\\[5pt]
+    \textit{Biên soạn: Dương Gia Bảo}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{5pt}%
+    \fbox{\begin{minipage}{0.83\linewidth}
+        \centering
+        {\fontsize{13}{15}\selectfont\textbf{ĐỀ ÔN TẬP}\\[2pt]\textbf{CHÍNH THỨC}}\\[5pt]
+        \textit{(Đề thi gồm có \ifnum\soTrangDe<10 0\fi\soTrangDe\ trang)}
+    \end{minipage}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.63\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{KỲ KHẢO SÁT CHẤT LƯỢNG LỚP 12}\\[2pt]
+    \textbf{NĂM HỌC 2026 - 2027}}\\[6pt]
+    {\fontsize{14}{16}\selectfont\textbf{Môn: TOÁN - Lớp 12 (ĐỀ SỐ \soDe)}}\\[5pt]
+    {\fontsize{11.5}{13}\selectfont\textit{Thời gian làm bài: 90 phút, không kể thời gian giao đề}}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{6pt}%
+    \fbox{\makebox[3cm]{\fontsize{14}{16}\selectfont\textbf{Mã đề: \maDe}}}
+\end{minipage}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+\noindent\textit{Họ và tên học sinh:}\dotfill\hspace{1cm}\textit{Lớp:}\makebox[3.5cm]{\dotfill}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+
+\textbf{PHẦN I.} Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+\begin{enumerate}
+    \item Hàm số $y=\dfrac{x^2+3}{x-1}$ nghịch biến trên khoảng nào dưới đây?
+    \bonpa{$(-1;3)$}{$(1;3)$}{$(3;+\infty)$}{$(-\infty;-1)$}
+
+    \item Đường tiệm cận xiên của đồ thị hàm số $y=\dfrac{2x^2-x+3}{x+1}$ có phương trình là
+    \bonpa{$y=2x+1$}{$y=2x-1$}{$y=2x+3$}{$y=2x-3$}
+
+    \item Cho $F(x)$ là một nguyên hàm của hàm số $f(x)=3x^2+\dfrac1x$ trên $(0;+\infty)$ và $F(1)=3$. Giá trị của $F(2)$ bằng
+    \bonpa{$10+\ln 2$}{$11+\ln 2$}{$7+\ln 2$}{$10-\ln 2$}
+
+    \item Giá trị của tích phân $\displaystyle\int_0^3\left|x^2-2x\right|\dd$ bằng
+    \bonpa{$0$}{$\dfrac43$}{$\dfrac83$}{$4$}
+
+    \item Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(1;2;-1)$, $B(2;-1;3)$, $C(-4;7;5)$. Chân đường phân giác trong của góc $B$ của tam giác $ABC$ là điểm
+    \bonpa{$D\left(-\dfrac32;\dfrac92;2\right)$}{$D\left(-\dfrac23;\dfrac{11}3;1\right)$}{$D\left(-\dfrac73;\dfrac{16}3;3\right)$}{$D\left(\dfrac23;\dfrac{11}3;1\right)$}
+
+    \item Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua $M(1;2;3)$ và cắt các trục $Ox,Oy,Oz$ lần lượt tại ba điểm $A,B,C$ khác $O$ sao cho $M$ là trực tâm của tam giác $ABC$. Phương trình của $(P)$ là
+    \bonpa{$x+2y+3z-14=0$}{$\dfrac x1+\dfrac y2+\dfrac z3=1$}{$\dfrac x3+\dfrac y6+\dfrac z9=1$}{$x+2y+3z-6=0$}
+
+    \item Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, cạnh bên $SA$ vuông góc với đáy và $SA=a\sqrt2$. Khoảng cách giữa hai đường thẳng $BD$ và $SC$ bằng
+    \bonpa{$a$}{$\dfrac{a\sqrt2}{2}$}{$\dfrac{a\sqrt3}{3}$}{$\dfrac a2$}
+
+    \item Cho mẫu số liệu ghép nhóm
+    \begin{center}
+    \begin{tabular}{|c|c|c|c|c|}\hline
+    Nhóm & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$\\\hline
+    Tần số & $3$ & $7$ & $7$ & $3$\\\hline
+    \end{tabular}
+    \end{center}
+    Phương sai của mẫu số liệu ghép nhóm đó bằng
+    \bonpa{$4$}{$1{,}84$}{$3{,}4$}{$17$}
+
+    \item Cho hai biến cố $A,B$ có $P(A)=0{,}6$, $P(B)=0{,}5$ và $P(A\cup B)=0{,}9$. Giá trị của $P(A\mid\overline B)$ bằng
+    \bonpa{$0{,}4$}{$0{,}8$}{$0{,}6$}{$0{,}2$}
+
+    \item Số nghiệm nguyên của bất phương trình $\left(2^{x^2}-4^{x+4}\right)\left[3-\log_2(x+5)\right]\ge 0$ là
+    \bonpa{$3$}{$4$}{$6$}{$5$}
+
+    \item Có bao nhiêu giá trị nguyên của tham số $m\in[-20;20]$ để hàm số $y=\dfrac{x^2-mx+4}{x-1}$ đồng biến trên khoảng $(2;+\infty)$?
+    \bonpa{$17$}{$16$}{$25$}{$24$}
+
+    \item Có bao nhiêu số nguyên dương $y$ sao cho ứng với mỗi $y$ có không quá $10$ số nguyên $x$ thỏa mãn $\left(2^{x+2}-\sqrt2\right)\left(2^x-y\right)<0$?
+    \bonpa{$1024$}{$256$}{$512$}{$511$}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN II.} Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+\begin{enumerate}
+    \item Cho hàm số $y=\dfrac{x^2-x+4}{x-1}$ có đồ thị $(C)$. Gọi $I$ là giao điểm hai đường tiệm cận của $(C)$. Một tiếp tuyến bất kỳ của $(C)$ cắt tiệm cận đứng tại $P$ và cắt tiệm cận xiên tại $Q$.
+    \begin{enumerate}
+        \item Đường tiệm cận xiên của $(C)$ là đường thẳng $y=x$.
+        \item Giá trị cực đại của hàm số lớn hơn giá trị cực tiểu của hàm số.
+        \item Diện tích tam giác $IPQ$ bằng $8$ với mọi tiếp tuyến.
+        \item Chu vi nhỏ nhất của tam giác $IPQ$ nhỏ hơn $13$.
+    \end{enumerate}
+
+    \item \begin{minipage}[t]{0.55\linewidth}
+    Một mê cung gồm sáu ô như hình bên. Hai ô có chung một bức tường thì thông nhau bằng đúng một cửa trên bức tường đó. Anh Sơn xuất phát từ Phòng 1. Ở mỗi phòng, anh chọn ngẫu nhiên một trong các cửa của phòng đó (kể cả cửa vừa đi vào) với xác suất như nhau; mỗi lần qua cửa là một lượt đi. Trò chơi kết thúc ngay khi anh vào ô Kho báu hoặc ô Bẫy.
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.42\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Room fills & B&W-distinct patterns
+  \fill[white] (0,0) rectangle (6,3);
+  % Kho bau (top-left): warm gold tint + dots
+  \fill[orange!18!yellow!28] (0,1.5) rectangle (2,3);
+  \fill[pattern=dots, pattern color=orange!70!black!65] (0,1.5) rectangle (2,3);
+  % Bay (bottom-right): soft red-orange tint + diagonal hatch
+  \fill[red!14!orange!10] (4,0) rectangle (6,1.5);
+  \fill[pattern=north east lines, pattern color=red!55!black!45] (4,0) rectangle (6,1.5);
+
+
+  % Internal walls with 7 clear door openings
+  \begin{scope}[blue!40!black, line width=1.4pt, line cap=butt]
+    % Vertical internal walls (4 doors)
+    \draw (2,0) -- (2,0.50) (2,1.00) -- (2,2.00) (2,2.50) -- (2,3);
+    \draw (4,0) -- (4,0.50) (4,1.00) -- (4,2.00) (4,2.50) -- (4,3);
+    % Horizontal internal wall (3 doors)
+    \draw (0,1.5) -- (0.70,1.5) (1.30,1.5) -- (2.70,1.5)
+          (3.30,1.5) -- (4.70,1.5) (5.30,1.5) -- (6,1.5);
+  \end{scope}
+
+  % Small door jamb ticks for clarity
+  \begin{scope}[blue!40!black, line width=0.9pt]
+    \foreach \x in {2,4}{
+      \foreach \y in {0.50,1.00,2.00,2.50}{
+        \draw (\x-0.06,\y) -- (\x+0.06,\y);
+      }
+    }
+    \foreach \x in {0.70,1.30,2.70,3.30,4.70,5.30}{
+      \draw (\x,1.44) -- (\x,1.56);
+    }
+  \end{scope}
+
+  % Solid outer walls (no doors)
+  \draw[blue!40!black, line width=1.8pt] (0,0) rectangle (6,3);
+
+  % Treasure chest icon in "Kho bau" (upper center)
+  \begin{scope}
+    \fill[brown!70!orange] (0.74,2.34) rectangle (1.26,2.54);
+    \fill[orange!75!brown] (0.72,2.54) -- (1.28,2.54)
+      arc[start angle=0, end angle=180, x radius=0.28, y radius=0.14] -- cycle;
+    \fill[yellow!80!orange] (0.84,2.34) rectangle (0.90,2.65);
+    \fill[yellow!80!orange] (1.10,2.34) rectangle (1.16,2.65);
+    \draw[brown!40!black, line width=0.7pt] (0.74,2.34) rectangle (1.26,2.54);
+    \draw[brown!40!black, line width=0.7pt] (0.72,2.54) -- (1.28,2.54)
+      arc[start angle=0, end angle=180, x radius=0.28, y radius=0.14] -- cycle;
+    \filldraw[fill=yellow!90!orange, draw=brown!40!black, line width=0.55pt]
+      (0.955,2.48) rectangle (1.045,2.58);
+    \fill[brown!35!black] (1.0,2.525) circle[radius=0.8pt];
+  \end{scope}
+
+  % Spike trap icon in "Bay" (lower center)
+  \begin{scope}
+    \filldraw[fill=gray!50!black, draw=black, line width=0.6pt]
+      (4.66,0.24) rectangle (5.34,0.34);
+    \foreach \sx in {4.68,4.84,5.00,5.16}{
+      \fill[gray!22] (\sx,0.34) -- (\sx+0.08,0.62) -- (\sx+0.16,0.34) -- cycle;
+      \fill[red!65!black!70] (\sx+0.08,0.34) -- (\sx+0.08,0.62) -- (\sx+0.16,0.34) -- cycle;
+      \draw[red!50!black, line width=0.65pt, line join=miter]
+        (\sx,0.34) -- (\sx+0.08,0.62) -- (\sx+0.16,0.34) -- cycle;
+    }
+  \end{scope}
+
+  % Room labels
+  \node[font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1,
+        inner sep=1.5pt, rounded corners=1.2pt] at (1.0,1.96) {Kho báu};
+  \node[font=\small] at (3.0,2.25) {Phòng 1};
+  \node[font=\small] at (5.0,2.25) {Phòng 2};
+  \node[font=\small] at (1.0,0.75) {Phòng 3};
+  \node[font=\small] at (3.0,0.75) {Phòng 4};
+  \node[font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1,
+        inner sep=1.5pt, rounded corners=1.2pt] at (5.0,1.03) {Bẫy};
+\end{tikzpicture}}
+    \end{minipage}
+    \begin{enumerate}
+        \item Xác suất anh Sơn vào Kho báu ngay ở lượt đi đầu tiên bằng $\dfrac13$.
+        \item Xác suất trò chơi kết thúc đúng sau hai lượt đi bằng $\dfrac16$.
+        \item Xác suất anh Sơn tìm được kho báu bằng $\dfrac47$.
+        \item Biết anh Sơn tìm được kho báu, xác suất anh chưa từng đi vào Phòng 4 bằng $0{,}7$.
+    \end{enumerate}
+
+    \item \begin{minipage}[t]{0.55\linewidth}
+    Trong không gian $Oxyz$ (đơn vị: km), một trạm ra-đa đặt tại gốc $O$ phát hiện được mọi vật cách $O$ không quá $17$ km. Tại thời điểm $t$ (phút), $t\ge0$, máy bay thứ nhất ở vị trí $M(-20+5t;\,9;\,12)$, máy bay thứ hai ở vị trí $N(9;\,-24+4t;\,12)$.
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.42\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Perspective ground plane (edges parallel to the two perpendicular flight paths)
+  \fill[teal!8!gray!10] (-2.90,-0.04) -- (1.20,-0.80) -- (2.90,0.04) -- (-1.20,0.80) -- cycle;
+  \fill[pattern=horizontal lines, pattern color=gray!22]
+    (-2.90,-0.04) -- (1.20,-0.80) -- (2.90,0.04) -- (-1.20,0.80) -- cycle;
+  \draw[gray!60, line width=0.65pt]
+    (-2.90,-0.04) -- (1.20,-0.80) -- (2.90,0.04) -- (-1.20,0.80) -- cycle;
+
+  % Hemisphere detection zone centered at O=(0,0), radius 1.60
+  \draw[blue!55!black!70, dashed, line width=0.65pt]
+    (1.60,0) arc[start angle=0, end angle=180, x radius=1.60, y radius=0.48];
+  \shade[inner color=cyan!12, outer color=blue!45!teal, fill opacity=0.28]
+    (1.60,0) arc[start angle=0, end angle=180, radius=1.60]
+    arc[start angle=180, end angle=360, x radius=1.60, y radius=0.48] -- cycle;
+  \fill[pattern=dots, pattern color=blue!55!black, opacity=0.24]
+    (1.60,0) arc[start angle=0, end angle=180, radius=1.60]
+    arc[start angle=180, end angle=360, x radius=1.60, y radius=0.48] -- cycle;
+  % Subtle latitude ring on dome for 3D depth in both color and B&W
+  \draw[blue!55!black!35, dashed, line width=0.45pt]
+    (1.336,0.88) arc[start angle=0, end angle=180, x radius=1.336, y radius=0.38];
+  \draw[blue!55!black!55, line width=0.5pt]
+    (-1.336,0.88) arc[start angle=180, end angle=360, x radius=1.336, y radius=0.38];
+  % Front base rim and dome silhouette
+  \draw[blue!55!black, line width=0.8pt]
+    (-1.60,0) arc[start angle=180, end angle=360, x radius=1.60, y radius=0.48];
+  \draw[blue!55!black, line width=0.85pt]
+    (1.60,0) arc[start angle=0, end angle=180, radius=1.60];
+
+  % Small radar station & dish at O=(0,0)
+  \fill[blue!55!black] (-0.13,0) -- (0.13,0) -- (0.07,0.22) -- (-0.07,0.22) -- cycle;
+  \begin{scope}[shift={(0,0.27)}, rotate=-32]
+    \filldraw[fill=gray!20, draw=blue!55!black, line width=0.65pt]
+      (-0.23,0.09) .. controls (-0.13,-0.05) and (0.13,-0.05) .. (0.23,0.09) -- cycle;
+    \draw[blue!55!black, line width=0.65pt] (0,0.01) -- (0,0.20);
+    \fill[orange!85!red] (0,0.21) circle[radius=1.1pt];
+  \end{scope}
+  \fill[black] (0,0) circle[radius=1.4pt];
+  \node[font=\small, fill=white, fill opacity=0.85, text opacity=1,
+        inner sep=1pt, rounded corners=1pt] at (0,-0.25) {$O$};
+
+  % Two horizontal flight paths in perpendicular directions
+  \draw[blue!60!black, line width=0.95pt, -{Stealth[length=2.2mm,width=1.5mm]}]
+    (-2.55,2.52) -- (2.55,1.57);
+  \draw[orange!80!red, line width=0.95pt, dashed, -{Stealth[length=2.2mm,width=1.5mm]}]
+    (-1.75,1.32) -- (1.95,3.15);
+
+  % Airplane M (solid dark silhouette on solid path)
+  \begin{scope}[shift={(-1.25,2.277)}, rotate=-10.5]
+    \fill[blue!60!black]
+      (0.27,0) -- (0.10,0.045) -- (-0.06,0.24) -- (-0.12,0.23) -- (-0.04,0.04)
+      -- (-0.21,0.03) -- (-0.27,0.11) -- (-0.30,0.10) -- (-0.26,0)
+      -- (-0.30,-0.10) -- (-0.27,-0.11) -- (-0.21,-0.03)
+      -- (-0.04,-0.04) -- (-0.12,-0.23) -- (-0.06,-0.24) -- (0.10,-0.045) -- cycle;
+  \end{scope}
+  \node[font=\small] at (-1.22,2.70) {$M$};
+
+  % Airplane N (light outlined silhouette on dashed path)
+  \begin{scope}[shift={(0.95,2.654)}, rotate=26.3]
+    \filldraw[fill=orange!25!yellow!30, draw=orange!80!red, line width=0.75pt, line join=round]
+      (0.27,0) -- (0.10,0.045) -- (-0.06,0.24) -- (-0.12,0.23) -- (-0.04,0.04)
+      -- (-0.21,0.03) -- (-0.27,0.11) -- (-0.30,0.10) -- (-0.26,0)
+      -- (-0.30,-0.10) -- (-0.27,-0.11) -- (-0.21,-0.03)
+      -- (-0.04,-0.04) -- (-0.12,-0.23) -- (-0.06,-0.24) -- (0.10,-0.045) -- cycle;
+  \end{scope}
+  \node[font=\small] at (0.52,2.94) {$N$};
+
+  % Caption
+  \node[font=\small\itshape] at (0,-1.10) {(minh họa)};
+\end{tikzpicture}}
+    \end{minipage}
+    \begin{enumerate}
+        \item Tại thời điểm $t=2$, ra-đa phát hiện được máy bay thứ nhất.
+        \item Máy bay thứ nhất nằm trong vùng phát hiện của ra-đa trong $3{,}2$ phút.
+        \item Thời gian cả hai máy bay cùng nằm trong vùng phát hiện là $1{,}6$ phút.
+        \item Trong khoảng thời gian cả hai máy bay cùng bị phát hiện, khoảng cách giữa chúng có lúc nhỏ hơn $10$ km.
+    \end{enumerate}
+
+    \Needspace{20\baselineskip}
+    \item \begin{minipage}[t]{0.55\linewidth}
+    Trên một đoạn đường thẳng, ô tô $A$ chạy trước với vận tốc $24$ m/s, ô tô $B$ chạy sau cùng chiều với vận tốc $30$ m/s. Tại $t=0$, xe $A$ phanh gấp, chuyển động chậm dần đều với gia tốc $-4$ m/s$^2$. Xe $B$ chạy đều thêm $1$ giây (thời gian phản ứng) rồi phanh chậm dần đều với gia tốc $-8$ m/s$^2$. Mỗi xe dừng hẳn khi vận tốc bằng $0$.
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.42\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Road shoulder hatching & asphalt surface
+  \fill[pattern=north east lines, pattern color=gray!45] (0,-0.14) rectangle (6.20,0);
+  \fill[gray!14] (0,0) rectangle (6.20,0.44);
+  \draw[gray!60, dashed, line width=0.6pt] (0.12,0.22) -- (6.08,0.22);
+  \draw[gray!55!black, line width=0.75pt] (0,0) -- (6.20,0) (0,0.44) -- (6.20,0.44);
+
+  % Rear car: Xe B (moving right, hatched warm body for B&W distinction)
+  \begin{scope}[shift={(0.35,0.26)}]
+    \fill[orange!26!yellow!24]
+      (0.02,0.14) -- (0.04,0.36) -- (0.28,0.38) -- (0.48,0.62)
+      -- (0.98,0.62) -- (1.18,0.38) -- (1.42,0.34) -- (1.45,0.20)
+      -- (1.42,0.14) -- cycle;
+    \fill[pattern=north east lines, pattern color=orange!75!red!55]
+      (0.02,0.14) -- (0.04,0.36) -- (0.28,0.38) -- (0.48,0.62)
+      -- (0.98,0.62) -- (1.18,0.38) -- (1.42,0.34) -- (1.45,0.20)
+      -- (1.42,0.14) -- cycle;
+    \draw[orange!70!red!85!black, line width=0.8pt, line join=round]
+      (0.02,0.14) -- (0.04,0.36) -- (0.28,0.38) -- (0.48,0.62)
+      -- (0.98,0.62) -- (1.18,0.38) -- (1.42,0.34) -- (1.45,0.20)
+      -- (1.42,0.14) -- cycle;
+    % Windows
+    \filldraw[fill=cyan!12!white, draw=gray!40!black, line width=0.55pt]
+      (0.35,0.39) -- (0.51,0.57) -- (0.71,0.57) -- (0.71,0.39) -- cycle;
+    \filldraw[fill=cyan!12!white, draw=gray!40!black, line width=0.55pt]
+      (0.75,0.39) -- (0.75,0.57) -- (0.95,0.57) -- (1.12,0.39) -- cycle;
+    % Headlight & taillight
+    \fill[yellow!85!orange] (1.38,0.25) rectangle (1.44,0.31);
+    \fill[red!80!black] (0.03,0.26) rectangle (0.08,0.33);
+    % Wheels
+    \foreach \wx in {0.33,1.12}{
+      \fill[gray!25!black] (\wx,0.14) circle[radius=0.14];
+      \fill[gray!22] (\wx,0.14) circle[radius=0.06];
+    }
+  \end{scope}
+  \draw[orange!80!red, line width=0.85pt, -{Stealth[length=2mm,width=1.4mm]}]
+    (0.66,1.08) -- (1.50,1.08);
+  \node[font=\small\bfseries] at (1.08,1.34) {Xe B};
+
+  % Front car: Xe A (moving right, solid shaded blue body)
+  \begin{scope}[shift={(4.35,0.26)}]
+    \shade[top color=blue!45!teal!75, bottom color=blue!65!black]
+      (0.02,0.14) -- (0.04,0.36) -- (0.28,0.38) -- (0.48,0.62)
+      -- (0.98,0.62) -- (1.18,0.38) -- (1.42,0.34) -- (1.45,0.20)
+      -- (1.42,0.14) -- cycle;
+    \draw[blue!35!black, line width=0.8pt, line join=round]
+      (0.02,0.14) -- (0.04,0.36) -- (0.28,0.38) -- (0.48,0.62)
+      -- (0.98,0.62) -- (1.18,0.38) -- (1.42,0.34) -- (1.45,0.20)
+      -- (1.42,0.14) -- cycle;
+    % Windows
+    \filldraw[fill=cyan!14!white, draw=blue!30!black, line width=0.55pt]
+      (0.35,0.39) -- (0.51,0.57) -- (0.71,0.57) -- (0.71,0.39) -- cycle;
+    \filldraw[fill=cyan!14!white, draw=blue!30!black, line width=0.55pt]
+      (0.75,0.39) -- (0.75,0.57) -- (0.95,0.57) -- (1.12,0.39) -- cycle;
+    % Headlight & taillight
+    \fill[yellow!85!orange] (1.38,0.25) rectangle (1.44,0.31);
+    \fill[red!80!black] (0.03,0.26) rectangle (0.08,0.33);
+    % Wheels
+    \foreach \wx in {0.33,1.12}{
+      \fill[gray!25!black] (\wx,0.14) circle[radius=0.14];
+      \fill[gray!22] (\wx,0.14) circle[radius=0.06];
+    }
+  \end{scope}
+  \draw[blue!55!black, line width=0.85pt, -{Stealth[length=2mm,width=1.4mm]}]
+    (4.66,1.08) -- (5.50,1.08);
+  \node[font=\small\bfseries] at (5.08,1.34) {Xe A};
+
+  % Double arrow between front of Xe B and rear of Xe A
+  \draw[teal!60!black, line width=0.65pt] (1.82,0.44) -- (1.82,0.66) (4.35,0.44) -- (4.35,0.66);
+  \draw[teal!60!black, line width=0.85pt,
+        {Stealth[length=2mm,width=1.35mm]}-{Stealth[length=2mm,width=1.35mm]}]
+    (1.84,0.55) -- (4.33,0.55);
+  \node[above=2pt, align=center, font=\small] at (3.085,0.60) {Khoảng cách\\[-1pt]ban đầu};
+\end{tikzpicture}}
+    \end{minipage}
+    \begin{enumerate}
+        \item Kể từ lúc phanh, xe $A$ đi thêm $72$ m thì dừng hẳn.
+        \item Kể từ $t=0$ đến khi dừng hẳn, xe $B$ đi được $86{,}25$ m.
+        \item Vận tốc của hai xe bằng nhau tại thời điểm $t=3$ giây.
+        \item Nếu khoảng cách ban đầu giữa đuôi xe $A$ và đầu xe $B$ là $18$ m thì hai xe không va chạm.
+    \end{enumerate}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN III.} Thí sinh trả lời từ câu 1 đến câu 6.
+\begin{enumerate}[itemsep=3pt]
+    \item Trên bản đồ gắn hệ trục $Oxy$ (đơn vị trên mỗi trục là $10$ km), ba thành phố nằm tại $A(0;0)$, $B(-2;5)$ và $C(4;6)$. Lúc bắt đầu theo dõi, tâm một cơn bão ở điểm $K(20;-15)$ và di chuyển thẳng đều với tốc độ $20$ km/h theo hướng của vectơ $\vec u=(-4;3)$. Vùng nguy hiểm là hình tròn có tâm là tâm bão, bán kính ban đầu $30$ km và tăng đều thêm $10$ km mỗi giờ. Khoảng thời gian cả ba thành phố cùng nằm trong vùng nguy hiểm kéo dài bao nhiêu giờ? (Làm tròn kết quả đến hàng phần mười.)
+
+    \item \begin{minipage}[t]{0.62\linewidth}
+    Lòng một chiếc bình là mặt tròn xoay, mặt cắt qua trục là parabol $y=\dfrac{x^2}{4}$ (đơn vị trên mỗi trục là cm, trục $Oy$ là trục của bình, hướng lên). Thả vào bình một quả cầu đặc bằng kim loại bán kính $6$ cm, sau đó đổ nước vào đến khi mặt nước vừa chạm điểm cao nhất của quả cầu. Biết bình đủ sâu và nước lấp đầy mọi chỗ trống phía dưới quả cầu. Thể tích nước đã đổ là bao nhiêu cm$^3$? (Làm tròn kết quả đến hàng đơn vị.)
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.33\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{0.78\linewidth}{!}{%
+\begin{tikzpicture}[scale=0.22]
+  % Bowl foot base
+  \filldraw[fill=teal!28!gray!35, draw=teal!45!black, line width=0.8pt]
+    (-3.4,-1.0) -- (3.4,-1.0) -- (2.9,0.8) -- (-2.9,0.8) -- cycle;
+
+  % Water region (inside parabola y = x^2/4, below y = 16)
+  \fill[cyan!25!blue!12]
+    plot[domain=-8:8, samples=81, smooth] (\x, {\x*\x/4}) -- cycle;
+  \fill[pattern=north east lines, pattern color=blue!55!black!45]
+    plot[domain=-8:8, samples=81, smooth] (\x, {\x*\x/4}) -- cycle;
+  \draw[blue!65!black, line width=0.9pt] (-8,16) -- (8,16);
+  % Subtle water surface ripples
+  \draw[blue!60!black, line width=0.45pt]
+    (-6.4,14.9) -- (-4.4,14.9) (-6.0,14.1) -- (-5.0,14.1)
+    (4.4,14.9) -- (6.4,14.9) (5.0,14.1) -- (6.0,14.1);
+
+  % Solid metal ball (radius 6, center (0,10), masking water underneath)
+  \fill[white] (0,10) circle[radius=6];
+  \shade[ball color=gray!42!white] (0,10) circle[radius=6];
+  \draw[gray!30!black, line width=0.9pt] (0,10) circle[radius=6];
+
+  % Bowl cross-section wall (inner wall y = x^2/4 for -8.7 <= x <= 8.7)
+  \fill[teal!22!gray!22]
+    plot[domain=-9.48:9.48, samples=81, smooth] (\x, {0.22168*\x*\x - 1.0})
+    -- (8.7,18.9225)
+    -- plot[domain=8.7:-8.7, samples=81, smooth] (\x, {\x*\x/4}) -- cycle;
+  \fill[pattern=north west lines, pattern color=teal!55!black!55]
+    plot[domain=-9.48:9.48, samples=81, smooth] (\x, {0.22168*\x*\x - 1.0})
+    -- (8.7,18.9225)
+    -- plot[domain=8.7:-8.7, samples=81, smooth] (\x, {\x*\x/4}) -- cycle;
+  \draw[teal!45!black, line width=1.0pt]
+    plot[domain=-9.48:9.48, samples=81, smooth] (\x, {0.22168*\x*\x - 1.0})
+    -- (8.7,18.9225)
+    -- plot[domain=8.7:-8.7, samples=81, smooth] (\x, {\x*\x/4}) -- cycle;
+
+  % Label "Mat nuoc" with clean leader arrow
+  \draw[{Stealth[length=1.9mm,width=1.3mm]}-, blue!60!black, line width=0.65pt]
+    (5.2,16.2) -- (7.6,20.5) -- (8.6,20.5);
+  \node[anchor=west, font=\small, inner sep=2pt] at (8.7,20.5) {Mặt nước};
+\end{tikzpicture}}
+    \end{minipage}
+
+    \item Trong không gian $Oxyz$, cho mặt cầu $(S)\colon (x-1)^2+(y-2)^2+(z-3)^2=36$ và hai điểm $A(5;10;11)$, $B(7;-1;5)$. Điểm $M$ thay đổi trên $(S)$. Giá trị nhỏ nhất của biểu thức $MA+2MB$ bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười.)
+
+    \item \begin{minipage}[t]{0.62\linewidth}
+    Từ một tấm tôn hình tròn bán kính $6$ dm, người ta cắt theo hai bán kính để được hai hình quạt (dùng hết tấm tôn), rồi cuộn mỗi hình quạt thành mặt xung quanh của một cái phễu hình nón (mép cắt ghép khít, không chồng lên nhau). Tổng thể tích lớn nhất của hai phễu là bao nhiêu lít? (Làm tròn kết quả đến hàng phần mười.)
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.33\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % Metal disk (radius 1.7 cm) cut into two sectors: 140 deg and 220 deg
+  % Quat 1: 140 deg (20 to 160), hatched
+  \fill[orange!22!yellow!24]
+    (1.7,0) -- ++(20:1.7) arc[start angle=20, end angle=160, radius=1.7] -- cycle;
+  \fill[pattern=north east lines, pattern color=orange!75!red!60]
+    (1.7,0) -- ++(20:1.7) arc[start angle=20, end angle=160, radius=1.7] -- cycle;
+
+  % Quat 2: 220 deg (160 to 380), smooth metallic tint
+  \shade[top color=blue!12!teal!12, bottom color=blue!24!teal!18]
+    (1.7,0) -- ++(160:1.7) arc[start angle=160, end angle=380, radius=1.7] -- cycle;
+
+  % Disk perimeter and two cut radii
+  \draw[blue!45!black, line width=1.0pt] (1.7,0) circle[radius=1.7];
+  \draw[blue!45!black, line width=1.0pt] (1.7,0) -- ++(20:1.7) (1.7,0) -- ++(160:1.7);
+  \fill[blue!45!black] (1.7,0) circle[radius=1.4pt];
+
+  % Sector labels
+  \node[font=\small, fill=white, fill opacity=0.9, text opacity=1,
+        inner sep=1.8pt, rounded corners=1.5pt] at (1.7,0.94) {Quạt 1};
+  \node[font=\small] at (1.7,-0.82) {Quạt 2};
+
+  % Arrow from disk to the two funnels
+  \draw[teal!60!black, line width=1.15pt, -{Stealth[length=2.4mm,width=1.7mm]}]
+    (3.62,0) -- (4.32,0);
+
+  % Smaller open cone-shaped funnel (from Quat 1, narrower & taller, hatched)
+  \fill[orange!22!yellow!24]
+    (4.60,1.45) -- (5.08,0.25) -- (5.56,1.45)
+    arc[start angle=0, end angle=-180, x radius=0.48, y radius=0.15] -- cycle;
+  \fill[pattern=north east lines, pattern color=orange!75!red!60]
+    (4.60,1.45) -- (5.08,0.25) -- (5.56,1.45)
+    arc[start angle=0, end angle=-180, x radius=0.48, y radius=0.15] -- cycle;
+  \shade[top color=orange!42!brown!45, bottom color=orange!15!yellow!15]
+    (5.08,1.45) ellipse[x radius=0.48, y radius=0.15];
+  \draw[blue!45!black, line width=0.8pt]
+    (4.60,1.45) -- (5.08,0.25) -- (5.56,1.45)
+    (5.08,1.45) ellipse[x radius=0.48, y radius=0.15];
+
+  % Larger open cone-shaped funnel (from Quat 2, wider & shorter, smooth)
+  \shade[left color=blue!26!teal!22, right color=blue!10!teal!8, middle color=blue!18!teal!15]
+    (4.67,-0.42) -- (5.45,-1.48) -- (6.23,-0.42)
+    arc[start angle=0, end angle=-180, x radius=0.78, y radius=0.21] -- cycle;
+  \shade[top color=blue!42!gray!45, bottom color=blue!12!white]
+    (5.45,-0.42) ellipse[x radius=0.78, y radius=0.21];
+  \draw[blue!45!black, line width=0.8pt]
+    (4.67,-0.42) -- (5.45,-1.48) -- (6.23,-0.42)
+    (5.45,-0.42) ellipse[x radius=0.78, y radius=0.21];
+\end{tikzpicture}}
+    \end{minipage}
+
+    \item \begin{minipage}[t]{0.62\linewidth}
+    Một chụp đèn có dạng mặt xung quanh của hình nón cụt với bán kính đáy dưới $10$ cm, bán kính đáy trên $5$ cm và đường sinh dài $15$ cm. Hai điểm $A$, $B$ lần lượt nằm trên đường tròn mép dưới và mép trên, cùng thuộc một đường sinh. Người ta dán một dây trang trí trên mặt chụp đèn (được phép chạy dọc theo mép), đi từ $A$ quấn đúng một vòng quanh trục rồi kết thúc tại $B$. Độ dài ngắn nhất của sợi dây là bao nhiêu cm? (Làm tròn kết quả đến hàng phần mười.)
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.33\linewidth}
+    \vspace{-0.4\baselineskip}
+    \centering
+    \resizebox{0.8\linewidth}{!}{%
+\begin{tikzpicture}[scale=0.17]
+  % Outer lateral surface of truncated cone lampshade (R=10, r=5, h=14.14)
+  \shade[left color=orange!32!yellow!24, right color=orange!42!brown!30, middle color=orange!10!yellow!10]
+    (-10,0) -- (-5,14.14)
+    arc[start angle=180, end angle=360, x radius=5, y radius=1.3]
+    -- (10,0)
+    arc[start angle=0, end angle=-180, x radius=10, y radius=2.6] -- cycle;
+  \fill[pattern=dots, pattern color=orange!60!brown!35]
+    (-10,0) -- (-5,14.14)
+    arc[start angle=180, end angle=360, x radius=5, y radius=1.3]
+    -- (10,0)
+    arc[start angle=0, end angle=-180, x radius=10, y radius=2.6] -- cycle;
+
+  % Open top interior of lampshade
+  \shade[top color=orange!45!brown!45, bottom color=orange!18!yellow!20]
+    (0,14.14) ellipse[x radius=5, y radius=1.3];
+  \fill[pattern=north east lines, pattern color=brown!60!black!35]
+    (0,14.14) ellipse[x radius=5, y radius=1.3];
+
+  % Hidden back edge of bottom rim
+  \draw[brown!45!black, dashed, line width=0.75pt]
+    (10,0) arc[start angle=0, end angle=180, x radius=10, y radius=2.6];
+
+  % Visible rims and generator edges
+  \draw[brown!40!black, line width=0.95pt]
+    (-10,0) arc[start angle=180, end angle=360, x radius=10, y radius=2.6];
+  \draw[brown!40!black, line width=0.95pt]
+    (-10,0) -- (-5,14.14) (10,0) -- (5,14.14);
+  \draw[brown!40!black, line width=0.95pt]
+    (0,14.14) ellipse[x radius=5, y radius=1.3];
+
+  % Points A (leftmost bottom rim) and B (leftmost top rim) on the same generator
+  \fill[blue!55!black] (-10,0) circle[radius=1.7pt] (-5,14.14) circle[radius=1.7pt];
+  \node[left=3pt, font=\small] at (-10,0) {$A$};
+  \node[left=3pt, font=\small] at (-5,14.14) {$B$};
+\end{tikzpicture}}
+    \end{minipage}
+
+    \item Cho một bảng ô vuông gồm $5$ hàng và $7$ cột, các ô được phân biệt theo vị trí. Có $4$ màu. Người ta tô mỗi ô bằng một trong $4$ màu đó sao cho hai ô bất kỳ có chung cạnh hoặc chung đỉnh thì được tô khác màu. Có bao nhiêu cách tô bảng như vậy?
+\end{enumerate}
+
+\nopagebreak\centerline{\textbf{HẾT}}
+
+\newpage
+\pagestyle{answers}
+\begin{center}{\Large\textbf{BẢNG ĐÁP ÁN TỔNG HỢP}}\end{center}
+
+\textbf{Phần I. Trắc nghiệm nhiều phương án}
+\begin{center}
+\begin{tabular}{|c|*{12}{c|}}\hline
+Câu & 1&2&3&4&5&6&7&8&9&10&11&12\\\hline
+Đáp án & B&D&A&C&B&A&D&C&B&D&A&C\\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Phần II. Trắc nghiệm Đúng/Sai}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & a) & b) & c) & d)\\\hline
+1 & Đ & S & Đ & S\\\hline
+2 & Đ & S & Đ & Đ\\\hline
+3 & S & Đ & Đ & S\\\hline
+4 & Đ & Đ & S & S\\\hline
+\end{tabular}
+\end{center}
+
+\textbf{Phần III. Trả lời ngắn}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+Câu & 1 & 2 & 3 & 4 & 5 & 6\\\hline
+Đáp số & $18{,}6$ & $704$ & $14{,}1$ & $98{,}6$ & $41{,}7$ & $936$\\\hline
+\end{tabular}
+\end{center}
+
+\newpage
+\begin{center}{\Large\textbf{HƯỚNG DẪN GIẢI CHI TIẾT}}\end{center}
+\textbf{Phần I}
+\loigiai{Câu I.1. Đáp án B}
+$y'=\dfrac{(x+1)(x-3)}{(x-1)^2}<0$ khi $x\in(-1;1)\cup(1;3)$. Trong các phương án chỉ có $(1;3)$ nằm trọn trong tập này.
+\loigiai{Câu I.2. Đáp án D}
+Chia đa thức: $y=2x-3+\dfrac6{x+1}$, nên tiệm cận xiên là $y=2x-3$.
+\loigiai{Câu I.3. Đáp án A}
+$F(2)=F(1)+\displaystyle\int_1^2\left(3x^2+\frac1x\right)\dd=3+7+\ln2=10+\ln2$.
+\loigiai{Câu I.4. Đáp án C}
+$\displaystyle\int_0^2(2x-x^2)\dd+\int_2^3(x^2-2x)\dd=\frac43+\frac43=\frac83$.
+\loigiai{Câu I.5. Đáp án B}
+$BA=\sqrt{26}$, $BC=2\sqrt{26}$ nên $\overrightarrow{AD}=\dfrac13\overrightarrow{AC}$, suy ra $D\left(-\dfrac23;\dfrac{11}3;1\right)$.
+\loigiai{Câu I.6. Đáp án A}
+Với tứ diện vuông $OABC$, trực tâm $M$ của tam giác $ABC$ là hình chiếu của $O$ lên $(ABC)$. Vậy $\overrightarrow{OM}=(1;2;3)$ là pháp tuyến: $x+2y+3z-14=0$.
+\loigiai{Câu I.7. Đáp án D}
+$BD\perp(SAC)$ tại tâm $O$ của đáy, nên khoảng cách cần tìm là khoảng cách từ $O$ đến $SC$, bằng một nửa khoảng cách từ $A$ đến $SC$. Có $AC=SA=a\sqrt2$ nên $d(A,SC)=a$. Đáp số $\dfrac a2$.
+\loigiai{Câu I.8. Đáp án C}
+Trung bình $\overline x=4$. $s^2=\dfrac{3\cdot9+7\cdot1+7\cdot1+3\cdot9}{20}=3{,}4$.
+\loigiai{Câu I.9. Đáp án B}
+$P(AB)=0{,}6+0{,}5-0{,}9=0{,}2$, $P(A\overline B)=0{,}4$, nên $P(A\mid\overline B)=\dfrac{0{,}4}{0{,}5}=0{,}8$.
+\loigiai{Câu I.10. Đáp án D}
+Điều kiện $x>-5$. Thừa số thứ nhất cùng dấu với $x^2-2x-8$, thừa số thứ hai cùng dấu với $3-x$. Lập bảng dấu được $x\in(-5;-2]\cup[3;4]$, gồm $-4,-3,-2,3,4$: có $5$ nghiệm.
+\loigiai{Câu I.11. Đáp án A}
+$y'=\dfrac{x^2-2x+m-4}{(x-1)^2}$. Cần $m\ge 4+2x-x^2$ với mọi $x>2$, tức $m\ge4$. Có $17$ giá trị.
+\loigiai{Câu I.12. Đáp án C}
+$2^{x+2}-\sqrt2>0\Leftrightarrow x>-\dfrac32$. Vì $y\ge1$ nên chỉ xảy ra $x>-\dfrac32$ và $2^x<y$ (trường hợp ngược lại vô nghiệm). Các nghiệm nguyên bắt đầu từ $-1$; không quá $10$ nghiệm khi $x=9$ không là nghiệm, tức $y\le 2^9=512$.
+
+\Needspace{14\baselineskip}
+\Needspace{14\baselineskip}
+\Needspace{14\baselineskip}
+\Needspace{14\baselineskip}
+\medskip
+\textbf{Phần II}
+\loigiai{Câu II.1}
+$y=x+\dfrac4{x-1}$, $y'=1-\dfrac4{(x-1)^2}$, $I(1;1)$.
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Đúng.}
+\item \textbf{Sai.} Cực đại $y(-1)=-3$, cực tiểu $y(3)=5$.
+\item \textbf{Đúng.} Tiếp tuyến tại điểm có hoành độ $1+u$ ($u\ne0$) cho $P\left(1;1+\dfrac8u\right)$, $Q(1+2u;1+2u)$. Vì $\overrightarrow{IP}\cdot\overrightarrow{IQ}=16>0$ nên $\widehat{PIQ}=45^\circ$, với $IP=\dfrac8{|u|}$, $IQ=2\sqrt2|u|$. Do đó $S=\dfrac12\cdot IP\cdot IQ\cdot\sin45^\circ=8$.
+\item \textbf{Sai.} Đặt $p=IP$, $q=IQ$, $pq=16\sqrt2$. Chu vi $p+q+\sqrt{p^2+q^2-\sqrt2pq}\ge 2\sqrt{pq}+\sqrt{(2-\sqrt2)pq}=\sqrt{16\sqrt2}\left(2+\sqrt{2-\sqrt2}\right)\approx 13{,}15>13$, đạt khi $p=q$.
+\end{enumerate}
+
+\loigiai{Câu II.2}
+Gọi $p_i$ là xác suất tìm được kho báu khi đang ở Phòng $i$. Phòng 1 có $3$ cửa (Kho báu, Phòng 2, Phòng 4); Phòng 2 có $2$ cửa (Phòng 1, Bẫy); Phòng 3 có $2$ cửa (Kho báu, Phòng 4); Phòng 4 có $3$ cửa (Phòng 1, Phòng 3, Bẫy).
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Đúng.}
+\item \textbf{Sai.} Kết thúc ở lượt 2 chỉ có thể là $1\to2\to$ Bẫy hoặc $1\to4\to$ Bẫy: $\dfrac13\cdot\dfrac12+\dfrac13\cdot\dfrac13=\dfrac5{18}$.
+\item \textbf{Đúng.} $p_1=\dfrac{1+p_2+p_4}3$, $p_2=\dfrac{p_1}2$, $p_3=\dfrac{1+p_4}2$, $p_4=\dfrac{p_1+p_3}3$. Giải được $p_1=\dfrac47$.
+\item \textbf{Đúng.} Coi Phòng 4 là trạng thái dừng thất bại: $q_1=\dfrac{1+q_2}3$, $q_2=\dfrac{q_1}2$ nên $q_1=\dfrac25$. Xác suất cần tìm là $\dfrac{2/5}{4/7}=0{,}7$.
+\end{enumerate}
+
+\loigiai{Câu II.3}
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Sai.} $M(-10;9;12)$ có $OM=\sqrt{325}>17$.
+\item \textbf{Đúng.} $OM\le17\Leftrightarrow(5t-20)^2\le64\Leftrightarrow 2{,}4\le t\le5{,}6$.
+\item \textbf{Đúng.} $ON\le17\Leftrightarrow(4t-24)^2\le64\Leftrightarrow4\le t\le8$. Phần chung $[4;5{,}6]$ dài $1{,}6$ phút.
+\item \textbf{Sai.} $MN^2=(5t-29)^2+(33-4t)^2=41t^2-554t+1930$ nghịch biến trên $[4;5{,}6]$ (đỉnh $t=\dfrac{277}{41}>5{,}6$). Giá trị nhỏ nhất là $MN^2=113{,}36$, tức $MN\approx10{,}65$ km.
+\end{enumerate}
+
+\loigiai{Câu II.4}
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Đúng.} Xe $A$ dừng sau $6$ giây, $s_A=\dfrac{24^2}{2\cdot4}=72$ m.
+\item \textbf{Đúng.} $s_B=30\cdot1+\dfrac{30^2}{2\cdot8}=86{,}25$ m.
+\item \textbf{Sai.} Với $1\le t\le 4{,}75$: $v_B=38-8t$, $v_A=24-4t$, bằng nhau khi $t=3{,}5$.
+\item \textbf{Sai.} Khoảng cách giảm đến $t=3{,}5$ rồi tăng. Lúc đó $s_A=59{,}5$ m, $s_B=80$ m, xe $B$ đã áp sát thêm $20{,}5$ m $>18$ m nên hai xe va chạm (dù tại lúc dừng chỉ chênh $14{,}25$ m).
+\end{enumerate}
+
+\medskip
+\textbf{Phần III}
+\loigiai{Câu III.1. Đáp số $18{,}6$}
+Theo đơn vị bản đồ, tâm bão sau $t$ giờ ở $I(20-1{,}6t;\,-15+1{,}2t)$, bán kính $R=3+t$. Giải $IX^2\le (3+t)^2$ với từng thành phố:
+\[
+A:\;3t^2-106t+616\le0,\quad B:\;3t^2-124{,}4t+875\le0,\quad C:\;3t^2-107{,}6t+688\le0.
+\]
+Các khoảng nghiệm xấp xỉ lần lượt là $[7{,}33;28]$, $[8{,}98;32{,}49]$, $[8{,}33;27{,}54]$. Phần chung là $[8{,}98;27{,}54]$, dài khoảng $18{,}6$ giờ.
+
+\loigiai{Câu III.2. Đáp số $704$}
+Xét mặt cắt qua trục, tâm quả cầu $J(0;c)$. Điểm $(x;y)$ trên parabol có $JX^2=x^2+(y-c)^2=4y+(y-c)^2$, nhỏ nhất tại $y=c-2$ và bằng $4c-4$. Quả cầu tiếp xúc thành bình khi $4c-4=36$, suy ra $c=10$ (tiếp điểm có $y=8$). Mặt nước ở $y=16$. Thể tích nước:
+\[
+V=\pi\int_0^{16}4y\,\mathrm dy-\frac43\pi\cdot6^3=512\pi-288\pi=224\pi\approx704\ \text{cm}^3.
+\]
+
+\loigiai{Câu III.3. Đáp số $14{,}1$}
+Tâm $J(1;2;3)$, $R=6$, $JA=12$, $JB=7$. Lấy $A'$ trên đoạn $JA$ với $JA'=3$, tức $A'(2;4;5)$. Khi đó $JA'\cdot JA=36=JM^2$ nên $\triangle JMA'\backsim\triangle JAM$, suy ra $MA=2MA'$. Vậy
+\[
+MA+2MB=2(MA'+MB)\ge 2A'B=2\sqrt{50}=10\sqrt2\approx14{,}1.
+\]
+Dấu bằng đạt được vì $A'$ nằm trong mặt cầu còn $B$ nằm ngoài nên đoạn $A'B$ cắt mặt cầu.
+
+\loigiai{Câu III.4. Đáp số $98{,}6$}
+Gọi quạt thứ nhất chiếm tỉ lệ $x\in(0;1)$ của hình tròn. Phễu tương ứng có bán kính đáy $6x$, chiều cao $6\sqrt{1-x^2}$, thể tích $72\pi f(x)$ với $f(x)=x^2\sqrt{1-x^2}$. Cần tìm giá trị lớn nhất của $g(x)=f(x)+f(1-x)$. Hàm $g$ đối xứng qua $x=\dfrac12$, nhưng $x=\dfrac12$ là điểm cực tiểu địa phương. Giải $g'(x)=0$ trên $\left(0;\dfrac12\right)$ được $x\approx0{,}324$ (và giá trị đối xứng $0{,}676$), khi đó $g\approx0{,}4362$. So với hai đầu mút ($g\to0$) và $g\left(\frac12\right)\approx0{,}4330$, ta có tổng thể tích lớn nhất $72\pi\cdot0{,}4362\approx98{,}6$ lít.
+
+\loigiai{Câu III.5. Đáp số $41{,}7$}
+Trải mặt nón: đỉnh $O$, $OB=15$ cm, $OA=30$ cm, góc ở tâm của hình quạt là $\dfrac{2\pi\cdot10}{30}=\dfrac{2\pi}3$. Dây nằm trong hình vành khuyên quạt, nối $A$ với bản sao $B'$ của $B$ cách $OA$ một góc $120^\circ$. Đoạn thẳng $AB'$ đi vào hình tròn bán kính $15$ (phần không thuộc chụp đèn), vì tiếp tuyến $AT$ từ $A$ tới đường tròn này ứng với $\widehat{AOT}=60^\circ<120^\circ$. Do đó đường ngắn nhất gồm đoạn tiếp tuyến $AT$ và cung $TB'$ dọc mép trên:
+\[
+AT+\overset{\frown}{TB'}=15\sqrt3+15\cdot\frac\pi3=15\sqrt3+5\pi\approx41{,}7\ \text{cm}.
+\]
+
+\loigiai{Câu III.6. Đáp số $936$}
+Mỗi hình vuông $2\times2$ phải dùng đủ $4$ màu. Xét hàng đầu:
+\begin{itemize}
+\item Nếu hàng đầu chỉ dùng hai màu xen kẽ ($\mathrm C_4^2\cdot2=12$ cách) thì mỗi hàng tiếp theo xen kẽ hai màu của một trong hai cặp (luân phiên giữa hai cặp màu), mỗi hàng có $2$ cách. Được $12\cdot2^4=192$ cách.
+\item Tương tự, nếu cột đầu chỉ dùng hai màu xen kẽ thì được $12\cdot2^6=768$ cách.
+\item Nếu một hàng có ba ô liên tiếp khác màu nhau thì hàng kề nó bị xác định duy nhất và mọi cột đều xen kẽ hai màu, nên mọi cách tô đều thuộc một trong hai kiểu trên.
+\item Số cách thuộc cả hai kiểu (tuần hoàn chu kỳ $2$ theo cả hai chiều) là $4!=24$.
+\end{itemize}
+Số cách tô: $192+768-24=936$.
+\end{document}
