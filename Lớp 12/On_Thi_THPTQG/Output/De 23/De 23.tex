@@ -1,0 +1,730 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[Path=C:/Windows/Fonts/,UprightFont=times.ttf,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.7cm,headheight=17pt]{geometry}
+\usepackage{enumitem,array,graphicx,tikz,fancyhdr,needspace}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% Sửa số đề và số trang đề thực tế sau khi biên dịch/tách PDF.
+\newcommand{\soDe}{23}
+\newcommand{\soTrangDe}{5}
+\newcommand{\maDe}{\ifnum\soDe<1000 0\fi\ifnum\soDe<100 0\fi\ifnum\soDe<10 0\fi\soDe}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textbf{HƯỚNG TỚI THPTQG 2027}}
+\rhead{\small\textit{Biên soạn: Dương Gia Bảo}}
+\rfoot{\small Trang \thepage/\soTrangDe\ - Mã đề: \maDe}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{answers}{\rfoot{\small Trang \thepage\ - Mã đề: \maDe}}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=8pt,topsep=5pt}
+\setlist[enumerate,2]{label=\alph*),leftmargin=*,itemsep=3pt,topsep=3pt}
+\newcommand{\bonpa}[4]{\par\nobreak\smallskip\nobreak\noindent
+\begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+\textbf{A.} #1 & \textbf{B.} #2\\[8pt]
+\textbf{C.} #3 & \textbf{D.} #4\end{tabular}}
+\newcommand{\loigiai}[1]{\par\medskip\Needspace{4\baselineskip}\noindent\textbf{#1}\par\nobreak}
+\begin{document}
+\thispagestyle{firstpage}
+\noindent
+\begin{minipage}[t]{0.35\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{HƯỚNG TỚI THPTQG 2027}}\\[5pt]
+    \textit{Biên soạn: Dương Gia Bảo}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{5pt}%
+    \fbox{\begin{minipage}{0.83\linewidth}
+        \centering
+        {\fontsize{13}{15}\selectfont\textbf{ĐỀ ÔN TẬP}\\[2pt]\textbf{CHÍNH THỨC}}\\[5pt]
+        \textit{(Đề thi gồm có \ifnum\soTrangDe<10 0\fi\soTrangDe\ trang)}
+    \end{minipage}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.63\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{KỲ KHẢO SÁT CHẤT LƯỢNG LỚP 12}\\[2pt]
+    \textbf{NĂM HỌC 2026 - 2027}}\\[6pt]
+    {\fontsize{14}{16}\selectfont\textbf{Môn: TOÁN - Lớp 12 (ĐỀ SỐ \soDe)}}\\[5pt]
+    {\fontsize{11.5}{13}\selectfont\textit{Thời gian làm bài: 90 phút, không kể thời gian giao đề}}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{6pt}%
+    \fbox{\makebox[3cm]{\fontsize{14}{16}\selectfont\textbf{Mã đề: \maDe}}}
+\end{minipage}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+\noindent\textit{Họ và tên học sinh:}\dotfill\hspace{1cm}\textit{Lớp:}\makebox[3.5cm]{\dotfill}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+
+\textbf{PHẦN I.} Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+\begin{enumerate}
+\item Trong không gian với hệ tọa độ $Oxyz$, cho điểm $M(3;-1;2)$ và mặt phẳng $(P): 4x - 2y + 6z - 7 = 0$. Đường thẳng $d$ đi qua $M$ và vuông góc với mặt phẳng $(P)$ có phương trình tham số là
+\bonpa{$\begin{cases} x = 3 + 2t \\ y = -1 + t \\ z = 2 + 3t \end{cases}$}{$\begin{cases} x = 1 + 2t \\ y = -t \\ z = -1 + 3t \end{cases}$}{$\begin{cases} x = 2 + 3t \\ y = -1 - t \\ z = 3 + 2t \end{cases}$}{$\begin{cases} x = 3 - 4t \\ y = -1 - 2t \\ z = 2 - 6t \end{cases}$}
+
+\item Tập nghiệm của bất phương trình $\log_{\frac{1}{3}}(2x - 5) \ge -2$ là
+\bonpa{$(-\infty; 7]$}{$[7; +\infty)$}{$\left(\dfrac{5}{2}; 7\right]$}{$\left[\dfrac{5}{2}; 7\right]$}
+
+\item Đạo hàm của hàm số $y = (2x - 1)\cdot 3^x$ là
+\bonpa{$y' = 3^x\bigl[2 + (2x - 1)\ln 3\bigr]$}{$y' = 3^x(2x + 1)$}{$y' = 3^x\left(2 + \dfrac{2x - 1}{\ln 3}\right)$}{$y' = 2\cdot 3^x\ln 3$}
+
+\item Cho hàm số $f(x) = \begin{cases} 3x^2 - 2x + 3 & \text{khi } x \ge 1 \\ e^{x - 1} + a & \text{khi } x < 1 \end{cases}$ liên tục trên $\mathbb{R}$ (với $a$ là tham số thực). Giá trị của tích phân $I = \displaystyle\int_{0}^{2} f(x)\,\mathrm{d}x$ bằng
+\bonpa{$11 + \dfrac{1}{e}$}{$10 - \dfrac{1}{e}$}{$12 - \dfrac{1}{e}$}{$11 - \dfrac{1}{e}$}
+
+\item Tổng tất cả các nghiệm của phương trình $\cos 2x - 3\cos x + 2 = 0$ trên đoạn $[0; 3\pi]$ bằng
+\bonpa{$\dfrac{13\pi}{3}$}{$\dfrac{19\pi}{3}$}{$6\pi$}{$\dfrac{17\pi}{3}$}
+
+\item Cho khối lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác đều cạnh $2a$. Biết góc giữa đường thẳng $BC'$ và mặt phẳng $(ACC'A')$ bằng $30^\circ$, thể tích của khối lăng trụ đã cho bằng
+\bonpa{$2\sqrt{6}a^3$}{$6a^3$}{$\dfrac{2\sqrt{6}}{3}a^3$}{$4\sqrt{3}a^3$}
+
+\item Có bao nhiêu số nguyên $x$ thỏa mãn bất phương trình $\left(2^{x^2 - 4x} - 32\right)\bigl(\log_3(x + 4) - 2\bigr) \le 0$?
+\bonpa{$3$}{$5$}{$6$}{$4$}
+
+\item Thời gian tự học môn Toán mỗi ngày (đơn vị: phút) của $40$ học sinh lớp 12A được thống kê trong bảng tần số ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+\hline
+Số học sinh & $6$ & $10$ & $16$ & $8$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng
+\bonpa{$27{,}5$}{$31{,}5$}{$29{,}5$}{$30{,}5$}
+
+\item Cho hàm số $y = \dfrac{2x^2 + (m - 3)x + 3}{x - 1}$ (với $m$ là tham số thực). Biết đồ thị hàm số đã cho có hai đường tiệm cận và đường tiệm cận xiên tạo với hai trục tọa độ một tam giác có diện tích bằng $\dfrac{9}{4}$. Tổng tất cả các giá trị của $m$ thỏa mãn yêu cầu bài toán bằng
+\bonpa{$4$}{$2$}{$-2$}{$6$}
+
+\item Cho tứ diện $ABCD$ có $AB = AC = AD = a$, $\widehat{BAC} = \widehat{BAD} = 60^\circ$ và $\widehat{CAD} = 90^\circ$. Gọi $M, N$ lần lượt là các điểm thuộc cạnh $BC, AD$ thỏa mãn $2\overrightarrow{BM} = \overrightarrow{MC}$ và $\overrightarrow{AN} = k\overrightarrow{AD}$ ($k \in \mathbb{R}$). Biết đường thẳng $MN$ vuông góc với đường thẳng $BC$, giá trị của $k$ bằng
+\bonpa{$\dfrac{2}{3}$}{$\dfrac{1}{2}$}{$\dfrac{1}{4}$}{$\dfrac{1}{3}$}
+
+\item Trong không gian với hệ tọa độ $Oxyz$, cho điểm $M(4; 1; 1)$. Mặt phẳng $(P)$ đi qua $M$ và cắt các tia $Ox, Oy, Oz$ lần lượt tại các điểm $A, B, C$ (khác gốc tọa độ $O$) sao cho tổng $OA + OB + OC$ đạt giá trị nhỏ nhất. Khoảng cách từ gốc tọa độ $O$ đến mặt phẳng $(P)$ bằng
+\bonpa{$3\sqrt{2}$}{$\dfrac{4\sqrt{33}}{11}$}{$\dfrac{8}{3}$}{$\dfrac{16}{3}$}
+
+\item Trong không gian với hệ tọa độ $Oxyz$, cho hai đường thẳng chéo nhau
+\[
+d_1: \dfrac{x - 3}{2} = \dfrac{y - 4}{2} = \dfrac{z - 1}{1} \quad \text{và} \quad d_2: \dfrac{x + 2}{4} = \dfrac{y + 1}{1} = \dfrac{z - 3}{-1}.
+\]
+Gọi $M \in d_1$ và $N \in d_2$ là hai điểm sao cho độ dài đoạn thẳng $MN$ nhỏ nhất. Đường thẳng $MN$ đi qua điểm nào dưới đây?
+\bonpa{$P(3; 2; 4)$}{$Q(3; -2; 4)$}{$R(0; 4; 2)$}{$S(4; -4; 4)$}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN II.} Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+\begin{enumerate}
+\item Trong không gian với hệ tọa độ $Oxyz$ (đơn vị trên mỗi trục là $1\,\text{m}$), hai thiết bị bay không người lái cứu hộ đang ở hai vị trí $A(5; -7; 7)$ và $B(14; 5; 10)$ cần hạ cánh xuống sàn đáp phẳng nằm trên mặt phẳng $(P): x - 2y + 2z - 6 = 0$.
+\begin{enumerate}
+\item Khoảng cách từ vị trí $A$ đến mặt phẳng $(P)$ bằng $9\,\text{m}$.
+\item Hình chiếu vuông góc của điểm $B$ lên mặt phẳng $(P)$ là điểm $K(10; 13; 2)$.
+\item Nếu hai thiết bị bay hạ cánh xuống cùng một vị trí $E$ trên mặt phẳng $(P)$ sao cho tổng quãng đường bay $AE + BE$ ngắn nhất thì tọa độ của $E$ là $(8; 5; 4)$.
+\item Để đảm bảo an toàn khi đáp, hai thiết bị bay phải hạ cánh xuống hai vị trí $M, N$ thuộc mặt phẳng $(P)$ cách nhau đúng $7\,\text{m}$. Khi đó, tổng quãng đường bay ngắn nhất $AM + BN$ nhỏ hơn $16{,}5\,\text{m}$.
+\end{enumerate}
+
+\item Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(3; 4; 2)$ và $B(-1; 0; 0)$. Gọi $(S)$ là mặt cầu có đường kính $AB$.
+\begin{enumerate}
+\item Mặt cầu $(S)$ có phương trình là $x^2 + y^2 + z^2 - 2x - 4y - 2z + 3 = 0$.
+\item Mặt phẳng $(P): 2x - y + 2z + 4 = 0$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn có bán kính bằng $\sqrt{5}$.
+\item Từ điểm $C(4; 2; 5)$ kẻ tất cả các tiếp tuyến đến mặt cầu $(S)$. Tập hợp các tiếp điểm luôn nằm trên mặt phẳng $(Q): 3x + 4z - 16 = 0$.
+\item Gọi $(\alpha)$ là mặt phẳng thay đổi luôn chứa đường thẳng $\Delta: \dfrac{x - 3}{1} = \dfrac{y - 3}{2} = \dfrac{z - 2}{2}$ và cắt mặt cầu $(S)$ theo đường tròn $(C)$. Bán kính nhỏ nhất của đường tròn $(C)$ bằng $\sqrt{3}$.
+\end{enumerate}
+
+\item Tại một trung tâm xét nghiệm y khoa, thống kê trên một nhóm lớn người đến tầm soát bệnh rối loạn chuyển hóa $X$ cho thấy tỉ lệ người thực sự mắc bệnh $X$ là $20\%$. Trung tâm sử dụng một bộ test nhanh có độ nhạy $90\%$ (nếu người đó mắc bệnh $X$ thì xác suất cho kết quả dương tính là $0{,}9$) và độ đặc hiệu $85\%$ (nếu người đó không mắc bệnh $X$ thì xác suất cho kết quả âm tính là $0{,}85$). Giả sử khi một người làm test nhanh hai lần liên tiếp, kết quả của hai lần test là độc lập nhau khi đã biết tình trạng mắc bệnh hoặc không mắc bệnh của người đó. Chọn ngẫu nhiên một người trong nhóm đến tầm soát.
+\begin{enumerate}
+\item Xác suất để người đó cho kết quả dương tính ở lần test thứ nhất là $0{,}3$.
+\item Biết rằng lần test thứ nhất cho kết quả dương tính, xác suất để người đó thực sự mắc bệnh $X$ là $0{,}6$.
+\item Xác suất để người đó cho kết quả dương tính ở cả hai lần test liên tiếp là $0{,}09$.
+\item Nếu người đó làm test nhanh hai lần liên tiếp và lần thứ nhất dương tính, lần thứ hai âm tính thì xác suất người đó thực sự mắc bệnh $X$ bằng $0{,}15$.
+\end{enumerate}
+
+\item Trong không gian với hệ tọa độ $Oxyz$, cho vectơ $\vec{u} = (2; 2; 1)$, mặt phẳng $(P): 2x + y - 2z + 18 = 0$ và mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 6z + 5 = 0$.
+\begin{enumerate}
+\item Mặt cầu $(S)$ có tâm $I(-2; 1; -3)$ và bán kính $R = 3$.
+\item Gọi $\alpha$ là góc giữa giá của vectơ $\vec{u}$ và mặt phẳng $(P)$. Khi đó $\cos\alpha = \dfrac{4}{9}$.
+\item Xét hai điểm $M \in (S)$ và $N \in (P)$ sao cho đường thẳng $MN$ có vectơ chỉ phương là $\vec{u}$. Độ dài lớn nhất của đoạn thẳng $MN$ bằng $18$.
+\item Khi độ dài đoạn thẳng $MN$ ở ý c) đạt giá trị lớn nhất thì điểm $M(a; b; c)$ thỏa mãn $a + 2b - 3c = 1$ và tung độ của điểm $N$ bằng $-12$.
+\end{enumerate}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN III.} Thí sinh trả lời từ câu 1 đến câu 6.
+\begin{enumerate}[itemsep=3pt]
+\item \begin{minipage}[t]{0.60\linewidth}
+Từ một tấm đá hoa cương hình vuông có cạnh bằng $12\,\text{dm}$, người nghệ nhân thiết kế một hoa văn đối xứng (phần gạch chéo trên hình vẽ) bằng cách khoét bỏ bốn phần bằng nhau nằm ở bốn cạnh của hình vuông. Mỗi phần bị khoét giới hạn bởi một cạnh hình vuông và một cung parabol nhận đường trung trực của cạnh đó làm trục đối xứng. Biết khoảng cách giữa hai đỉnh của hai cung parabol đối diện nhau bằng $3\,\text{dm}$ và mỗi cặp cung parabol kề nhau đều tiếp xúc nhau. Tính diện tích phần hoa văn còn lại (đơn vị: $\text{dm}^2$, làm tròn kết quả đến hàng phần chục).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+\fill[blue!14] (-3,-3) rectangle (3,3);
+\fill[pattern=north east lines, pattern color=blue!55!black] (-3,-3) rectangle (3,3);
+\fill[white] (3,-2.598) -- plot[domain=-2.598:2.598, samples=50] ({(\x)*(\x)/3 + 0.75}, {\x}) -- (3,2.598) -- cycle;
+\fill[white] (-3,2.598) -- plot[domain=-2.598:2.598, samples=50] ({-(\x)*(\x)/3 - 0.75}, {\x}) -- (-3,-2.598) -- cycle;
+\fill[white] (-2.598,3) -- plot[domain=-2.598:2.598, samples=50] ({\x}, {(\x)*(\x)/3 + 0.75}) -- (2.598,3) -- cycle;
+\fill[white] (2.598,-3) -- plot[domain=-2.598:2.598, samples=50] ({\x}, {-(\x)*(\x)/3 - 0.75}) -- (-2.598,-3) -- cycle;
+\draw[blue!60!black, thick] plot[domain=-2.598:2.598, samples=50] ({(\x)*(\x)/3 + 0.75}, {\x});
+\draw[blue!60!black, thick] plot[domain=-2.598:2.598, samples=50] ({-(\x)*(\x)/3 - 0.75}, {\x});
+\draw[blue!60!black, thick] plot[domain=-2.598:2.598, samples=50] ({\x}, {(\x)*(\x)/3 + 0.75});
+\draw[blue!60!black, thick] plot[domain=-2.598:2.598, samples=50] ({\x}, {-(\x)*(\x)/3 - 0.75});
+\draw[black, thick] (-3,-3) rectangle (3,3);
+\draw[<->, thick, black] (-0.75,0) -- (0.75,0);
+\node[fill=white, inner sep=1pt, font=\footnotesize] at (0,0.36) {$3\,\text{dm}$};
+\fill[black] (-0.75,0) circle (1.5pt) (0.75,0) circle (1.5pt);
+\draw[<->, thick, black] (-3,-3.5) -- (3,-3.5);
+\draw[dashed, gray] (-3,-3) -- (-3,-3.65) (3,-3) -- (3,-3.65);
+\node[fill=white, inner sep=1.5pt, font=\small] at (0,-3.5) {$12\,\text{dm}$};
+\end{tikzpicture}%
+}
+\end{minipage}
+
+\item Cho hàm số $f(x) = \bigl(x^2 + (1 - m)x + 1\bigr)e^{-x}$ (với $m$ là tham số thực). Tính tổng tất cả các giá trị thực của tham số $m$ sao cho giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[-1; 2]$ bằng $2$ (làm tròn kết quả đến hàng phần chục).
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Một xưởng chế tác kỷ niệm chương pha lê thiết kế mẫu cúp gồm hai phần ghép khít lên nhau (tham khảo hình vẽ):
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item \textbf{Phần đế} là một khối chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có cạnh đáy lớn $AB = 12\,\text{cm}$, cạnh đáy nhỏ $A'B' = 6\,\text{cm}$ và góc giữa cạnh bên với mặt đáy lớn bằng $60^\circ$.
+\item \textbf{Phần thân} được tạo từ một khối lăng trụ đứng $A'B'C'D'.MNPQ$ đặt khít lên mặt trên $A'B'C'D'$ của phần đế, chiều cao $A'M = 10\,\text{cm}$, sau đó cắt bỏ phần phía trên mặt phẳng $(IJL)$, trong đó các điểm $I \in A'M$, $J \in B'N$, $L \in D'Q$ thỏa mãn $A'I = 4\,\text{cm}$, $B'J = 8\,\text{cm}$ và $D'L = 8\,\text{cm}$.
+\end{itemize}
+Biết rằng khi mài nhẵn các cạnh thì thể tích thực tế của chiếc cúp còn lại $98\%$ thể tích theo thiết kế. Tính thể tích thực tế của chiếc cúp (đơn vị: $\text{cm}^3$, làm tròn kết quả đến hàng đơn vị).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[>=Stealth, line join=round, line cap=round,
+    x={(-0.48cm,-0.32cm)}, y={(1cm,0cm)}, z={(0cm,1cm)}]
+\coordinate (A) at (2.2,-2.2,0);
+\coordinate (B) at (2.2,2.2,0);
+\coordinate (C) at (-2.2,2.2,0);
+\coordinate (D) at (-2.2,-2.2,0);
+\coordinate (Ap) at (1.1,-1.1,1.6);
+\coordinate (Bp) at (1.1,1.1,1.6);
+\coordinate (Cp) at (-1.1,1.1,1.6);
+\coordinate (Dp) at (-1.1,-1.1,1.6);
+\coordinate (M) at (1.1,-1.1,5.2);
+\coordinate (N) at (1.1,1.1,5.2);
+\coordinate (P) at (-1.1,1.1,5.2);
+\coordinate (Q) at (-1.1,-1.1,5.2);
+\coordinate (I) at (1.1,-1.1,3.04);
+\coordinate (J) at (1.1,1.1,4.48);
+\coordinate (L) at (-1.1,-1.1,4.48);
+% Frustum visible faces
+\fill[teal!15] (A) -- (B) -- (Bp) -- (Ap) -- cycle;
+\fill[pattern=north east lines, pattern color=teal!60!black] (A) -- (B) -- (Bp) -- (Ap) -- cycle;
+\fill[teal!26] (B) -- (C) -- (Cp) -- (Bp) -- cycle;
+\fill[pattern=north west lines, pattern color=teal!70!black] (B) -- (C) -- (Cp) -- (Bp) -- cycle;
+% Prism visible faces
+\fill[blue!10] (Ap) -- (Bp) -- (N) -- (M) -- cycle;
+\fill[blue!18] (Bp) -- (Cp) -- (P) -- (N) -- cycle;
+\fill[blue!6] (M) -- (N) -- (P) -- (Q) -- cycle;
+% Hidden edges
+\draw[dashed, gray!80!black] (A) -- (D) -- (C) (D) -- (Dp) (Dp) -- (Cp) (Ap) -- (Dp) (Dp) -- (Q);
+% Visible edges frustum
+\draw[thick] (A) -- (B) -- (C) (A) -- (Ap) (B) -- (Bp) (C) -- (Cp) (Ap) -- (Bp) -- (Cp);
+% Visible edges prism
+\draw[thick] (Ap) -- (M) (Bp) -- (N) (Cp) -- (P) (M) -- (N) -- (P) -- (Q) -- cycle;
+% Mark I, J, L
+\fill[red!70!black] (I) circle (2.2pt) (J) circle (2.2pt) (L) circle (2.2pt);
+\draw[dashed, red!70!black, thick] (I) -- (J) (I) -- (L);
+% Labels
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(A)+(-0.3,-0.15)$) {$A$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(B)+(0.25,-0.2)$) {$B$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(C)+(0.3,0.05)$) {$C$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(D)+(-0.3,0.1)$) {$D$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Ap)+(-0.38,-0.02)$) {$A'$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Bp)+(0.32,-0.18)$) {$B'$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Cp)+(0.36,0.05)$) {$C'$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Dp)+(-0.32,0.15)$) {$D'$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(M)+(-0.32,0.12)$) {$M$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(N)+(0.3,-0.08)$) {$N$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(P)+(0.32,0.12)$) {$P$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Q)+(-0.3,0.18)$) {$Q$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(I)+(-0.32,0)$) {$I$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(J)+(0.3,0)$) {$J$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(L)+(-0.3,0.1)$) {$L$};
+\node[fill=white, inner sep=1pt, font=\scriptsize] at ($(A)!0.5!(B)+(0,-0.32)$) {$12\,\text{cm}$};
+\end{tikzpicture}%
+}
+\end{minipage}
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Một xưởng thủ công mỹ nghệ thiết kế một chụp đèn trang trí dạng hình chóp cụt tứ giác đều không có hai mặt đáy (như hình vẽ), gồm một khung kim loại (tạo bởi $4$ cạnh đáy nhỏ, $4$ cạnh đáy lớn và $4$ cạnh bên) bọc xung quanh bởi bốn tấm vải lụa hình thang cân bằng nhau. Do khổ vải và kích thước đui đèn có sẵn, mỗi tấm vải hình thang cân có cạnh đáy nhỏ bằng $2\,\text{dm}$ và chiều cao (trung đoạn của hình chóp cụt) bằng $4\,\text{dm}$, còn độ dài cạnh đáy lớn $x$ (đơn vị: $\text{dm}$, $x > 2$) có thể thay đổi linh hoạt. Khi xưởng chọn giá trị $x$ sao cho thể tích không gian bên trong chụp đèn (thể tích khối chóp cụt) đạt giá trị lớn nhất, tổng độ dài khung kim loại cần dùng để làm một chiếc chụp đèn bằng bao nhiêu $\text{dm}$?
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[>=Stealth, line join=round, line cap=round,
+    x={(-0.5cm,-0.32cm)}, y={(1cm,0cm)}, z={(0cm,1cm)}]
+\coordinate (A) at (2.2,-2.2,0);
+\coordinate (B) at (2.2,2.2,0);
+\coordinate (C) at (-2.2,2.2,0);
+\coordinate (D) at (-2.2,-2.2,0);
+\coordinate (Ap) at (0.85,-0.85,2.5);
+\coordinate (Bp) at (0.85,0.85,2.5);
+\coordinate (Cp) at (-0.85,0.85,2.5);
+\coordinate (Dp) at (-0.85,-0.85,2.5);
+\coordinate (M1) at ($(A)!0.5!(B)$);
+\coordinate (M2) at ($(Ap)!0.5!(Bp)$);
+% Faces
+\fill[orange!18] (A) -- (B) -- (Bp) -- (Ap) -- cycle;
+\fill[pattern=north east lines, pattern color=orange!70!black] (A) -- (B) -- (Bp) -- (Ap) -- cycle;
+\fill[orange!30] (B) -- (C) -- (Cp) -- (Bp) -- cycle;
+\fill[pattern=north west lines, pattern color=orange!75!black] (B) -- (C) -- (Cp) -- (Bp) -- cycle;
+% Hidden edges
+\draw[dashed, gray!80!black] (A) -- (D) -- (C) (D) -- (Dp);
+% Visible edges
+\draw[thick] (A) -- (B) -- (C) (A) -- (Ap) (B) -- (Bp) (C) -- (Cp);
+\draw[thick] (Ap) -- (Bp) -- (Cp) -- (Dp) -- cycle;
+% Slant height on front face
+\draw[thick, blue!65!black] (M2) -- (M1);
+% Right angle symbol at M1
+\draw[blue!65!black] ($(M1)!0.22cm!(B)$) -- ($($(M1)!0.22cm!(B)$)+($(M1)!0.22cm!(M2)$)-(M1)$) -- ($(M1)!0.22cm!(M2)$);
+% Labels
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(Ap)!0.5!(Bp)+(0,0.28)$) {$2\,\text{dm}$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(M1)+(0,-0.32)$) {$x$};
+\node[fill=white, inner sep=1pt, font=\footnotesize] at ($(M1)!0.52!(M2)+(0.55,0)$) {$4\,\text{dm}$};
+\end{tikzpicture}%
+}
+\end{minipage}
+
+\item Trước khi tung ra thị trường một dòng tai nghe mới, bộ phận nghiên cứu thị trường mời một nhóm gồm $10$ khách hàng dùng thử sản phẩm. Trong $10$ khách hàng này có $6$ người thuộc nhóm quan tâm cao (mỗi người sẽ mua sản phẩm với xác suất $0{,}7$) và $4$ người thuộc nhóm quan tâm thấp (mỗi người sẽ mua sản phẩm với xác suất $0{,}2$); quyết định mua hàng của các khách hàng là độc lập nhau. Sau buổi dùng thử, chuyên viên khảo sát chọn ngẫu nhiên lần lượt $2$ người đầu tiên trong nhóm để phỏng vấn và ghi nhận cả $2$ người đều quyết định mua sản phẩm. Tiếp đó, chuyên viên chọn ngẫu nhiên thêm $1$ người thứ ba trong $8$ người còn lại. Tính xác suất để người thứ ba này cũng quyết định mua sản phẩm (làm tròn kết quả đến hàng phần trăm).
+
+\item Một doanh nghiệp sản xuất và bán lẻ một loại thiết bị điện tử trong một năm. Khảo sát thị trường cho thấy nếu bán với giá $12$ triệu đồng/sản phẩm thì doanh nghiệp tiêu thụ được $600$ sản phẩm mỗi năm; cứ giảm giá bán đi $0{,}5$ triệu đồng/sản phẩm thì lượng tiêu thụ cả năm tăng thêm $50$ sản phẩm. Chi phí nguyên vật liệu và nhân công trực tiếp là $4$ triệu đồng/sản phẩm. Để tối ưu tồn kho, doanh nghiệp chia đều tổng sản lượng cả năm $Q$ thành $k$ đợt sản xuất bằng nhau trong năm ($k \in \mathbb{N}^*$), mỗi đợt sản xuất $q = \dfrac{Q}{k}$ sản phẩm và tiêu thụ hết trước khi bắt đầu đợt tiếp theo. Biết chi phí khởi động dây chuyền cho mỗi đợt sản xuất là $30$ triệu đồng, lượng hàng tồn kho bình quân trong năm bằng $\dfrac{q}{2}$ sản phẩm và chi phí lưu kho là $2$ triệu đồng cho mỗi sản phẩm tồn kho bình quân trong một năm. Giả sử toàn bộ sản phẩm sản xuất ra đều bán hết. Để tổng lợi nhuận cả năm của doanh nghiệp đạt giá trị lớn nhất, mỗi đợt doanh nghiệp cần sản xuất bao nhiêu sản phẩm?
+\end{enumerate}
+\nopagebreak\centerline{\textbf{HẾT}}
+
+\newpage
+\pagestyle{answers}
+\begin{center}{\Large\textbf{BẢNG ĐÁP ÁN TỔNG HỢP}}\end{center}
+
+\medskip
+\noindent\textbf{PHẦN I.}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Câu} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
+\hline
+\textbf{Đáp án} & B & C & A & D & B & A & D & C & A & D & C & B \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN II.}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & a) & b) & c) & d)\\\hline
+1 & Đ & S & Đ & S\\\hline
+2 & S & Đ & Đ & S\\\hline
+3 & Đ & Đ & S & Đ\\\hline
+4 & S & S & Đ & Đ\\\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN III.}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+\textbf{Câu} & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+\textbf{Đáp án} & $19{,}3$ & $-2{,}7$ & $884$ & $60$ & $0{,}47$ & $138$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\newpage
+\begin{center}{\Large\textbf{HƯỚNG DẪN GIẢI CHI TIẾT}}\end{center}
+
+\loigiai{Câu I.1. Đáp án B}
+Mặt phẳng $(P): 4x - 2y + 6z - 7 = 0$ có vectơ pháp tuyến $\vec{n} = (4; -2; 6) = 2(2; -1; 3)$. Vì $d \perp (P)$ nên $d$ nhận $\vec{u} = (2; -1; 3)$ làm một vectơ chỉ phương.
+
+Phương trình tham số của $d$ qua $M(3; -1; 2)$ là $\begin{cases} x = 3 + 2s \\ y = -1 - s \\ z = 2 + 3s \end{cases}$. Với $s = -1$, $d$ đi qua điểm $(1; 0; -1)$ nên $d$ cũng có phương trình tham số $\begin{cases} x = 1 + 2t \\ y = -t \\ z = -1 + 3t \end{cases}$ (ứng với $t = 1$ thu được điểm $M$).
+
+\loigiai{Câu I.2. Đáp án C}
+Điều kiện xác định: $2x - 5 > 0 \Leftrightarrow x > \dfrac{5}{2}$.
+
+Vì cơ số $\dfrac{1}{3} \in (0; 1)$ nên
+\[
+\log_{\frac{1}{3}}(2x - 5) \ge -2 \Leftrightarrow 2x - 5 \le \left(\dfrac{1}{3}\right)^{-2} = 9 \Leftrightarrow x \le 7.
+\]
+Kết hợp điều kiện, tập nghiệm của bất phương trình là $\left(\dfrac{5}{2}; 7\right]$.
+
+\loigiai{Câu I.3. Đáp án A}
+Áp dụng quy tắc đạo hàm của tích và công thức $(a^x)' = a^x \ln a$:
+\[
+y' = (2x - 1)'\cdot 3^x + (2x - 1)(3^x)' = 2\cdot 3^x + (2x - 1)\cdot 3^x \ln 3 = 3^x\bigl[2 + (2x - 1)\ln 3\bigr].
+\]
+
+\loigiai{Câu I.4. Đáp án D}
+Hàm số $f(x)$ liên tục trên $\mathbb{R}$ khi và chỉ khi nó liên tục tại $x = 1$:
+\[
+\lim_{x \to 1^+} f(x) = \lim_{x \to 1^-} f(x) \Leftrightarrow 3\cdot 1^2 - 2\cdot 1 + 3 = e^0 + a \Leftrightarrow 4 = 1 + a \Leftrightarrow a = 3.
+\]
+Khi đó:
+\[
+I = \int_{0}^{1} (e^{x - 1} + 3)\,\mathrm{d}x + \int_{1}^{2} (3x^2 - 2x + 3)\,\mathrm{d}x \]
+\[
+= \left.\bigl(e^{x - 1} + 3x\bigr)\right|_{0}^{1} + \left.\bigl(x^3 - x^2 + 3x\bigr)\right|_{1}^{2} = \left(4 - \dfrac{1}{e}\right) + (10 - 3) = 11 - \dfrac{1}{e}.
+\]
+
+\loigiai{Câu I.5. Đáp án B}
+Phương trình đã cho tương đương với:
+\[
+2\cos^2 x - 1 - 3\cos x + 2 = 0 \Leftrightarrow 2\cos^2 x - 3\cos x + 1 = 0 \Leftrightarrow \begin{cases} \cos x = 1 \\ \text{hoặc } \cos x = \dfrac{1}{2}. \end{cases}
+\]
+Trên đoạn $[0; 3\pi]$:
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item $\cos x = 1 \Leftrightarrow x = k2\pi \Rightarrow x \in \{0;\; 2\pi\}$.
+\item $\cos x = \dfrac{1}{2} \Leftrightarrow x = \pm\dfrac{\pi}{3} + k2\pi \Rightarrow x \in \left\{\dfrac{\pi}{3};\; \dfrac{5\pi}{3};\; \dfrac{7\pi}{3}\right\}$.
+\end{itemize}
+Tổng tất cả các nghiệm là $0 + 2\pi + \dfrac{\pi}{3} + \dfrac{5\pi}{3} + \dfrac{7\pi}{3} = \dfrac{19\pi}{3}$.
+
+\loigiai{Câu I.6. Đáp án A}
+Gọi $M$ là trung điểm của $AC$. Vì $\triangle ABC$ đều cạnh $2a$ nên $BM \perp AC$ và $BM = a\sqrt{3}$. Lại có $ABC.A'B'C'$ là lăng trụ đứng nên $AA' \perp BM$, suy ra $BM \perp (ACC'A')$.
+
+Do đó hình chiếu vuông góc của $BC'$ lên $(ACC'A')$ là $MC'$, nên $\widehat{\bigl(BC', (ACC'A')\bigr)} = \widehat{BC'M} = 30^\circ$.
+
+Trong tam giác vuông $BMC'$ tại $M$: $MC' = BM\cot 30^\circ = a\sqrt{3}\cdot\sqrt{3} = 3a$.
+
+Trong tam giác vuông $MCC'$ tại $C$: $CC' = \sqrt{MC'^2 - MC^2} = \sqrt{9a^2 - a^2} = 2\sqrt{2}a$.
+
+Diện tích đáy $S_{\triangle ABC} = \dfrac{(2a)^2\sqrt{3}}{4} = a^2\sqrt{3}$. Thể tích khối lăng trụ là
+\[
+V = S_{\triangle ABC}\cdot CC' = a^2\sqrt{3}\cdot 2\sqrt{2}a = 2\sqrt{6}a^3.
+\]
+
+\loigiai{Câu I.7. Đáp án D}
+Điều kiện xác định: $x + 4 > 0 \Leftrightarrow x > -4$.
+
+Đặt $A(x) = 2^{x^2 - 4x} - 32$ và $B(x) = \log_3(x + 4) - 2$.
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item $A(x) = 0 \Leftrightarrow x^2 - 4x = 5 \Leftrightarrow x = -1$ hoặc $x = 5$. Trên $(-4; +\infty)$, $A(x) > 0$ khi $x \in (-4; -1) \cup (5; +\infty)$ và $A(x) < 0$ khi $x \in (-1; 5)$.
+\item $B(x) = 0 \Leftrightarrow x + 4 = 9 \Leftrightarrow x = 5$. Trên $(-4; +\infty)$, $B(x) < 0$ khi $x \in (-4; 5)$ và $B(x) > 0$ khi $x > 5$.
+\end{itemize}
+Lập bảng xét dấu tích $A(x)B(x)$ trên $(-4; +\infty)$:
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item Với $x \in (-4; -1]$: $A(x) \ge 0$, $B(x) < 0 \Rightarrow A(x)B(x) \le 0$ (thỏa mãn).
+\item Với $x \in (-1; 5)$: $A(x) < 0$, $B(x) < 0 \Rightarrow A(x)B(x) > 0$ (loại).
+\item Với $x = 5$: $A(5) = B(5) = 0 \Rightarrow A(5)B(5) = 0$ (thỏa mãn).
+\item Với $x > 5$: $A(x) > 0$, $B(x) > 0 \Rightarrow A(x)B(x) > 0$ (loại).
+\end{itemize}
+Tập nghiệm của bất phương trình là $(-4; -1] \cup \{5\}$. Các nghiệm nguyên là $x \in \{-3; -2; -1; 5\}$, gồm $4$ giá trị.
+
+\loigiai{Câu I.8. Đáp án C}
+Cỡ mẫu $n = 6 + 10 + 16 + 8 = 40$.
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item $\dfrac{n}{4} = 10$ thuộc nhóm $[40; 60)$ (vì $6 < 10 \le 16$). Do đó:
+\[
+Q_1 = 40 + \dfrac{10 - 6}{10}\cdot 20 = 48.
+\]
+\item $\dfrac{3n}{4} = 30$ thuộc nhóm $[60; 80)$ (vì $16 < 30 \le 32$). Do đó:
+\[
+Q_3 = 60 + \dfrac{30 - 16}{16}\cdot 20 = 60 + 17{,}5 = 77{,}5.
+\]
+\end{itemize}
+Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1 = 77{,}5 - 48 = 29{,}5$.
+
+\loigiai{Câu I.9. Đáp án A}
+Chia đa thức tử cho mẫu:
+\[
+y = \dfrac{2x^2 + (m - 3)x + 3}{x - 1} = 2x + (m - 1) + \dfrac{m + 2}{x - 1}.
+\]
+Để đồ thị hàm số có hai đường tiệm cận (gồm tiệm cận đứng $x = 1$ và tiệm cận xiên $d: y = 2x + m - 1$), điều kiện cần và đủ là $m + 2 \neq 0 \Leftrightarrow m \neq -2$.
+
+Tiệm cận xiên $d$ cắt trục tung tại $A(0; m - 1)$ và cắt trục hoành tại $B\left(\dfrac{1 - m}{2}; 0\right)$ (với $m \neq 1$). Diện tích tam giác $OAB$ bằng:
+\[
+S_{\triangle OAB} = \dfrac{1}{2}|m - 1|\cdot\left|\dfrac{1 - m}{2}\right| = \dfrac{(m - 1)^2}{4}.
+\]
+Theo đề bài: $\dfrac{(m - 1)^2}{4} = \dfrac{9}{4} \Leftrightarrow |m - 1| = 3 \Leftrightarrow m = 4$ hoặc $m = -2$.
+
+Đối chiếu điều kiện $m \neq -2$, chỉ nhận duy nhất $m = 4$. Vậy tổng các giá trị của $m$ bằng $4$.
+
+\loigiai{Câu I.10. Đáp án D}
+Đặt $\vec{b} = \overrightarrow{AB}$, $\vec{c} = \overrightarrow{AC}$, $\vec{d} = \overrightarrow{AD}$. Ta có $|\vec{b}| = |\vec{c}| = |\vec{d}| = a$ và:
+\[
+\vec{b}\cdot\vec{c} = a^2\cos 60^\circ = \dfrac{a^2}{2}, \qquad \vec{b}\cdot\vec{d} = a^2\cos 60^\circ = \dfrac{a^2}{2}, \qquad \vec{c}\cdot\vec{d} = a^2\cos 90^\circ = 0.
+\]
+Từ $2\overrightarrow{BM} = \overrightarrow{MC}$ suy ra $\overrightarrow{AM} = \dfrac{2}{3}\vec{b} + \dfrac{1}{3}\vec{c}$. Lại có $\overrightarrow{AN} = k\vec{d}$, nên:
+\[
+\overrightarrow{MN} = \overrightarrow{AN} - \overrightarrow{AM} = -\dfrac{2}{3}\vec{b} - \dfrac{1}{3}\vec{c} + k\vec{d}, \qquad \overrightarrow{BC} = \vec{c} - \vec{b}.
+\]
+Vì $MN \perp BC$ nên $\overrightarrow{MN}\cdot\overrightarrow{BC} = 0$:
+\[
+\left(-\dfrac{2}{3}\vec{b} - \dfrac{1}{3}\vec{c} + k\vec{d}\right)\cdot(\vec{c} - \vec{b}) = 0 \Leftrightarrow a^2\left(-\dfrac{2}{3}\cdot\dfrac{1}{2} + \dfrac{2}{3} - \dfrac{1}{3} + \dfrac{1}{3}\cdot\dfrac{1}{2} + 0 - \dfrac{k}{2}\right) = 0 \Leftrightarrow \dfrac{1}{6} - \dfrac{k}{2} = 0 \Leftrightarrow k = \dfrac{1}{3}.
+\]
+
+\loigiai{Câu I.11. Đáp án C}
+Gọi $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ với $a, b, c > 0$. Phương trình mặt phẳng $(P)$ theo đoạn chắn là $\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 1$.
+
+Vì $M(4; 1; 1) \in (P)$ nên $\dfrac{4}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 1$. Áp dụng bất đẳng thức Cauchy--Schwarz:
+\[
+OA + OB + OC = (a + b + c)\left(\dfrac{4}{a} + \dfrac{1}{b} + \dfrac{1}{c}\right) \ge (2 + 1 + 1)^2 = 16.
+\]
+Dấu bằng xảy ra khi và chỉ khi $\dfrac{a}{2} = b = c$. Thay $a = 2b$ và $c = b$ vào $\dfrac{4}{a} + \dfrac{1}{b} + \dfrac{1}{c} = 1$ ta được $\dfrac{4}{b} = 1 \Leftrightarrow b = 4$, suy ra $c = 4$ và $a = 8$.
+
+Khi đó $(P): \dfrac{x}{8} + \dfrac{y}{4} + \dfrac{z}{4} = 1 \Leftrightarrow x + 2y + 2z - 8 = 0$. Khoảng cách từ gốc tọa độ $O$ đến $(P)$ là:
+\[
+d\bigl(O, (P)\bigr) = \dfrac{|-8|}{\sqrt{1^2 + 2^2 + 2^2}} = \dfrac{8}{3}.
+\]
+
+\loigiai{Câu I.12. Đáp án B}
+Đường thẳng $d_1$ có vectơ chỉ phương $\vec{u}_1 = (2; 2; 1)$ và điểm $M(3 + 2t; 4 + 2t; 1 + t) \in d_1$. Đường thẳng $d_2$ có vectơ chỉ phương $\vec{u}_2 = (4; 1; -1)$ và điểm $N(-2 + 4s; -1 + s; 3 - s) \in d_2$.
+
+Ta có $\overrightarrow{MN} = (4s - 2t - 5;\; s - 2t - 5;\; -s - t + 2)$. Độ dài $MN$ nhỏ nhất khi và chỉ khi $MN$ là đoạn vuông góc chung của $d_1$ và $d_2$:
+\[
+\begin{cases}
+\overrightarrow{MN}\cdot\vec{u}_1 = 0 \\
+\overrightarrow{MN}\cdot\vec{u}_2 = 0
+\end{cases}
+\Leftrightarrow
+\begin{cases}
+2(4s - 2t - 5) + 2(s - 2t - 5) + (-s - t + 2) = 0 \\
+4(4s - 2t - 5) + (s - 2t - 5) - (-s - t + 2) = 0
+\end{cases}
+\]
+\[
+\Leftrightarrow
+\begin{cases}
+9s - 9t = 18 \\
+18s - 9t = 27
+\end{cases}
+\Leftrightarrow
+\begin{cases}
+s = 1 \\
+t = -1.
+\end{cases}
+\]
+Suy ra $M(1; 2; 0)$, $N(2; 0; 2)$ và $\overrightarrow{MN} = (1; -2; 2)$.\par Đường thẳng $MN$ có phương trình tham số $\begin{cases} x = 1 + u \\ y = 2 - 2u \\ z = 2u \end{cases}$. Với $u = 2$ ta được điểm $Q(3; -2; 4) \in MN$.
+
+\loigiai{Câu II.1. a) Đúng \quad b) Sai \quad c) Đúng \quad d) Sai}
+Mặt phẳng $(P): x - 2y + 2z - 6 = 0$ có vectơ pháp tuyến $\vec{n} = (1; -2; 2)$, $|\vec{n}| = 3$.
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Đúng.} $d\bigl(A, (P)\bigr) = \dfrac{|5 - 2(-7) + 2\cdot 7 - 6|}{3} = \dfrac{27}{3} = 9\,\text{m}$.
+\item \textbf{Sai.} Gọi $K$ là hình chiếu vuông góc của $B(14; 5; 10)$ lên $(P)$. Ta có $K(14 + t; 5 - 2t; 10 + 2t) \in (P)$:
+\[
+(14 + t) - 2(5 - 2t) + 2(10 + 2t) - 6 = 0 \Leftrightarrow 9t + 18 = 0 \Leftrightarrow t = -2.
+\]
+Suy ra $K(12; 9; 6)$ và $h_B = BK = 6\,\text{m}$ (điểm $(10; 13; 2)$ là điểm đối xứng $B'$ của $B$ qua $(P)$).
+\item \textbf{Đúng.} Tương tự, hình chiếu vuông góc của $A$ lên $(P)$ là $H(2; -1; 1)$ và điểm đối xứng của $A$ qua $(P)$ là $A'(-1; 5; -5)$. Thay tọa độ $A, B$ vào vế trái của $(P)$ đều thu được giá trị dương ($27$ và $18$), nên $A, B$ nằm cùng phía đối với $(P)$.
+
+Khi đó $AE + BE = A'E + BE \ge A'B$, dấu bằng xảy ra tại $E = A'B \cap (P)$. Đường thẳng $A'B$ có vectơ chỉ phương $\overrightarrow{A'B} = (15; 0; 15) = 15(1; 0; 1)$ nên $E(-1 + u; 5; -5 + u) \in (P) \Leftrightarrow (-1 + u) - 10 + 2(-5 + u) - 6 = 0 \Leftrightarrow u = 9 \Rightarrow E(8; 5; 4)$.
+\item \textbf{Sai.} Ta có $h_A = 9$, $h_B = 6$ và $\overrightarrow{HK} = (10; 10; 5) \Rightarrow HK = \sqrt{10^2 + 10^2 + 5^2} = 15\,\text{m}$.
+
+Với mọi $M, N \in (P)$ thỏa mãn $MN = 7$:
+\[
+AM + BN = \sqrt{9^2 + HM^2} + \sqrt{6^2 + KN^2} \ge \sqrt{(9 + 6)^2 + (HM + KN)^2}.
+\]
+Theo bất đẳng thức tam giác trên $(P)$: $HM + MN + NK \ge HK \Rightarrow HM + KN \ge 15 - 7 = 8$.
+
+Do đó $AM + BN \ge \sqrt{15^2 + 8^2} = 17\,\text{m}$. Dấu bằng đạt được khi $H, M, N, K$ thẳng hàng theo thứ tự đó và $\dfrac{HM}{9} = \dfrac{KN}{6} = \dfrac{8}{15}$ (tức $HM = 4{,}8\,\text{m}$, $KN = 3{,}2\,\text{m}$). Vậy giá trị nhỏ nhất của $AM + BN$ bằng $17\,\text{m} > 16{,}5\,\text{m}$.
+\end{enumerate}
+
+\loigiai{Câu II.2. a) Sai \quad b) Đúng \quad c) Đúng \quad d) Sai}
+Mặt cầu $(S)$ đường kính $AB$ có tâm $I(1; 2; 1)$ (trung điểm $AB$) và bán kính $R = IA = \sqrt{2^2 + 2^2 + 1^2} = 3$.
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Sai.} Phương trình mặt cầu $(S)$ là $(x - 1)^2 + (y - 2)^2 + (z - 1)^2 = 9 \Leftrightarrow x^2 + y^2 + z^2 - 2x - 4y - 2z - 3 = 0$ (hệ số tự do là $-3$, không phải $+3$).
+\item \textbf{Đúng.} $d\bigl(I, (P)\bigr) = \dfrac{|2\cdot 1 - 2 + 2\cdot 1 + 4|}{\sqrt{2^2 + (-1)^2 + 2^2}} = \dfrac{6}{3} = 2 < R$. Bán kính đường tròn giao tuyến là $r = \sqrt{R^2 - d^2} = \sqrt{9 - 4} = \sqrt{5}$.
+\item \textbf{Đúng.} Ta có $\overrightarrow{IC} = (3; 0; 4) \Rightarrow IC = 5 > R$. Với mỗi tiếp điểm $T \in (S)$, ta có $IT \perp CT$ nên $\overrightarrow{IT}\cdot\overrightarrow{IC} = IT^2 = R^2 = 9$:
+\[
+3(x - 1) + 0(y - 2) + 4(z - 1) = 9 \Leftrightarrow 3x + 4z - 16 = 0.
+\]
+Vậy mọi tiếp điểm đều thuộc mặt phẳng $(Q): 3x + 4z - 16 = 0$.
+\item \textbf{Sai.} Đường thẳng $\Delta$ đi qua $D(3; 3; 2)$ và có vectơ chỉ phương $\vec{u} = (1; 2; 2)$ ($|\vec{u}| = 3$). Ta có $\overrightarrow{ID} = (2; 1; 1)$ và $\bigl[\overrightarrow{ID}, \vec{u}\bigr] = (0; -3; 3)$, suy ra:
+\[
+d(I, \Delta) = \dfrac{\left|\bigl[\overrightarrow{ID}, \vec{u}\bigr]\right|}{|\vec{u}|} = \dfrac{3\sqrt{2}}{3} = \sqrt{2} < R.
+\]
+Vì mặt phẳng $(\alpha)$ chứa $\Delta$ nên $d\bigl(I, (\alpha)\bigr) \le d(I, \Delta) = \sqrt{2}$ (dấu bằng đạt được khi $(\alpha)$ vuông góc với đoạn hạ vuông góc $IH$ từ $I$ xuống $\Delta$). Khi đó bán kính nhỏ nhất của $(C)$ là $r_{\min} = \sqrt{R^2 - d(I, \Delta)^2} = \sqrt{9 - 2} = \sqrt{7}$ (không phải $\sqrt{3}$).
+\end{enumerate}
+
+\loigiai{Câu II.3. a) Đúng \quad b) Đúng \quad c) Sai \quad d) Đúng}
+Gọi $B$ là biến cố ``người được chọn thực sự mắc bệnh $X$'', $T_1$ và $T_2$ lần lượt là biến cố ``lần test thứ nhất, lần test thứ hai cho kết quả dương tính''. Ta có:
+\[
+P(B) = 0{,}2, \quad P(\overline{B}) = 0{,}8, \quad P(T_i \mid B) = 0{,}9, \quad P(T_i \mid \overline{B}) = 1 - 0{,}85 = 0{,}15 \quad (i = 1, 2).
+\]
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Đúng.} Theo công thức xác suất toàn phần:
+\[
+P(T_1) = P(B)P(T_1 \mid B) + P(\overline{B})P(T_1 \mid \overline{B}) = 0{,}2\cdot 0{,}9 + 0{,}8\cdot 0{,}15 = 0{,}18 + 0{,}12 = 0{,}3.
+\]
+\item \textbf{Đúng.} Theo công thức Bayes: $P(B \mid T_1) = \dfrac{P(B)P(T_1 \mid B)}{P(T_1)} = \dfrac{0{,}18}{0{,}3} = 0{,}6$.
+\item \textbf{Sai.} Do $T_1, T_2$ độc lập có điều kiện theo $B$ và $\overline{B}$ (không độc lập tuyệt đối), ta có:
+\[
+P(T_1 \cap T_2) = P(B)\cdot 0{,}9^2 + P(\overline{B})\cdot 0{,}15^2 = 0{,}2\cdot 0{,}81 + 0{,}8\cdot 0{,}0225 = 0{,}162 + 0{,}018 = 0{,}18 \neq 0{,}09.
+\]
+\item \textbf{Đúng.} Xác suất để lần 1 dương tính và lần 2 âm tính là:
+\[
+P(T_1 \cap \overline{T_2}) = 0{,}2\cdot 0{,}9\cdot 0{,}1 + 0{,}8\cdot 0{,}15\cdot 0{,}85 = 0{,}018 + 0{,}102 = 0{,}12.
+\]
+Theo công thức Bayes: $P(B \mid T_1 \cap \overline{T_2}) = \dfrac{0{,}018}{0{,}12} = 0{,}15$.
+\end{enumerate}
+
+\loigiai{Câu II.4. a) Sai \quad b) Sai \quad c) Đúng \quad d) Đúng}
+\begin{enumerate}[label=\alph*)]
+\item \textbf{Sai.} Mặt cầu $(S): (x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 9$ có tâm $I(2; -1; 3)$ và bán kính $R = 3$.
+\item \textbf{Sai.} Mặt phẳng $(P)$ có vectơ pháp tuyến $\vec{n} = (2; 1; -2)$ ($|\vec{n}| = 3$), còn $|\vec{u}| = \sqrt{2^2 + 2^2 + 1^2} = 3$. Góc $\alpha$ giữa giá của $\vec{u}$ và $(P)$ thỏa mãn:
+\[
+\sin\alpha = \dfrac{|\vec{u}\cdot\vec{n}|}{|\vec{u}|\cdot|\vec{n}|} = \dfrac{|4 + 2 - 2|}{3\cdot 3} = \dfrac{4}{9}, \quad \text{nên } \cos\alpha = \dfrac{\sqrt{65}}{9}.
+\]
+\item \textbf{Đúng.} Khoảng cách từ tâm $I(2; -1; 3)$ đến $(P)$ là $d\bigl(I, (P)\bigr) = \dfrac{|4 - 1 - 6 + 18|}{3} = 5 > R = 3$, nên $(S)$ và $(P)$ không giao nhau.
+
+Vì đường thẳng $MN$ tạo với $(P)$ góc $\alpha$ không đổi ($\sin\alpha = \dfrac{4}{9}$), ta luôn có $MN = \dfrac{d\bigl(M, (P)\bigr)}{\sin\alpha} = \dfrac{9}{4}\,d\bigl(M, (P)\bigr)$.
+
+Với $M \in (S)$: $d\bigl(M, (P)\bigr) \le d\bigl(I, (P)\bigr) + R = 5 + 3 = 8$. Do đó $MN_{\max} = \dfrac{9}{4}\cdot 8 = 18$.
+\item \textbf{Đúng.} Dấu bằng ở ý c) xảy ra khi $M \in (S)$ là điểm xa $(P)$ nhất. Thay tọa độ $I$ vào vế trái của $(P)$ được $15 > 0$, nên để cực đại hóa biểu thức $2x + y - 2z + 18$ trên $(S)$, ta chọn $\overrightarrow{IM}$ cùng hướng với $\vec{n} = (2; 1; -2)$ và có độ dài $R = 3 = |\vec{n}|$:
+\[
+M = I + \vec{n} = (4; 0; 1) \Rightarrow a + 2b - 3c = 4 + 0 - 3 = 1.
+\]
+Điểm $N \in (P)$ thỏa mãn $\overrightarrow{MN} = t\vec{u} \Rightarrow N(4 + 2t; 2t; 1 + t) \in (P)$:
+\[
+2(4 + 2t) + 2t - 2(1 + t) + 18 = 0 \Leftrightarrow 4t + 24 = 0 \Leftrightarrow t = -6.
+\]
+Suy ra $N(-8; -12; -5)$, có tung độ bằng $-12$.
+\end{enumerate}
+
+\loigiai{Câu III.1. Đáp án: 19,3}
+Chọn hệ trục tọa độ $Oxy$ có gốc $O$ là tâm hình vuông, hai trục $Ox, Oy$ song song với các cạnh hình vuông (đơn vị: $\text{dm}$). Hình vuông nằm trong miền $[-6; 6]\times[-6; 6]$.
+
+Xét cung parabol $(P_1)$ nằm ở cạnh phải $x = 6$, nhận $Ox$ làm trục đối xứng. Vì khoảng cách giữa hai đỉnh đối diện bằng $3\,\text{dm}$ nên đỉnh của $(P_1)$ là $V\left(\dfrac{3}{2}; 0\right)$, do đó phương trình của $(P_1)$ có dạng $x = ay^2 + \dfrac{3}{2}$ ($a > 0$).
+
+Cung parabol $(P_2)$ ở cạnh trên $y = 6$ đối xứng với $(P_1)$ qua đường chéo $y = x$. Do tính đối xứng và tính lồi, $(P_1)$ và $(P_2)$ tiếp xúc nhau khi và chỉ khi $(P_1)$ tiếp xúc với đường thẳng $y = x$. Phương trình hoành độ (theo $y$) giao điểm:
+\[
+ay^2 - y + \dfrac{3}{2} = 0.
+\]
+Điều kiện tiếp xúc: $\Delta = 1 - 4a\cdot\dfrac{3}{2} = 0 \Leftrightarrow a = \dfrac{1}{6}$. Khi đó tiếp điểm là $(3; 3)$ (nằm trong hình vuông).
+
+Giao điểm của $(P_1): x = \dfrac{1}{6}y^2 + \dfrac{3}{2}$ với cạnh $x = 6$ thỏa mãn $\dfrac{1}{6}y^2 + \dfrac{3}{2} = 6 \Leftrightarrow y = \pm 3\sqrt{3}$ (do $3\sqrt{3} \approx 5{,}20 < 6$ nên cả hai giao điểm nằm trên cạnh hình vuông).
+
+Diện tích một phần bị khoét là:
+\[
+S_1 = \int_{-3\sqrt{3}}^{3\sqrt{3}} \left(6 - \dfrac{1}{6}y^2 - \dfrac{3}{2}\right)\,\mathrm{d}y = 2\left.\left(\dfrac{9}{2}y - \dfrac{y^3}{18}\right)\right|_{0}^{3\sqrt{3}} = 2\left(\dfrac{27\sqrt{3}}{2} - \dfrac{9\sqrt{3}}{2}\right) = 18\sqrt{3}\,(\text{dm}^2).
+\]
+Diện tích phần hoa văn còn lại là $S = 12^2 - 4S_1 = 144 - 72\sqrt{3} \approx 19{,}29 \approx 19{,}3\,(\text{dm}^2)$.
+
+\loigiai{Câu III.2. Đáp án: -2,7}
+Ta có $f'(x) = (2x + 1 - m)e^{-x} - \bigl(x^2 + (1 - m)x + 1\bigr)e^{-x} = -(x - 1)(x - m)e^{-x}$.
+
+Suy ra $f'(x) = 0 \Leftrightarrow x = 1$ hoặc $x = m$. Giá trị tại các điểm biên và điểm dừng:
+\[
+f(-1) = (m + 1)e, \qquad f(1) = \dfrac{3 - m}{e}, \qquad f(2) = \dfrac{7 - 2m}{e^2}, \qquad f(m) = (m + 1)e^{-m}.
+\]
+Xét bốn trường hợp của $m$ trên đoạn $[-1; 2]$:
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item \textbf{Trường hợp 1 ($m \le -1$):} Trên $(-1; 1)$, $f'(x) > 0$; trên $(1; 2)$, $f'(x) < 0$. Do đó:
+\[
+\max_{[-1; 2]} f(x) = f(1) = \dfrac{3 - m}{e} = 2 \Leftrightarrow m = 3 - 2e \approx -2{,}437 \le -1 \quad (\text{nhận}).
+\]
+\item \textbf{Trường hợp 2 ($-1 < m < 1$):} Hàm số nghịch biến trên $[-1; m]$, đồng biến trên $[m; 1]$, nghịch biến trên $[1; 2]$, nên $\max_{[-1; 2]} f(x) = \max\{f(-1), f(1)\}$.
+
+Vì $m > -1$ nên $f(1) = \dfrac{3 - m}{e} < \dfrac{4}{e} \approx 1{,}47 < 2$. Do đó $\max_{[-1; 2]} f(x) = 2$ khi và chỉ khi:
+\[
+f(-1) = (m + 1)e = 2 \Leftrightarrow m = \dfrac{2}{e} - 1 \approx -0{,}264 \in (-1; 1) \quad (\text{nhận}).
+\]
+\item \textbf{Trường hợp 3 ($m \ge 1$):} Ta luôn có $f(-1) = (m + 1)e \ge 2e \approx 5{,}437 > 2$, suy ra $\max_{[-1; 2]} f(x) \ge 2e > 2$ (không có giá trị $m$ thỏa mãn).
+\end{itemize}
+Tổng tất cả các giá trị thực của $m$ thỏa mãn là $S = (3 - 2e) + \left(\dfrac{2}{e} - 1\right) = 2 - 2e + \dfrac{2}{e} \approx -2{,}701 \approx -2{,}7$.
+
+\loigiai{Câu III.3. Đáp án: 884}
+\textbf{Bước 1 (Thể tích phần đế):} Gọi $O, O'$ là tâm hai đáy hình vuông $ABCD$ và $A'B'C'D'$; $H$ là hình chiếu vuông góc của $A'$ lên $OA$. Ta có $OA = 6\sqrt{2}\,\text{cm}$, $O'A' = 3\sqrt{2}\,\text{cm}$, suy ra $AH = OA - O'A' = 3\sqrt{2}\,\text{cm}$.
+
+Vì $\widehat{\bigl(AA', (ABCD)\bigr)} = \widehat{A'AH} = 60^\circ$ nên chiều cao phần đế là $h_1 = A'H = AH\tan 60^\circ = 3\sqrt{6}\,\text{cm}$. Thể tích phần đế là:
+\[
+V_1 = \dfrac{h_1}{3}\left(12^2 + 6^2 + \sqrt{12^2\cdot 6^2}\right) = \sqrt{6}(144 + 36 + 72) = 252\sqrt{6}\,(\text{cm}^3).
+\]
+
+\textbf{Bước 2 (Thể tích phần thân):} Gọi $K$ là giao điểm của mặt phẳng $(IJL)$ với đường thẳng $C'P$. Do $A'B'C'D'$ là hình vuông nên các đoạn thẳng song song cùng phương thỏa mãn:
+\[
+A'I + C'K = B'J + D'L \Rightarrow C'K = 8 + 8 - 4 = 12\,(\text{cm}) > C'P = 10\,(\text{cm}).
+\]
+Do đó $K$ nằm trên tia đối của tia $PC'$ với $PK = 2\,\text{cm}$, tức là mặt phẳng $(IJL)$ cắt mặt trên $MNPQ$ theo đoạn thẳng $EF$ (với $E = JK \cap NP$ và $F = LK \cap PQ$).
+
+Trên mặt bên $B'C'PN$, đường $JK$ cắt $NP$ tại $E$ với $NJ = 10 - 8 = 2\,\text{cm}$, $PK = 12 - 10 = 2\,\text{cm}$ và $NJ \parallel PK$, nên $\dfrac{NE}{EP} = \dfrac{NJ}{PK} = 1$, suy ra $E$ là trung điểm $NP$ nên $EP = 3\,\text{cm}$. Tương tự $F$ là trung điểm $PQ$ nên $FP = 3\,\text{cm}$.
+
+Phần thân cúp thu được bằng cách lấy khối lăng trụ cụt $A'B'C'D'.IJKL$ trừ đi khối chóp $K.PEF$:
+\[
+V_2 = S_{A'B'C'D'}\cdot\dfrac{A'I + B'J + C'K + D'L}{4} - \dfrac{1}{3}S_{\triangle PEF}\cdot PK \]
+\[
+= 36\cdot\dfrac{4 + 8 + 12 + 8}{4} - \dfrac{1}{3}\cdot\left(\dfrac{1}{2}\cdot 3\cdot 3\right)\cdot 2 = 288 - 3 = 285\,(\text{cm}^3).
+\]
+
+\textbf{Bước 3 (Thể tích thực tế):}
+\[
+V_{\text{thực tế}} = 0{,}98(V_1 + V_2) = 0{,}98(252\sqrt{6} + 285) \approx 0{,}98(617{,}271 + 285) \approx 884{,}23 \approx 884\,(\text{cm}^3).
+\]
+
+\loigiai{Câu III.4. Đáp án: 60}
+Đặt $u = \dfrac{x - 2}{2}$ ($u > 0$), khi đó cạnh đáy lớn là $x = 2 + 2u$.
+
+Gọi $h$ là chiều cao của hình chóp cụt tứ giác đều. Xét thiết diện qua trục nối trung điểm hai cạnh đối diện của hai đáy, khoảng lệch ngang giữa trung điểm cạnh đáy lớn và trung điểm cạnh đáy nhỏ bằng $u$, còn trung đoạn bằng $4\,\text{dm}$. Do đó điều kiện tồn tại hình chóp cụt là $0 < u < 4$ và chiều cao là $h = \sqrt{16 - u^2}$.
+
+Thể tích khối chóp cụt là:
+\[
+V(u) = \dfrac{h}{3}\bigl(2^2 + (2 + 2u)^2 + 2(2 + 2u)\bigr) = \dfrac{4}{3}\sqrt{16 - u^2}\,(u^2 + 3u + 3).
+\]
+Tính đạo hàm trên $(0; 4)$:
+\[
+V'(u) = \dfrac{4}{3}\cdot\dfrac{-u(u^2 + 3u + 3) + (16 - u^2)(2u + 3)}{\sqrt{16 - u^2}} = \dfrac{4}{3}\cdot\dfrac{-3u^3 - 6u^2 + 29u + 48}{\sqrt{16 - u^2}} \]
+\[
+= -\dfrac{4}{3}\cdot\dfrac{(u - 3)(3u^2 + 15u + 16)}{\sqrt{16 - u^2}}.
+\]
+Vì $3u^2 + 15u + 16 > 0$ với mọi $u \in (0; 4)$ nên $V'(u) = 0 \Leftrightarrow u = 3$; hơn nữa $V'(u) > 0$ trên $(0; 3)$ và $V'(u) < 0$ trên $(3; 4)$. Vậy $V(u)$ đạt giá trị lớn nhất duy nhất tại $u = 3$, tương ứng $x = 2 + 2\cdot 3 = 8\,\text{dm}$.
+
+Khi $x = 8\,\text{dm}$, trên mỗi mặt bên hình thang cân (đáy nhỏ $2\,\text{dm}$, đáy lớn $8\,\text{dm}$, chiều cao $4\,\text{dm}$), hình chiếu của cạnh bên lên đáy lớn có độ dài $\dfrac{8 - 2}{2} = 3\,\text{dm}$, nên độ dài mỗi cạnh bên là $l = \sqrt{4^2 + 3^2} = 5\,\text{dm}$.
+
+Tổng độ dài khung kim loại cần dùng là:
+\[
+L = 4\cdot 2 + 4\cdot 8 + 4\cdot 5 = 8 + 32 + 20 = 60\,(\text{dm}).
+\]
+
+\loigiai{Câu III.5. Đáp án: 0,47}
+Gọi $A$ là biến cố ``cả $2$ người đầu tiên được chọn đều mua sản phẩm'' và $B$ là biến cố ``người thứ ba được chọn cũng mua sản phẩm''. Ta cần tính $P(B \mid A) = \dfrac{P(A \cap B)}{P(A)}$.
+
+\textbf{Tính $P(A)$:} Chọn $2$ người từ $10$ người có $C_{10}^{2} = 45$ cách. Chia $3$ trường hợp theo số người thuộc nhóm quan tâm cao trong $2$ người đầu:
+\[
+P(A) = \dfrac{C_{6}^{2}}{45}\cdot 0{,}7^2 + \dfrac{C_{6}^{1}C_{4}^{1}}{45}\cdot(0{,}7\cdot 0{,}2) + \dfrac{C_{4}^{2}}{45}\cdot 0{,}2^2 = \dfrac{15\cdot 0{,}49 + 24\cdot 0{,}14 + 6\cdot 0{,}04}{45} = \dfrac{10{,}95}{45} = \dfrac{73}{300}.
+\]
+
+\textbf{Tính $P(A \cap B)$:} Biến cố $A \cap B$ xảy ra khi cả $3$ người được chọn đều mua sản phẩm. Chọn $3$ người từ $10$ người có $C_{10}^{3} = 120$ cách. Chia $4$ trường hợp theo số người thuộc nhóm quan tâm cao trong $3$ người được chọn:
+\[
+P(A \cap B) = \dfrac{C_{6}^{3}\cdot 0{,}7^3 + C_{6}^{2}C_{4}^{1}\cdot 0{,}7^2\cdot 0{,}2 + C_{6}^{1}C_{4}^{2}\cdot 0{,}7\cdot 0{,}2^2 + C_{4}^{3}\cdot 0{,}2^3}{120}.
+\]
+Tính tử số: $20\cdot 0{,}343 + 60\cdot 0{,}098 + 36\cdot 0{,}028 + 4\cdot 0{,}008 = 6{,}86 + 5{,}88 + 1{,}008 + 0{,}032 = 13{,}78$.
+
+Do đó $P(A \cap B) = \dfrac{13{,}78}{120} = \dfrac{689}{6000}$. Suy ra:
+\[
+P(B \mid A) = \dfrac{689/6000}{73/300} = \dfrac{689}{1460} \approx 0{,}4719 \approx 0{,}47.
+\]
+
+\loigiai{Câu III.6. Đáp án: 138}
+Gọi $Q$ ($Q > 0$) là tổng sản lượng cả năm và $p$ (triệu đồng/sản phẩm) là giá bán. Theo quy luật cầu tuyến tính:
+\[
+Q = 600 + \dfrac{12 - p}{0{,}5}\cdot 50 = 1800 - 100p \Leftrightarrow p = 18 - 0{,}01Q.
+\]
+Khi chia làm $k$ đợt sản xuất ($k \in \mathbb{N}^*$), mỗi đợt sản xuất $q = \dfrac{Q}{k}$ sản phẩm:
+\begin{itemize}[leftmargin=1.4em, itemsep=1pt, topsep=2pt]
+\item Doanh thu trừ chi phí trực tiếp: $Q(18 - 0{,}01Q) - 4Q = 14Q - 0{,}01Q^2$ (triệu đồng).
+\item Chi phí khởi động dây chuyền: $30k$ (triệu đồng).
+\item Chi phí lưu kho cả năm: $2\cdot\dfrac{q}{2} = \dfrac{Q}{k}$ (triệu đồng).
+\end{itemize}
+Tổng lợi nhuận cả năm của doanh nghiệp là:
+\[
+L(Q, k) = -0{,}01Q^2 + \left(14 - \dfrac{1}{k}\right)Q - 30k.
+\]
+Với mỗi $k \in \mathbb{N}^*$ cố định, tam thức bậc hai theo $Q$ đạt giá trị lớn nhất tại $Q^*(k) = \dfrac{14 - \frac{1}{k}}{0{,}02} = 700 - \dfrac{50}{k} > 0$, với giá trị cực đại bằng:
+\[
+g(k) = L\bigl(Q^*(k), k\bigr) = 25\left(14 - \dfrac{1}{k}\right)^2 - 30k.
+\]
+Xét hàm số $g(k)$ trên $[1; +\infty)$:
+\[
+g'(k) = \dfrac{50}{k^2}\left(14 - \dfrac{1}{k}\right) - 30 = \dfrac{700}{k^2} - \dfrac{50}{k^3} - 30, \qquad g''(k) = -\dfrac{1400}{k^3} + \dfrac{150}{k^4} = \dfrac{50(3 - 28k)}{k^4} < 0 \quad (\forall k \ge 1).
+\]
+Suy ra $g'(k)$ nghịch biến trên $[1; +\infty)$. Lại có:
+\[
+g'(4) = \dfrac{700}{16} - \dfrac{50}{64} - 30 = 12{,}96875 > 0, \qquad g'(5) = \dfrac{700}{25} - \dfrac{50}{125} - 30 = -2{,}4 < 0.
+\]
+Do đó trên tập số nguyên dương $\mathbb{N}^*$, $g(k)$ tăng khi $k \in \{1, 2, 3, 4\}$ và giảm khi $k \in \{5, 6, 7, \dots\}$. So sánh hai giá trị tại $k = 4$ và $k = 5$:
+\[
+g(4) = 25\cdot 13{,}75^2 - 120 = 4606{,}5625, \qquad g(5) = 25\cdot 13{,}8^2 - 150 = 4611.
+\]
+Vì $g(5) > g(4)$, lợi nhuận cả năm đạt giá trị lớn nhất duy nhất ($4611$ triệu đồng) khi $k = 5$ và $Q = Q^*(5) = 700 - \dfrac{50}{5} = 690$ sản phẩm. Khi đó mỗi đợt doanh nghiệp cần sản xuất $q = \dfrac{690}{5} = 138$ sản phẩm.
+\end{document}

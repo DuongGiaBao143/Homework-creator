@@ -1,0 +1,524 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[Path=C:/Windows/Fonts/,UprightFont=times.ttf,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.7cm,headheight=17pt]{geometry}
+\usepackage{enumitem,array,graphicx,tikz,fancyhdr,needspace}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% Sửa số đề và số trang đề thực tế sau khi biên dịch/tách PDF.
+\newcommand{\soDe}{21}
+\newcommand{\soTrangDe}{5}
+\newcommand{\maDe}{\ifnum\soDe<1000 0\fi\ifnum\soDe<100 0\fi\ifnum\soDe<10 0\fi\soDe}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textbf{HƯỚNG TỚI THPTQG 2027}}
+\rhead{\small\textit{Biên soạn: Dương Gia Bảo}}
+\rfoot{\small Trang \thepage/\soTrangDe\ - Mã đề: \maDe}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{answers}{\rfoot{\small Trang \thepage\ - Mã đề: \maDe}}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=8pt,topsep=5pt}
+\setlist[enumerate,2]{label=\alph*),leftmargin=*,itemsep=3pt,topsep=3pt}
+\newcommand{\bonpa}[4]{\par\nobreak\smallskip\nobreak\noindent
+\begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+\textbf{A.} #1 & \textbf{B.} #2\\[8pt]
+\textbf{C.} #3 & \textbf{D.} #4\end{tabular}}
+\newcommand{\loigiai}[1]{\par\medskip\Needspace{4\baselineskip}\noindent\textbf{#1}\par\nobreak}
+\begin{document}
+\thispagestyle{firstpage}
+\noindent
+\begin{minipage}[t]{0.35\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{HƯỚNG TỚI THPTQG 2027}}\\[5pt]
+    \textit{Biên soạn: Dương Gia Bảo}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{5pt}%
+    \fbox{\begin{minipage}{0.83\linewidth}
+        \centering
+        {\fontsize{13}{15}\selectfont\textbf{ĐỀ ÔN TẬP}\\[2pt]\textbf{CHÍNH THỨC}}\\[5pt]
+        \textit{(Đề thi gồm có \ifnum\soTrangDe<10 0\fi\soTrangDe\ trang)}
+    \end{minipage}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.63\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{KỲ KHẢO SÁT CHẤT LƯỢNG LỚP 12}\\[2pt]
+    \textbf{NĂM HỌC 2026 - 2027}}\\[6pt]
+    {\fontsize{14}{16}\selectfont\textbf{Môn: TOÁN - Lớp 12 (ĐỀ SỐ \soDe)}}\\[5pt]
+    {\fontsize{11.5}{13}\selectfont\textit{Thời gian làm bài: 90 phút, không kể thời gian giao đề}}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{6pt}%
+    \fbox{\makebox[3cm]{\fontsize{14}{16}\selectfont\textbf{Mã đề: \maDe}}}
+\end{minipage}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+\noindent\textit{Họ và tên học sinh:}\dotfill\hspace{1cm}\textit{Lớp:}\makebox[3.5cm]{\dotfill}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+
+\textbf{PHẦN I.} Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+\begin{enumerate}
+\item Cho hình phẳng $(H)$ giới hạn bởi các đường $y = \sqrt{x+2}$, $y = x$ và trục tung. Thể tích khối tròn xoay tạo thành khi quay hình phẳng $(H)$ quanh trục $Ox$ bằng
+\bonpa{$\dfrac{10}{3}$.}{$\dfrac{8\pi}{3}$.}{$\dfrac{10\pi}{3}$.}{$\dfrac{14\pi}{3}$.}
+
+\item Thời gian tự học trong một tuần (đơn vị: giờ) của $40$ học sinh lớp 12 được thống kê ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\textbf{Thời gian (giờ)} & $[2;6)$ & $[6;10)$ & $[10;14)$ & $[14;18)$ & $[18;22)$ \\
+\hline
+\textbf{Số học sinh} & $4$ & $8$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng
+\bonpa{$7{,}4$.}{$8{,}4$.}{$6{,}8$.}{$9{,}0$.}
+
+\item Hàm số $F(x)$ là một nguyên hàm của hàm số $f(x) = \dfrac{3}{x^4} - 2x$ trên khoảng $(0; +\infty)$ thỏa mãn $F(1) = 2$. Khẳng định nào sau đây đúng?
+\bonpa{$F(x) = -\dfrac{1}{x^3} - x^2 + 2$.}{$F(x) = \dfrac{1}{x^3} - x^2 + 2$.}{$F(x) = -\dfrac{3}{x^3} - x^2 + 6$.}{$F(x) = -\dfrac{1}{x^3} - x^2 + 4$.}
+
+\item Trong không gian $Oxyz$, cho điểm $A(1; -2; 3)$ và mặt phẳng $(P): 2x - 3y + z - 7 = 0$. Mặt phẳng $(Q)$ đi qua $A$ và song song với $(P)$ có phương trình là
+\bonpa{$2x - 3y + z + 11 = 0$.}{$2x - 3y + z - 11 = 0$.}{$2x - 3y + z - 5 = 0$.}{$x - 2y + 3z - 14 = 0$.}
+
+\item Tập nghiệm của phương trình $\log_2(x^2 - 3x - 8) + \log_{\frac{1}{2}}(x - 1) = 1$ là
+\bonpa{$\{-1; 6\}$.}{$\{6\}$.}{$\{-6; 1\}$.}{$\{1; 6\}$.}
+
+\item Tập xác định của hàm số $y = \log_3(x^2 - 4x + 3)$ là
+\bonpa{$(-\infty; 1) \cup (3; +\infty)$.}{$(1; 3)$.}{$(-\infty; 1] \cup [3; +\infty)$.}{$(-\infty; -3) \cup (-1; +\infty)$.}
+
+\item Cho hàm số $y = \dfrac{2x^2 - 8x + 11}{x - 3}$ có đồ thị $(C)$. Gọi $I$ là giao điểm của hai đường tiệm cận của $(C)$. Khoảng cách từ gốc tọa độ $O$ đến điểm $I$ bằng
+\bonpa{$\sqrt{13}$.}{$\sqrt{10}$.}{$5$.}{$7$.}
+
+\item Cho tứ diện đều $ABCD$ cạnh $a$. Gọi $M$ là trung điểm của cạnh $BC$ và $G$ là trọng tâm tam giác $ACD$. Tích vô hướng $\overrightarrow{AB}\cdot\overrightarrow{MG}$ bằng
+\bonpa{$\dfrac{5a^2}{12}$.}{$-\dfrac{a^2}{4}$.}{$-\dfrac{a^2}{3}$.}{$-\dfrac{5a^2}{12}$.}
+
+\item Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^3 - 4x^2 + 3x$, trục hoành và hai đường thẳng $x = 0$, $x = 3$ bằng
+\bonpa{$\dfrac{37}{12}$.}{$\dfrac{9}{4}$.}{$\dfrac{8}{3}$.}{$\dfrac{19}{6}$.}
+
+\item Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 6$, $AD = 4$ và $AA' = 2$. Khi điểm $P$ thay đổi trên mặt phẳng $(A'BD)$, giá trị nhỏ nhất của biểu thức $T = \left|\overrightarrow{PC} + \overrightarrow{PB'} + \overrightarrow{PD'}\right|$ bằng
+\bonpa{$\dfrac{12}{7}$.}{$\dfrac{36}{7}$.}{$\dfrac{24}{7}$.}{$\dfrac{48}{7}$.}
+
+\item Cho hàm số $y = \dfrac{2x^2 + ax + b}{x + c}$ ($a, b, c \in \mathbb{R}$) có đồ thị $(C)$ nhận điểm $I(-1; -5)$ làm tâm đối xứng và có một điểm cực trị có hoành độ bằng $1$. Giá trị cực đại của hàm số đã cho bằng
+\bonpa{$3$.}{$-5$.}{$-13$.}{$-3$.}
+
+\item Cho hàm số $f(x) = \dfrac{2x + m}{x - 1}$ với $m$ là tham số thực. Tổng tất cả các giá trị của $m$ sao cho $2\max_{[2;4]} f(x) - \min_{[2;4]} f(x) = 7$ bằng
+\bonpa{$1$.}{$-17$.}{$-18$.}{$-16$.}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN II.} Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+\begin{enumerate}
+\item Trong một thí nghiệm sinh học, độ bão hòa oxy hòa tan (tính bằng $\%$) trong nước của một bể nuôi sau khi bật hệ thống sục khí được mô hình hóa bởi hàm số $C(t) = 95 - 35e^{-0{,}25t}$, với $t \ge 0$ là thời gian tính bằng giờ kể từ lúc bật hệ thống.
+\begin{enumerate}
+\item Tại thời điểm bắt đầu bật hệ thống sục khí ($t = 0$), độ bão hòa oxy hòa tan trong bể là $60\%$.
+\item Tốc độ tăng độ bão hòa oxy tại thời điểm $t = 4$ giờ lớn hơn một nửa tốc độ tăng tại thời điểm $t = 0$.
+\item Thời gian để độ bão hòa oxy tăng từ $60\%$ lên $81\%$ ngắn hơn thời gian để độ bão hòa oxy tiếp tục tăng từ $81\%$ lên $91\%$.
+\item Độ bão hòa oxy trung bình trong $8$ giờ đầu tiên kể từ lúc bật hệ thống, được tính bởi công thức $\overline{C} = \dfrac{1}{8}\displaystyle\int_0^8 C(t)\,\mathrm{d}t$, vượt quá $80\%$.
+\end{enumerate}
+
+\item Một lớp học có $40$ học sinh đăng ký tham gia các câu lạc bộ ngoại khóa, trong đó có $24$ học sinh tham gia câu lạc bộ Robotics, $18$ học sinh tham gia câu lạc bộ Tranh biện và $10$ học sinh tham gia cả hai câu lạc bộ này.
+\begin{enumerate}
+\item Chọn ngẫu nhiên một học sinh của lớp. Xác suất để học sinh đó không tham gia câu lạc bộ nào trong hai câu lạc bộ trên bằng $\dfrac{1}{5}$.
+\item Chọn ngẫu nhiên một học sinh của lớp. Biết rằng học sinh đó có tham gia ít nhất một trong hai câu lạc bộ trên, xác suất để học sinh đó chỉ tham gia đúng một câu lạc bộ bằng $\dfrac{11}{16}$.
+\item Chọn ngẫu nhiên đồng thời hai học sinh của lớp. Xác suất để trong hai học sinh được chọn có ít nhất một học sinh tham gia câu lạc bộ Robotics bằng $\dfrac{21}{25}$.
+\item Chọn ngẫu nhiên đồng thời hai học sinh của lớp. Xác suất để trong hai học sinh được chọn có ít nhất một học sinh tham gia câu lạc bộ Robotics và ít nhất một học sinh tham gia câu lạc bộ Tranh biện bằng $\dfrac{457}{780}$.
+\end{enumerate}
+
+\item Một nhà máy sản xuất cảm biến y tế kiểm tra chất lượng sản phẩm bằng máy kiểm thử tự động. Tỉ lệ cảm biến bị lỗi trong lô hàng là $4\%$. Khi đưa một cảm biến vào máy kiểm thử, nếu cảm biến bị lỗi thì máy báo ``lỗi'' với xác suất $0{,}95$; nếu cảm biến không bị lỗi thì máy vẫn báo ``lỗi'' (báo nhầm) với xác suất $0{,}05$. Giả sử kết quả các lần kiểm thử trên cùng một cảm biến là độc lập với nhau khi đã biết trạng thái thực của cảm biến.
+\begin{enumerate}
+\item Chọn ngẫu nhiên một cảm biến trong lô hàng. Xác suất để cảm biến đó không bị lỗi nhưng bị máy báo ``lỗi'' ở lần kiểm thử đầu tiên bằng $0{,}05$.
+\item Xác suất để một cảm biến được chọn ngẫu nhiên bị máy báo ``lỗi'' ở lần kiểm thử đầu tiên bằng $0{,}086$.
+\item Biết rằng một cảm biến bị máy báo ``lỗi'' ở lần kiểm thử đầu tiên, xác suất để cảm biến đó thực sự bị lỗi nhỏ hơn $0{,}45$.
+\item Nếu một cảm biến bị máy báo ``lỗi'' trong cả hai lần kiểm thử liên tiếp, xác suất để cảm biến đó thực sự bị lỗi lớn hơn $0{,}95$.
+\end{enumerate}
+
+\item Cho hàm số $f(x) = \dfrac{x^2 - 2x + 5}{x - 1}$ có đồ thị $(C)$.
+\begin{enumerate}
+\item Đồ thị $(C)$ có đường tiệm cận xiên là đường thẳng $y = x - 1$.
+\item Hàm số đã cho nghịch biến trên khoảng $(-1; 3)$.
+\item Có đúng $5$ giá trị nguyên của tham số $m$ thuộc đoạn $[-10; 10]$ để phương trình $f(x) = m$ có hai nghiệm dương phân biệt.
+\item Với mọi điểm $M$ thuộc đồ thị $(C)$, tiếp tuyến của $(C)$ tại $M$ cắt hai đường tiệm cận của $(C)$ tại hai điểm $P$ và $Q$ sao cho tam giác $IPQ$ (với $I$ là giao điểm của hai đường tiệm cận) luôn có diện tích bằng $8$.
+\end{enumerate}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN III.} Thí sinh trả lời từ câu 1 đến câu 6.
+\begin{enumerate}[itemsep=3pt]
+\item Trong một buổi ghi hình ngoài trời, hai flycam cùng cất cánh tại thời điểm $t = 0$. Người ta chọn hệ trục tọa độ $Oxyz$ với gốc $O$ tại trạm điều khiển trên mặt đất, mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía Nam, trục $Oy$ hướng về phía Đông, trục $Oz$ hướng thẳng đứng lên trên (đơn vị trên mỗi trục là mét). Flycam thứ nhất xuất phát từ vị trí $A$ cách $O$ $120\text{ m}$ về phía Nam ở độ cao $20\text{ m}$, bay thẳng đều đến vị trí $B$ cách $O$ $160\text{ m}$ về phía Đông ở độ cao $20\text{ m}$ với tốc độ $10\text{ m/s}$. Flycam thứ hai xuất phát từ vị trí $C$ cách $O$ $140\text{ m}$ về phía Đông ở độ cao $20\text{ m}$, bay thẳng đều đến vị trí $D$ cách $O$ $40\text{ m}$ về phía Nam, $60\text{ m}$ về phía Đông và ở độ cao $100\text{ m}$ với tốc độ $6\text{ m/s}$. Hai flycam chỉ duy trì được kết nối truyền dữ liệu trực tiếp khi khoảng cách giữa chúng không vượt quá $80\text{ m}$. Hỏi trong quá trình bay, hai flycam duy trì được kết nối trực tiếp trong bao nhiêu giây (làm tròn kết quả đến hàng phần mười)?
+
+\item Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang vuông tại $A$ và $D$ với $AB = 4$, $AD = DC = 2$. Biết ba mặt bên $(SAB)$, $(SAD)$ và $(SCD)$ cùng tạo với mặt phẳng đáy một góc $60^\circ$, đồng thời hình chiếu vuông góc của đỉnh $S$ lên mặt phẳng $(ABCD)$ nằm bên trong hình thang $ABCD$. Gọi $M$ là trung điểm của cạnh $AD$ và $\alpha$ là góc giữa đường thẳng $SB$ với mặt phẳng $(SMC)$. Tính $\sin\alpha$ (làm tròn kết quả đến hàng phần trăm).
+
+\item Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh bằng $4$, $\widehat{BAD} = 60^\circ$, $SA \perp (ABCD)$ và $SA = 6$. Gọi $E$ là điểm thuộc cạnh $AB$ sao cho khoảng cách từ $A$ đến mặt phẳng $(SDE)$ bằng $\dfrac{3\sqrt{3}}{2}$. Tính khoảng cách giữa hai đường thẳng chéo nhau $SC$ và $DE$ (làm tròn kết quả đến hàng phần trăm).
+
+\item Trong $8$ ngày liên tiếp trước kì thi, bạn Minh lập lịch ôn tập cho $3$ môn Toán, Vật lí và Hóa học sao cho mỗi ngày chỉ ôn đúng $1$ môn và mỗi môn được ôn ít nhất $2$ ngày. Chọn ngẫu nhiên một lịch ôn tập thỏa mãn điều kiện trên. Tính xác suất để không có hai ngày liên tiếp nào bạn Minh ôn cùng một môn.
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Cho hình vuông $ABCD$ có cạnh bằng $20\text{ m}$. Tại thời điểm $t = 0$, điểm $Q$ bắt đầu chuyển động từ $B$ dọc theo cạnh $BC$ về phía $C$ với vận tốc $v(t) = 2t\text{ (m/s)}$. Với mỗi vị trí của $Q$ trên cạnh $BC$, xét hình vuông $DMNP$ (phần gạch chéo như hình vẽ) có $M \in AD$, $N \in AQ$ và $P \in CD$. Trong quá trình $Q$ chuyển động từ $B$ đến $C$, diện tích hình vuông $DMNP$ giảm với tốc độ lớn nhất bằng bao nhiêu $\text{m}^2/\text{s}$ (làm tròn kết quả đến hàng phần mười)?
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (4,4);
+  \coordinate (D) at (0,4);
+  \coordinate (Q) at (4,1.333);
+  \coordinate (M) at (0,1);
+  \coordinate (N) at (3,1);
+  \coordinate (P) at (3,4);
+  % Square DMNP: color + hatching
+  \fill[blue!12] (D) -- (M) -- (N) -- (P) -- cycle;
+  \fill[pattern=north east lines, pattern color=blue!60!black] (D) -- (M) -- (N) -- (P) -- cycle;
+  % Outer square and inner square edges
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick, blue!65!black] (D) -- (M) -- (N) -- (P) -- cycle;
+  % Segment AQ
+  \draw[thick, dashed] (A) -- (Q);
+  % Motion arrow along BC
+  \draw[very thick, orange!80!red, ->] (4,0.15) -- (4,1.25);
+  \fill (Q) circle (2pt);
+  \fill (N) circle (1.8pt);
+  % Dimension
+  \draw[<->, thin] (0,-0.48) -- (4,-0.48) node[midway, fill=white, inner sep=1.5pt] {\small $20\text{ m}$};
+  \draw[thin, densely dotted] (0,0) -- (0,-0.58) (4,0) -- (4,-0.58);
+  % Labels
+  \node[below left, inner sep=1.5pt] at (A) {$A$};
+  \node[below right, inner sep=1.5pt] at (B) {$B$};
+  \node[above right, inner sep=1.5pt] at (C) {$C$};
+  \node[above left, inner sep=1.5pt] at (D) {$D$};
+  \node[left, fill=white, inner sep=1pt] at ($(M)+(-0.08,0)$) {$M$};
+  \node[below right, fill=white, inner sep=1pt] at ($(N)+(0.05,-0.05)$) {$N$};
+  \node[above, fill=white, inner sep=1pt] at ($(P)+(0,0.08)$) {$P$};
+  \node[right, fill=white, inner sep=1pt] at ($(Q)+(0.08,0)$) {$Q$};
+\end{tikzpicture}%
+}\end{minipage}
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Một công ty logistics thử nghiệm hệ thống giao hàng tự động bằng máy bay không người lái (drone). Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mét), mặt phẳng $(Oxy)$ trùng với mặt đất, mặt ngoài của một tòa nhà cao tầng được xem là một phần của mặt phẳng $(P)$ thẳng đứng đi qua hai điểm $C(50; 0; 0)$ và $D(10; 30; 0)$. Drone xuất phát không tải từ kho hàng tại gốc tọa độ $O(0; 0; 0)$, bay thẳng với tốc độ không đổi $20\text{ m/s}$ đến một điểm $M$ trên mặt phẳng $(P)$ để nhận kiện hàng, rồi bay thẳng tiếp từ $M$ với tốc độ không đổi $15\text{ m/s}$ đến điểm giao hàng $B(-78; -4; 80)$ (bỏ qua thời gian nhận hàng tại $M$ và giả sử không có vật cản). Tính tổng thời gian bay ngắn nhất của drone (đơn vị: giây, làm tròn kết quả đến hàng phần trăm).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+  % Ground plane
+  \fill[gray!10] (-0.3,-0.8) -- (5.2,-0.8) -- (6.0,1.2) -- (0.5,1.2) -- cycle;
+  \draw[gray!50, thin] (-0.3,-0.8) -- (5.2,-0.8) -- (6.0,1.2) -- (0.5,1.2) -- cycle;
+  % Vertical wall (P)
+  \coordinate (C) at (5.0,-0.35);
+  \coordinate (D) at (3.5,0.85);
+  \coordinate (Cp) at (5.0,3.25);
+  \coordinate (Dp) at (3.5,4.45);
+  \fill[teal!14] (C) -- (D) -- (Dp) -- (Cp) -- cycle;
+  \fill[pattern=north east lines, pattern color=teal!55!black] (C) -- (D) -- (Dp) -- (Cp) -- cycle;
+  \draw[thick, teal!70!black] (C) -- (D) -- (Dp) -- (Cp) -- cycle;
+  \node[fill=white, inner sep=1.5pt] at (4.55,3.2) {\small $(P)$};
+  % Origin and small schematic axes
+  \coordinate (O) at (0.8,-0.2);
+  \draw[->, thin, gray!75!black] (O) -- (0.1,-0.62) node[left] {\scriptsize $x$};
+  \draw[->, thin, gray!75!black] (O) -- (2.1,-0.2) node[below] {\scriptsize $y$};
+  \draw[->, thin, gray!75!black] (O) -- (0.8,1.1) node[left] {\scriptsize $z$};
+  % Points M and B
+  \coordinate (M) at (4.25,2.0);
+  \coordinate (B) at (1.2,3.2);
+  \coordinate (B0) at (1.2,0.65);
+  \draw[dashed, gray!70!black] (B) -- (B0);
+  \fill[gray!70!black] (B0) circle (1.3pt);
+  % Flight path O -> M -> B
+  \draw[very thick, blue!65!black, ->] (O) -- (M);
+  \draw[very thick, orange!80!red, ->] (M) -- (B);
+  \node[fill=white, inner sep=1pt] at (2.15,1.15) {\scriptsize $20\text{ m/s}$};
+  \node[fill=white, inner sep=1pt] at (2.8,2.9) {\scriptsize $15\text{ m/s}$};
+  % Dots & Labels
+  \foreach \pt in {O, C, D, M, B}{\fill (\pt) circle (2pt);}
+  \node[below right, fill=white, inner sep=1pt] at ($(O)+(0.02,-0.06)$) {$O$};
+  \node[below right, fill=white, inner sep=1pt] at ($(C)+(0.03,-0.04)$) {$C$};
+  \node[below left, fill=white, inner sep=1pt] at ($(D)+(-0.04,-0.04)$) {$D$};
+  \node[right, fill=white, inner sep=1pt] at ($(M)+(0.08,0)$) {$M$};
+  \node[above left, fill=white, inner sep=1pt] at ($(B)+(-0.04,0.04)$) {$B$};
+\end{tikzpicture}%
+}\end{minipage}
+\end{enumerate}
+\nopagebreak\centerline{\textbf{HẾT}}
+
+\newpage
+\pagestyle{answers}
+\begin{center}{\Large\textbf{BẢNG ĐÁP ÁN TỔNG HỢP}}\end{center}
+
+\medskip
+\noindent\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Câu} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
+\hline
+\textbf{Đáp án} & C & A & D & B & B & A & C & D & A & B & C & D \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN II. Câu trắc nghiệm đúng sai}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & a) & b) & c) & d)\\\hline
+1 & Đ & S & Đ & S\\\hline
+2 & Đ & Đ & S & Đ\\\hline
+3 & S & Đ & Đ & S\\\hline
+4 & Đ & S & S & Đ\\\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+\textbf{Câu} & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+\textbf{Đáp án} & $7{,}9$ & $0{,}72$ & $2{,}56$ & $0{,}1$ & $92{,}6$ & $9{,}17$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\newpage
+\begin{center}{\Large\textbf{HƯỚNG DẪN GIẢI CHI TIẾT}}\end{center}
+
+\loigiai{Câu I.1. Đáp án C}
+Phương trình hoành độ giao điểm của $y = \sqrt{x+2}$ và $y = x$ ($x \ge 0$):
+$\sqrt{x+2} = x \Leftrightarrow x^2 - x - 2 = 0 \Leftrightarrow x = 2$ (do $x \ge 0$).
+Trên $[0; 2]$, ta có $\sqrt{x+2} \ge x \ge 0$. Thể tích khối tròn xoay là:
+\[
+V = \pi \int_0^2 \left[\left(\sqrt{x+2}\right)^2 - x^2\right]\,\mathrm{d}x = \pi \int_0^2 (2 + x - x^2)\,\mathrm{d}x \]
+\[
+= \pi \left.\left(2x + \frac{x^2}{2} - \frac{x^3}{3}\right)\right|_0^2 = \pi\left(4 + 2 - \frac{8}{3}\right) = \frac{10\pi}{3}.
+\]
+
+\loigiai{Câu I.2. Đáp án A}
+Cỡ mẫu $n = 4 + 8 + 12 + 10 + 6 = 40$. Tần số tích lũy các nhóm lần lượt là $4;\; 12;\; 24;\; 34;\; 40$.
+\begin{itemize}
+\item Vì $\dfrac{n}{4} = 10 \in (4; 12]$ nên tứ phân vị thứ nhất thuộc nhóm $[6; 10)$: $Q_1 = 6 + \dfrac{10 - 4}{8}\cdot 4 = 9$.
+\item Vì $\dfrac{3n}{4} = 30 \in (24; 34]$ nên tứ phân vị thứ ba thuộc nhóm $[14; 18)$: $Q_3 = 14 + \dfrac{30 - 24}{10}\cdot 4 = 16{,}4$.
+\end{itemize}
+Khoảng tứ phân vị là $\Delta_Q = Q_3 - Q_1 = 16{,}4 - 9 = 7{,}4$.
+
+\loigiai{Câu I.3. Đáp án D}
+Ta có $F(x) = \displaystyle\int \left(3x^{-4} - 2x\right)\,\mathrm{d}x = -\dfrac{1}{x^3} - x^2 + C$.
+Từ $F(1) = 2$ suy ra $-1 - 1 + C = 2 \Leftrightarrow C = 4$. Vậy $F(x) = -\dfrac{1}{x^3} - x^2 + 4$.
+
+\loigiai{Câu I.4. Đáp án B}
+Vì $(Q) \parallel (P)$ nên $(Q)$ nhận $\vec{n} = (2; -3; 1)$ làm vectơ pháp tuyến. Phương trình $(Q)$ qua $A(1; -2; 3)$ là:
+$2(x - 1) - 3(y + 2) + (z - 3) = 0 \Leftrightarrow 2x - 3y + z - 11 = 0$.
+
+\loigiai{Câu I.5. Đáp án B}
+Điều kiện xác định: $x - 1 > 0$ và $x^2 - 3x - 8 > 0$.
+Phương trình tương đương $\log_2(x^2 - 3x - 8) - \log_2(x - 1) = 1 \Leftrightarrow x^2 - 3x - 8 = 2(x - 1) \Leftrightarrow x^2 - 5x - 6 = 0 \Leftrightarrow x = 6$ hoặc $x = -1$.
+Kiểm tra điều kiện: $x = 6$ thỏa mãn ($6 - 1 = 5 > 0$, $6^2 - 18 - 8 = 10 > 0$), còn $x = -1$ bị loại. Vậy tập nghiệm là $\{6\}$.
+
+\loigiai{Câu I.6. Đáp án A}
+Hàm số xác định khi và chỉ khi $x^2 - 4x + 3 > 0 \Leftrightarrow x < 1$ hoặc $x > 3$. Tập xác định là $(-\infty; 1) \cup (3; +\infty)$.
+
+\loigiai{Câu I.7. Đáp án C}
+Ta viết $y = \dfrac{2x^2 - 8x + 11}{x - 3} = 2x - 2 + \dfrac{5}{x - 3}$.
+Đồ thị $(C)$ có tiệm cận đứng $x = 3$ và tiệm cận xiên $y = 2x - 2$.
+Giao điểm của hai tiệm cận là $I(3; 4)$, suy ra $OI = \sqrt{3^2 + 4^2} = 5$.
+
+\loigiai{Câu I.8. Đáp án D}
+Đặt $\vec{b} = \overrightarrow{AB}$, $\vec{c} = \overrightarrow{AC}$, $\vec{d} = \overrightarrow{AD}$. Do tứ diện đều cạnh $a$ nên $|\vec{b}| = |\vec{c}| = |\vec{d}| = a$ và $\vec{b}\cdot\vec{c} = \vec{b}\cdot\vec{d} = \dfrac{a^2}{2}$.
+Ta có $\overrightarrow{AM} = \dfrac{1}{2}(\vec{b} + \vec{c})$, $\overrightarrow{AG} = \dfrac{1}{3}(\vec{c} + \vec{d})$, nên
+$\overrightarrow{MG} = \overrightarrow{AG} - \overrightarrow{AM} = -\dfrac{1}{2}\vec{b} - \dfrac{1}{6}\vec{c} + \dfrac{1}{3}\vec{d}$.
+Suy ra $\overrightarrow{AB}\cdot\overrightarrow{MG} = -\dfrac{1}{2}a^2 - \dfrac{1}{6}\cdot\dfrac{a^2}{2} + \dfrac{1}{3}\cdot\dfrac{a^2}{2} = -\dfrac{5a^2}{12}$.
+
+\loigiai{Câu I.9. Đáp án A}
+Xét $f(x) = x^3 - 4x^2 + 3x = x(x - 1)(x - 3)$. Trên $[0; 1]$ ta có $f(x) \ge 0$, trên $[1; 3]$ ta có $f(x) \le 0$.
+Diện tích hình phẳng là:
+\[
+S = \int_0^3 |f(x)|\,\mathrm{d}x = \int_0^1 (x^3 - 4x^2 + 3x)\,\mathrm{d}x - \int_1^3 (x^3 - 4x^2 + 3x)\,\mathrm{d}x.
+\]
+Với $F(x) = \dfrac{x^4}{4} - \dfrac{4x^3}{3} + \dfrac{3x^2}{2}$, ta có $F(0) = 0$, $F(1) = \dfrac{5}{12}$, $F(3) = -\dfrac{9}{4} = -\dfrac{27}{12}$.
+Do đó $S = \left[F(1) - F(0)\right] - \left[F(3) - F(1)\right] = 2F(1) - F(3) = \dfrac{10}{12} + \dfrac{27}{12} = \dfrac{37}{12}$.
+
+\loigiai{Câu I.10. Đáp án B}
+Gọi $G$ là trọng tâm tam giác $CB'D'$, khi đó $\overrightarrow{PC} + \overrightarrow{PB'} + \overrightarrow{PD'} = 3\overrightarrow{PG}$, suy ra $T = 3PG \ge 3\,d\big(G, (A'BD)\big)$.
+Chọn hệ trục $Oxyz$ với $A(0;0;0)$, $B(6;0;0)$, $D(0;4;0)$, $A'(0;0;2)$. Khi đó $C(6;4;0)$, $B'(6;0;2)$, $D'(0;4;2)$, suy ra $G\left(4; \dfrac{8}{3}; \dfrac{4}{3}\right)$.
+Mặt phẳng $(A'BD)$ có phương trình $\dfrac{x}{6} + \dfrac{y}{4} + \dfrac{z}{2} = 1 \Leftrightarrow 2x + 3y + 6z - 12 = 0$.
+Khoảng cách $d\big(G, (A'BD)\big) = \dfrac{\left|2\cdot 4 + 3\cdot\dfrac{8}{3} + 6\cdot\dfrac{4}{3} - 12\right|}{\sqrt{2^2 + 3^2 + 6^2}} = \dfrac{12}{7}$.
+Vậy $T_{\min} = 3\cdot\dfrac{12}{7} = \dfrac{36}{7}$.
+
+\loigiai{Câu I.11. Đáp án C}
+Tâm đối xứng $I(-1; -5)$ là giao điểm của tiệm cận đứng và tiệm cận xiên.
+Tiệm cận đứng là $x = -1 \Rightarrow c = 1$. Khi đó $y = \dfrac{2x^2 + ax + b}{x + 1} = 2x + (a - 2) + \dfrac{b - a + 2}{x + 1}$ (với $b - a + 2 \ne 0$).
+Tiệm cận xiên $y = 2x + a - 2$ đi qua $I(-1; -5)$ nên $-5 = -2 + a - 2 \Rightarrow a = -1$.
+Suy ra $y = 2x - 3 + \dfrac{b + 3}{x + 1}$ và $y' = 2 - \dfrac{b + 3}{(x + 1)^2}$.
+Do $x = 1$ là một điểm cực trị nên $y'(1) = 0 \Leftrightarrow 2 - \dfrac{b + 3}{4} = 0 \Leftrightarrow b = 5$ (thỏa $b + 3 = 8 \ne 0$).
+Ta có $y' = \dfrac{2(x + 3)(x - 1)}{(x + 1)^2}$, đổi dấu từ dương sang âm khi qua $x = -3$ và từ âm sang dương khi qua $x = 1$.
+Vậy hàm số đạt cực đại tại $x = -3$, với $y_{\text{CĐ}} = y(-3) = -6 - 3 + \dfrac{8}{-2} = -13$.
+
+\loigiai{Câu I.12. Đáp án D}
+Ta có $f'(x) = \dfrac{-2 - m}{(x - 1)^2}$ xác định trên $[2; 4]$, $f(2) = 4 + m$ và $f(4) = \dfrac{8 + m}{3}$.
+\begin{itemize}
+\item Trường hợp $m = -2$: $f(x) = 2$ trên $[2; 4]$, khi đó $2\max - \min = 2 \ne 7$ (loại).
+\item Trường hợp $m < -2$: $f'(x) > 0$, hàm đồng biến trên $[2; 4]$, nên $\max = f(4)$, $\min = f(2)$.
+Ta có $2\cdot\dfrac{8 + m}{3} - (4 + m) = 7 \Leftrightarrow \dfrac{4 - m}{3} = 7 \Leftrightarrow m = -17$ (thỏa mãn $m < -2$).
+\item Trường hợp $m > -2$: $f'(x) < 0$, hàm nghịch biến trên $[2; 4]$, nên $\max = f(2)$, $\min = f(4)$.
+Ta có $2(4 + m) - \dfrac{8 + m}{3} = 7 \Leftrightarrow \dfrac{5m + 16}{3} = 7 \Leftrightarrow m = 1$ (thỏa mãn $m > -2$).
+\end{itemize}
+Tổng các giá trị của $m$ là $-17 + 1 = -16$.
+
+\loigiai{Câu II.1. Đáp án: a) Đúng, b) Sai, c) Đúng, d) Sai}
+\begin{enumerate}
+\item \textbf{Đúng.} $C(0) = 95 - 35e^0 = 60\%$.
+\item \textbf{Sai.} Tốc độ tăng độ bão hòa oxy là $C'(t) = 8{,}75e^{-0{,}25t}$. Ta có $C'(0) = 8{,}75$ và $C'(4) = \dfrac{8{,}75}{e}$. Vì $e > 2$ nên $\dfrac{1}{e} < \dfrac{1}{2}$, suy ra $C'(4) < \dfrac{1}{2}C'(0)$.
+\item \textbf{Đúng.} Gọi $t_1, t_2$ là các thời điểm đạt $81\%$ và $91\%$.
+Từ $95 - 35e^{-0{,}25t_1} = 81 \Rightarrow e^{-0{,}25t_1} = \dfrac{14}{35} = \dfrac{2}{5} \Rightarrow t_1 = 4\ln 2{,}5$.
+Từ $95 - 35e^{-0{,}25t_2} = 91 \Rightarrow e^{-0{,}25t_2} = \dfrac{4}{35} \Rightarrow t_2 = 4\ln\dfrac{35}{4}$.
+Khoảng thời gian thứ hai là $t_2 - t_1 = 4\ln\left(\dfrac{35}{4} : \dfrac{5}{2}\right) = 4\ln 3{,}5 > 4\ln 2{,}5 = t_1$.
+\item \textbf{Sai.} Ta có:
+\[
+\overline{C} = \frac{1}{8}\int_0^8 \left(95 - 35e^{-0{,}25t}\right)\,\mathrm{d}t = 95 - \frac{35}{8}\left.\left(-4e^{-0{,}25t}\right)\right|_0^8 = 95 - 17{,}5\left(1 - e^{-2}\right) = 77{,}5 + 17{,}5e^{-2}.
+\]
+Vì $e > 2{,}7 \Rightarrow e^2 > 7{,}29 > 7 \Rightarrow e^{-2} < \dfrac{1}{7}$, nên $\overline{C} < 77{,}5 + \dfrac{17{,}5}{7} = 80\%$ (chính xác $\overline{C} \approx 79{,}87\%$).
+\end{enumerate}
+
+\loigiai{Câu II.2. Đáp án: a) Đúng, b) Đúng, c) Sai, d) Đúng}
+Gọi $R$ là tập học sinh tham gia Robotics ($|R| = 24$), $T$ là tập học sinh tham gia Tranh biện ($|T| = 18$), $|R \cap T| = 10$.
+Khi đó số học sinh chỉ tham gia Robotics là $14$, chỉ tham gia Tranh biện là $8$, tham gia ít nhất một câu lạc bộ là $|R \cup T| = 32$, không tham gia câu lạc bộ nào là $40 - 32 = 8$.
+\begin{enumerate}
+\item \textbf{Đúng.} Xác suất cần tìm là $\dfrac{8}{40} = \dfrac{1}{5}$.
+\item \textbf{Đúng.} Số học sinh chỉ tham gia đúng một câu lạc bộ là $14 + 8 = 22$, nên xác suất có điều kiện bằng $\dfrac{22}{32} = \dfrac{11}{16}$.
+\item \textbf{Sai.} Số cách chọn $2$ học sinh bất kỳ là $C_{40}^2 = 780$; số cách chọn $2$ học sinh không tham gia Robotics (từ $40 - 24 = 16$ bạn) là $C_{16}^2 = 120$. Xác suất có ít nhất một bạn tham gia Robotics là $1 - \dfrac{120}{780} = \dfrac{11}{13} \ne \dfrac{21}{25}$.
+\item \textbf{Đúng.} Gọi $E$ là biến cố hai học sinh được chọn có ít nhất một bạn thuộc $R$ và ít nhất một bạn thuộc $T$. Dùng nguyên lý bù trừ:
+số cặp không có bạn nào thuộc $R$ là $C_{16}^2 = 120$; số cặp không có bạn nào thuộc $T$ là $C_{22}^2 = 231$; số cặp không có bạn nào thuộc $R \cup T$ là $C_8^2 = 28$.
+Suy ra $|E| = 780 - 120 - 231 + 28 = 457$, nên $P(E) = \dfrac{457}{780}$.
+\end{enumerate}
+
+\loigiai{Câu II.3. Đáp án: a) Sai, b) Đúng, c) Đúng, d) Sai}
+Gọi $L$ là biến cố ``cảm biến bị lỗi'', $B_1, B_2$ lần lượt là biến cố ``máy báo lỗi ở lần kiểm thử thứ nhất, thứ hai''. Ta có $P(L) = 0{,}04$, $P(\overline{L}) = 0{,}96$, $P(B_k \mid L) = 0{,}95$, $P(B_k \mid \overline{L}) = 0{,}05$ ($k = 1, 2$).
+\begin{enumerate}
+\item \textbf{Sai.} $P(\overline{L} \cap B_1) = P(\overline{L})\cdot P(B_1 \mid \overline{L}) = 0{,}96 \cdot 0{,}05 = 0{,}048 \ne 0{,}05$.
+\item \textbf{Đúng.} $P(B_1) = P(L)P(B_1 \mid L) + P(\overline{L})P(B_1 \mid \overline{L}) = 0{,}04 \cdot 0{,}95 + 0{,}96 \cdot 0{,}05 = 0{,}038 + 0{,}048 = 0{,}086$.
+\item \textbf{Đúng.} Theo công thức Bayes: $P(L \mid B_1) = \dfrac{0{,}038}{0{,}086} = \dfrac{19}{43} \approx 0{,}4419 < 0{,}45$.
+\item \textbf{Sai.} Do hai lần kiểm thử độc lập khi biết trạng thái thực:
+$P(L \cap B_1 \cap B_2) = 0{,}04 \cdot 0{,}95^2 = 0{,}0361$ và $P(\overline{L} \cap B_1 \cap B_2) = 0{,}96 \cdot 0{,}05^2 = 0{,}0024$.
+Suy ra $P(L \mid B_1 \cap B_2) = \dfrac{0{,}0361}{0{,}0361 + 0{,}0024} = \dfrac{361}{385} \approx 0{,}9377 < 0{,}95$.
+\end{enumerate}
+
+\loigiai{Câu II.4. Đáp án: a) Đúng, b) Sai, c) Sai, d) Đúng}
+Tập xác định $D = \mathbb{R}\setminus\{1\}$. Ta viết $f(x) = x - 1 + \dfrac{4}{x - 1}$ và $f'(x) = 1 - \dfrac{4}{(x - 1)^2} = \dfrac{(x + 1)(x - 3)}{(x - 1)^2}$.
+\begin{enumerate}
+\item \textbf{Đúng.} Vì $\lim_{x \to \pm\infty} [f(x) - (x - 1)] = \lim_{x \to \pm\infty}\dfrac{4}{x - 1} = 0$ nên $y = x - 1$ là tiệm cận xiên của $(C)$.
+\item \textbf{Sai.} Hàm số không xác định tại $x = 1 \in (-1; 3)$, do đó chỉ nghịch biến trên từng khoảng $(-1; 1)$ và $(1; 3)$, không nghịch biến trên $(-1; 3)$.
+\item \textbf{Sai.} Xét biến thiên của $f(x)$ trên $(0; +\infty)\setminus\{1\}$:
+trên $(0; 1)$, $f$ nghịch biến từ $f(0) = -5$ xuống $-\infty$; trên $(1; 3]$, $f$ nghịch biến từ $+\infty$ xuống $f(3) = 4$; trên $[3; +\infty)$, $f$ đồng biến từ $4$ lên $+\infty$.
+Do đó $f(x) = m$ có hai nghiệm dương phân biệt khi và chỉ khi $m > 4$. Với $m \in \mathbb{Z} \cap [-10; 10]$, ta có $m \in \{5; 6; 7; 8; 9; 10\}$, gồm $6$ giá trị (không phải $5$).
+\item \textbf{Đúng.} Giao điểm hai tiệm cận là $I(1; 0)$. Lấy $M(x_0; y_0) \in (C)$, đặt $t = x_0 - 1 \ne 0$, ta có $y_0 = t + \dfrac{4}{t}$ và $f'(x_0) = 1 - \dfrac{4}{t^2}$.
+Phương trình tiếp tuyến tại $M$: $y = \left(1 - \dfrac{4}{t^2}\right)(x - 1) + \dfrac{8}{t}$.
+Giao điểm với tiệm cận đứng $x = 1$ là $P\left(1; \dfrac{8}{t}\right) \Rightarrow \overrightarrow{IP} = \left(0; \dfrac{8}{t}\right)$.
+Giao điểm với tiệm cận xiên $y = x - 1$: $x - 1 = \left(1 - \dfrac{4}{t^2}\right)(x - 1) + \dfrac{8}{t} \Rightarrow x - 1 = 2t \Rightarrow Q(1 + 2t; 2t) \Rightarrow \overrightarrow{IQ} = (2t; 2t)$.
+Diện tích tam giác $IPQ$ là $S_{\triangle IPQ} = \dfrac{1}{2}\left|0\cdot 2t - \dfrac{8}{t}\cdot 2t\right| = 8$, không phụ thuộc $M$.
+\end{enumerate}
+
+\loigiai{Câu III.1. Đáp án 7,9}
+Tọa độ các điểm: $A(120; 0; 20)$, $B(0; 160; 20)$, $C(0; 140; 20)$, $D(40; 60; 100)$.
+\begin{itemize}
+\item Flycam 1: $\overrightarrow{AB} = (-120; 160; 0) \Rightarrow AB = 200\text{ m}$. Thời gian bay hết đoạn $AB$ là $20\text{ s}$, vectơ vận tốc $\vec{v}_1 = \dfrac{10}{200}\overrightarrow{AB} = (-6; 8; 0)$. Vị trí lúc $t \in [0; 20]$ là $M_1(120 - 6t;\; 8t;\; 20)$.
+\item Flycam 2: $\overrightarrow{CD} = (40; -80; 80) \Rightarrow CD = 120\text{ m}$. Thời gian bay hết đoạn $CD$ là $20\text{ s}$, vectơ vận tốc $\vec{v}_2 = \dfrac{6}{120}\overrightarrow{CD} = (2; -4; 4)$. Vị trí lúc $t \in [0; 20]$ là $M_2(2t;\; 140 - 4t;\; 20 + 4t)$.
+\end{itemize}
+Ta có $\overrightarrow{M_1M_2} = (8t - 120;\; 140 - 12t;\; 4t)$. Điều kiện $M_1M_2 \le 80$ tương đương:
+\[
+(8t - 120)^2 + (140 - 12t)^2 + 16t^2 \le 6400 \Leftrightarrow 224t^2 - 5280t + 27600 \le 0 \Leftrightarrow 14t^2 - 330t + 1725 \le 0.
+\]
+Giải bất phương trình thu được $t_1 = \dfrac{165 - 5\sqrt{123}}{14} \approx 7{,}82\text{ s}$ và $t_2 = \dfrac{165 + 5\sqrt{123}}{14} \approx 15{,}75\text{ s}$, cả hai đều thuộc $[0; 20]$.
+Thời gian duy trì kết nối là $\Delta t = t_2 - t_1 = \dfrac{5\sqrt{123}}{7} \approx 7{,}92\text{ s} \approx 7{,}9\text{ s}$.
+
+\loigiai{Câu III.2. Đáp án 0,72}
+Gọi $H$ là hình chiếu vuông góc của $S$ lên $(ABCD)$. Vì ba mặt bên $(SAB)$, $(SAD)$, $(SCD)$ cùng tạo với đáy góc $60^\circ$ và $H$ nằm bên trong hình thang $ABCD$ nên $H$ cách đều ba đường thẳng $AB$, $AD$, $CD$.
+Vì $AB \parallel CD$ và $AD \perp AB$ với $AD = 2$ nên $d(H, AB) = d(H, CD) = \dfrac{AD}{2} = 1$, kéo theo $d(H, AD) = 1$.
+Chọn hệ trục $Oxyz$ với $A(0;0;0)$, $B(4;0;0)$, $D(0;2;0)$, $C(2;2;0)$, $M(0;1;0)$.
+Khi đó $H(1; 1; 0)$ (nằm trong hình thang $ABCD$) và $SH = 1\cdot\tan 60^\circ = \sqrt{3} \Rightarrow S(1; 1; \sqrt{3})$.
+Ta có $\overrightarrow{MC} = (2; 1; 0)$, $\overrightarrow{MS} = (1; 0; \sqrt{3})$, nên vectơ pháp tuyến của $(SMC)$ là $\vec{n} = [\overrightarrow{MC}, \overrightarrow{MS}] = (\sqrt{3}; -2\sqrt{3}; -1)$ với $|\vec{n}| = 4$.
+Lại có $\overrightarrow{SB} = (3; -1; -\sqrt{3})$ với $|\overrightarrow{SB}| = \sqrt{13}$.
+Do đó $\sin\alpha = \dfrac{|\overrightarrow{SB}\cdot\vec{n}|}{|\overrightarrow{SB}|\cdot|\vec{n}|} = \dfrac{|3\sqrt{3} + 2\sqrt{3} + \sqrt{3}|}{4\sqrt{13}} = \dfrac{3\sqrt{3}}{2\sqrt{13}} = \dfrac{3\sqrt{39}}{26} \approx 0{,}7206 \approx 0{,}72$.
+
+\loigiai{Câu III.3. Đáp án 2,56}
+Đặt $AE = x$ ($0 < x \le 4$). Kẻ $AK \perp DE$ ($K \in DE$). Vì $SA \perp (ABCD)$ nên $\dfrac{1}{d^2(A, (SDE))} = \dfrac{1}{SA^2} + \dfrac{1}{AK^2}$.
+Trong tam giác $ADE$ có $AD = 4$, $AE = x$, $\widehat{DAE} = 60^\circ$:
+$S_{\triangle ADE} = \dfrac{1}{2}\cdot 4x\sin 60^\circ = x\sqrt{3}$ và $DE^2 = x^2 + 16 - 4x$, suy ra $AK^2 = \dfrac{4S_{\triangle ADE}^2}{DE^2} = \dfrac{12x^2}{x^2 - 4x + 16}$.
+Từ $d(A, (SDE)) = \dfrac{3\sqrt{3}}{2}$ và $SA = 6$:
+\[
+\frac{4}{27} = \frac{1}{36} + \frac{x^2 - 4x + 16}{12x^2} \Leftrightarrow \frac{13}{9} = \frac{x^2 - 4x + 16}{x^2} \Leftrightarrow x^2 + 9x - 36 = 0 \Leftrightarrow x = 3 \quad (\text{do } x > 0).
+\]
+Chọn hệ trục $Oxyz$ với $A(0;0;0)$, $B(4;0;0)$, $D(2; 2\sqrt{3}; 0)$, $C(6; 2\sqrt{3}; 0)$, $S(0;0;6)$, $E(3;0;0)$.
+Ta có $\overrightarrow{SC} = (6; 2\sqrt{3}; -6) = 2(3; \sqrt{3}; -3)$ và $\overrightarrow{DE} = (1; -2\sqrt{3}; 0)$.
+Xét $\vec{u} = (3; \sqrt{3}; -3)$, $\vec{v} = (1; -2\sqrt{3}; 0)$, có $[\vec{u}, \vec{v}] = (-6\sqrt{3};\; -3;\; -7\sqrt{3})$ với $|[\vec{u}, \vec{v}]| = \sqrt{108 + 9 + 147} = 2\sqrt{66}$.
+Với $\overrightarrow{SE} = (3; 0; -6)$, ta được:
+\[
+d(SC, DE) = \frac{\left|\overrightarrow{SE}\cdot[\vec{u}, \vec{v}]\right|}{|[\vec{u}, \vec{v}]|} = \frac{|-18\sqrt{3} + 42\sqrt{3}|}{2\sqrt{66}} = \frac{12\sqrt{3}}{\sqrt{66}} = \frac{6\sqrt{22}}{11} \approx 2{,}5584 \approx 2{,}56.
+\]
+
+\loigiai{Câu III.4. Đáp số 0,1}
+Gọi số ngày ôn tập của $3$ môn Toán, Vật lí, Hóa học lần lượt là $a, b, c$ ($a, b, c \in \mathbb{N}^*$, $a, b, c \ge 2$, $a + b + c = 8$). Khi đó bộ $(a, b, c)$ là một hoán vị của $(4, 2, 2)$ hoặc $(3, 3, 2)$.
+
+Với một bộ $(4, 2, 2)$ cố định (có $3$ cách chọn môn ôn $4$ ngày), số lịch ôn tập là $\frac{8!}{4!2!2!} = 420$. Với một bộ $(3, 3, 2)$ cố định (có $3$ cách chọn môn ôn $2$ ngày), số lịch ôn tập là $\frac{8!}{3!3!2!} = 560$. Suy ra số phần tử của không gian mẫu là
+\[
+n(\Omega) = 3 \cdot 420 + 3 \cdot 560 = 2940.
+\]
+Ta đếm số lịch thỏa mãn không có hai ngày liên tiếp nào ôn cùng một môn (gọi tắt là lịch hợp lệ):
+\begin{itemize}
+\item Trường hợp $1$: Bộ số ngày là $(4, 2, 2)$, giả sử $4$ ngày Toán ($T$), $2$ ngày Vật lí ($L$), $2$ ngày Hóa học ($H$). Xếp $2$ chữ $L$ và $2$ chữ $H$ thành hàng ngang có $C_4^2 = 6$ cách, tạo ra $5$ khoảng trống (kể cả hai đầu) để chèn $4$ chữ $T$ (mỗi khoảng tối đa $1$ chữ $T$). Chia theo số cặp chữ giống nhau đứng cạnh nhau ($k$):
+  \begin{itemize}
+  \item $k = 0$ ($LHLH, HLHL$): có $2$ cách, chọn $4$ trong $5$ khoảng trống để chèn $T$ nên có $2 \cdot C_5^4 = 10$ lịch.
+  \item $k = 1$ ($LHHL, HLLH$): có $2$ cách, bắt buộc chèn $1$ chữ $T$ vào giữa cặp giống nhau và $3$ chữ $T$ vào $4$ khoảng còn lại nên có $2 \cdot C_4^3 = 8$ lịch.
+  \item $k = 2$ ($LLHH, HHLL$): có $2$ cách, bắt buộc chèn $2$ chữ $T$ vào $2$ cặp giống nhau và $2$ chữ $T$ vào $3$ khoảng còn lại nên có $2 \cdot C_3^2 = 6$ lịch.
+  \end{itemize}
+  Suy ra có $10 + 8 + 6 = 24$ lịch hợp lệ; nhân với $3$ cách chọn môn ôn $4$ ngày được $3 \cdot 24 = 72$ lịch.
+\item Trường hợp $2$: Bộ số ngày là $(3, 3, 2)$, giả sử $3$ ngày Toán ($T$), $3$ ngày Vật lí ($L$), $2$ ngày Hóa học ($H$). Xếp $3$ chữ $T$ và $3$ chữ $L$ thành hàng ngang có $C_6^3 = 20$ cách, tạo ra $7$ khoảng trống để chèn $2$ chữ $H$. Để chèn được hợp lệ thì số cặp chữ giống nhau đứng cạnh nhau $k$ phải thỏa mãn $k \le 2$:
+  \begin{itemize}
+  \item $k = 0$ ($TLTLTL, LTLTLT$): có $2$ cách, chèn $2$ chữ $H$ vào $7$ khoảng trống nên có $2 \cdot C_7^2 = 42$ lịch.
+  \item $k = 1$: dãy gồm $5$ nhóm liên tiếp xen kẽ nhau (một chữ tách thành $3$ nhóm độ dài $1$, chữ kia tách thành $2$ nhóm độ dài $2$ và $1$). Có $2$ cách chọn chữ đứng đầu và $2$ cách xếp hai nhóm độ dài $(2,1)$ nên có $4$ cách; bắt buộc chèn $1$ chữ $H$ vào cặp giống nhau và $1$ chữ $H$ vào $6$ khoảng còn lại nên có $4 \cdot C_6^1 = 24$ lịch.
+  \item $k = 2$: dãy gồm $4$ nhóm liên tiếp xen kẽ nhau (mỗi chữ tách thành $2$ nhóm độ dài $2$ và $1$). Có $2$ cách chọn chữ đứng đầu, $2$ cách xếp nhóm cho $T$ và $2$ cách xếp nhóm cho $L$ nên có $8$ cách; cả $2$ chữ $H$ buộc phải chèn vào đúng $2$ cặp giống nhau nên có $8 \cdot 1 = 8$ lịch.
+  \end{itemize}
+  Suy ra có $42 + 24 + 8 = 74$ lịch hợp lệ; nhân với $3$ cách chọn môn ôn $2$ ngày được $3 \cdot 74 = 222$ lịch.
+\end{itemize}
+Tổng số lịch hợp lệ là $72 + 222 = 294$. Vậy xác suất cần tìm là $P = \frac{294}{2940} = 0,1$.
+
+\loigiai{Câu III.5. Đáp án 92,6}
+Quãng đường $Q$ đi được sau $t$ giây là $BQ(t) = \displaystyle\int_0^t 2u\,\mathrm{d}u = t^2$ (với $0 \le t \le 2\sqrt{5}$, do $Q$ đến $C$ khi $t^2 = 20$).
+Đặt cạnh hình vuông $DMNP$ là $s(t) > 0$. Hạ $NE \perp AB$ ($E \in AB$), ta có $AE = MN = s$ và $NE = AM = 20 - s$.
+Do $NE \parallel BQ$, theo định lí Thalès trong tam giác $ABQ$:
+\[
+\frac{NE}{BQ} = \frac{AE}{AB} \Leftrightarrow \frac{20 - s}{t^2} = \frac{s}{20} \Leftrightarrow s(t) = \frac{400}{20 + t^2}.
+\]
+Diện tích hình vuông $DMNP$ là $S(t) = \dfrac{160000}{(20 + t^2)^2}$.
+Tốc độ giảm diện tích là $r(t) = -S'(t) = \dfrac{640000\,t}{(20 + t^2)^3}$ với $t \in [0; 2\sqrt{5}]$.
+Ta có $r'(t) = 640000\cdot\dfrac{(20 + t^2)^3 - 6t^2(20 + t^2)^2}{(20 + t^2)^6} = 640000\cdot\dfrac{20 - 5t^2}{(20 + t^2)^4}$.
+Suy ra $r'(t) = 0 \Leftrightarrow t = 2 \in (0; 2\sqrt{5})$; $r'(t) > 0$ trên $(0; 2)$ và $r'(t) < 0$ trên $(2; 2\sqrt{5})$.
+Vậy $r_{\max} = r(2) = \dfrac{640000\cdot 2}{24^3} = \dfrac{2500}{27} \approx 92{,}593 \approx 92{,}6\text{ m}^2/\text{s}$.
+
+\loigiai{Câu III.6. Đáp án 9,17}
+Mặt phẳng $(P)$ thẳng đứng (song song hoặc chứa $Oz$, có vectơ chỉ phương $\vec{k} = (0; 0; 1)$) đi qua $C(50; 0; 0)$ và $D(10; 30; 0)$ với $\overrightarrow{CD} = (-40; 30; 0) = -10(4; -3; 0)$, nên có vectơ pháp tuyến $\vec{n} = (3; 4; 0)$.
+Phương trình $(P)$: $3(x - 50) + 4y = 0 \Leftrightarrow 3x + 4y - 150 = 0$.
+Thay $O(0;0;0)$ và $B(-78; -4; 80)$ vào vế trái của $(P)$ được $-150 < 0$ và $-400 < 0$, nên $O$ và $B$ nằm cùng phía đối với $(P)$.
+Gọi $H_O, H_B$ lần lượt là hình chiếu vuông góc của $O, B$ lên $(P)$:
+\begin{itemize}
+\item $d_1 = OH_O = \dfrac{150}{5} = 30$, tọa độ $H_O = O + 6(3; 4; 0) = (18; 24; 0)$.
+\item $d_2 = BH_B = \dfrac{400}{5} = 80$, tọa độ $H_B = B + 16(3; 4; 0) = (-30; 60; 80)$.
+\end{itemize}
+Khoảng cách $L = H_O H_B = \sqrt{(-48)^2 + 36^2 + 80^2} = \sqrt{2304 + 1296 + 6400} = 100$.
+Với mọi điểm $M \in (P)$, ta có $OM = \sqrt{30^2 + H_O M^2}$ và $MB = \sqrt{80^2 + H_B M^2}$.
+Nếu chiếu $M$ lên đường thẳng $H_O H_B$ được điểm $M'$, thì $H_O M' \le H_O M$ và $H_B M' \le H_B M$; hơn nữa nếu $M'$ nằm ngoài đoạn $H_O H_B$ thì dịch về đầu mút gần hơn sẽ giảm cả hai khoảng cách. Do đó thời gian bay nhỏ nhất đạt được khi $M$ thuộc đoạn thẳng $H_O H_B$.
+Đặt $H_O M = x \in [0; 100]$ thì $H_B M = 100 - x$. Tổng thời gian bay là:
+\[
+T(x) = \frac{\sqrt{900 + x^2}}{20} + \frac{\sqrt{6400 + (100 - x)^2}}{15}.
+\]
+Đạo hàm:
+\[
+T'(x) = \frac{x}{20\sqrt{900 + x^2}} - \frac{100 - x}{15\sqrt{6400 + (100 - x)^2}}.
+\]
+Ta có $T''(x) = \dfrac{900}{20(900 + x^2)^{3/2}} + \dfrac{6400}{15\left[6400 + (100 - x)^2\right]^{3/2}} > 0$ với mọi $x \in \mathbb{R}$, nên $T'(x)$ đồng biến trên $[0; 100]$.
+Nhận thấy tại $x = 40$: $T'(40) = \dfrac{40}{20\cdot 50} - \dfrac{60}{15\cdot 100} = \dfrac{1}{25} - \dfrac{1}{25} = 0$, nên $x = 40$ là nghiệm duy nhất của $T'(x) = 0$ (khi đó $z_M = \dfrac{40}{100}\cdot 80 = 32 > 0$, phù hợp thực tế).
+Vậy tổng thời gian bay ngắn nhất là $T_{\min} = T(40) = \dfrac{50}{20} + \dfrac{100}{15} = \dfrac{55}{6} \approx 9{,}1667 \approx 9{,}17\text{ giây}$.
+\end{document}

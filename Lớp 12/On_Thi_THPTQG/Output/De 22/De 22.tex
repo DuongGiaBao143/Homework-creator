@@ -1,0 +1,566 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}[Path=C:/Windows/Fonts/,UprightFont=times.ttf,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.7cm,headheight=17pt]{geometry}
+\usepackage{enumitem,array,graphicx,tikz,fancyhdr,needspace}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% Sửa số đề và số trang đề thực tế sau khi biên dịch/tách PDF.
+\newcommand{\soDe}{22}
+\newcommand{\soTrangDe}{5}
+\newcommand{\maDe}{\ifnum\soDe<1000 0\fi\ifnum\soDe<100 0\fi\ifnum\soDe<10 0\fi\soDe}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textbf{HƯỚNG TỚI THPTQG 2027}}
+\rhead{\small\textit{Biên soạn: Dương Gia Bảo}}
+\rfoot{\small Trang \thepage/\soTrangDe\ - Mã đề: \maDe}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{answers}{\rfoot{\small Trang \thepage\ - Mã đề: \maDe}}
+\fancypagestyle{firstpage}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\setlist[enumerate,1]{label=\textbf{Câu \arabic*:},leftmargin=*,itemsep=8pt,topsep=5pt}
+\setlist[enumerate,2]{label=\alph*),leftmargin=*,itemsep=3pt,topsep=3pt}
+\newcommand{\bonpa}[4]{\par\nobreak\smallskip\nobreak\noindent
+\begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+\textbf{A.} #1 & \textbf{B.} #2\\[8pt]
+\textbf{C.} #3 & \textbf{D.} #4\end{tabular}}
+\newcommand{\loigiai}[1]{\par\medskip\Needspace{4\baselineskip}\noindent\textbf{#1}\par\nobreak}
+\begin{document}
+\thispagestyle{firstpage}
+\noindent
+\begin{minipage}[t]{0.35\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{HƯỚNG TỚI THPTQG 2027}}\\[5pt]
+    \textit{Biên soạn: Dương Gia Bảo}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{5pt}%
+    \fbox{\begin{minipage}{0.83\linewidth}
+        \centering
+        {\fontsize{13}{15}\selectfont\textbf{ĐỀ ÔN TẬP}\\[2pt]\textbf{CHÍNH THỨC}}\\[5pt]
+        \textit{(Đề thi gồm có \ifnum\soTrangDe<10 0\fi\soTrangDe\ trang)}
+    \end{minipage}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.63\textwidth}
+    \centering
+    {\fontsize{13}{15}\selectfont\textbf{KỲ KHẢO SÁT CHẤT LƯỢNG LỚP 12}\\[2pt]
+    \textbf{NĂM HỌC 2026 - 2027}}\\[6pt]
+    {\fontsize{14}{16}\selectfont\textbf{Môn: TOÁN - Lớp 12 (ĐỀ SỐ \soDe)}}\\[5pt]
+    {\fontsize{11.5}{13}\selectfont\textit{Thời gian làm bài: 90 phút, không kể thời gian giao đề}}\\[6pt]
+    \setlength{\fboxrule}{0.8pt}%
+    \setlength{\fboxsep}{6pt}%
+    \fbox{\makebox[3cm]{\fontsize{14}{16}\selectfont\textbf{Mã đề: \maDe}}}
+\end{minipage}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+\noindent\textit{Họ và tên học sinh:}\dotfill\hspace{1cm}\textit{Lớp:}\makebox[3.5cm]{\dotfill}
+\par\vspace{3pt}
+\hrule height 0.6pt
+\vspace{4pt}
+
+\textbf{PHẦN I.} Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+\begin{enumerate}
+\item Trong không gian với hệ tọa độ $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 6y - 2z - 11 = 0$. Diện tích của mặt cầu $(S)$ bằng
+\bonpa{$25\pi$.}{$20\pi$.}{$100\pi$.}{$50\pi$.}
+
+\item Bất phương trình $\log_{\frac{1}{2}}\left(x^2 - 4x - 5\right) \ge -4$ có bao nhiêu nghiệm nguyên?
+\bonpa{$4$}{$6$}{$5$}{$11$}
+
+\item Cho hàm số $y = \dfrac{2x^2 - 7x + 9}{x - 2}$ có đồ thị $(C)$. Đường tiệm cận xiên của $(C)$ tạo với hai trục tọa độ một tam giác có diện tích bằng
+\bonpa{$\dfrac{9}{2}$.}{$\dfrac{3}{2}$.}{$\dfrac{3}{4}$.}{$\dfrac{9}{4}$.}
+
+\item Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh $a$, $\widehat{ABC} = 60^\circ$. Tam giác $SAB$ cân tại $S$ và nằm trong mặt phẳng vuông góc với mặt phẳng đáy. Biết góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng $60^\circ$, thể tích khối chóp $S.ABCD$ bằng
+\bonpa{$\dfrac{a^3\sqrt{3}}{12}$.}{$\dfrac{a^3\sqrt{3}}{4}$.}{$\dfrac{a^3\sqrt{3}}{2}$.}{$\dfrac{3a^3\sqrt{3}}{4}$.}
+
+\item Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \dfrac{\sqrt{x^2 - 4} + 2x}{x - 2}$ là
+\bonpa{$1$.}{$2$.}{$3$.}{$4$.}
+
+\item Trong không gian $Oxyz$, cho điểm $A(0; 2; -1)$, mặt phẳng $(P): 2x - y + z - 5 = 0$ và đường thẳng $d: \dfrac{x - 1}{1} = \dfrac{y + 1}{1} = \dfrac{z}{2}$. Vectơ nào dưới đây là một vectơ chỉ phương của đường thẳng $\Delta$ đi qua $A$, song song với $(P)$ và cắt $d$?
+\bonpa{$\vec{u}_1 = (1; 5; 3)$.}{$\vec{u}_2 = (2; 1; -3)$.}{$\vec{u}_3 = (1; 1; -1)$.}{$\vec{u}_4 = (1; 3; 1)$.}
+
+\item Số nghiệm thuộc đoạn $[-2\pi; 3\pi]$ của phương trình $\dfrac{\sin 2x - \sqrt{3}\cos x}{\tan x - \sqrt{3}} = 0$ là
+\bonpa{$6$.}{$8$.}{$5$.}{$3$.}
+
+\item Cho tứ diện đều $S.ABC$ cạnh $a$. Gọi $M$ là điểm thuộc cạnh $SA$ sao cho $SM = 2MA$. Mặt phẳng $(\alpha)$ đi qua $M$ và song song với cả hai đường thẳng $SB$, $AC$. Diện tích thiết diện của tứ diện $S.ABC$ cắt bởi mặt phẳng $(\alpha)$ bằng
+\bonpa{$\dfrac{a^2\sqrt{3}}{9}$.}{$\dfrac{2a^2}{9}$.}{$\dfrac{a^2}{9}$.}{$\dfrac{a^2\sqrt{3}}{6}$.}
+
+\item Có bao nhiêu giá trị nguyên của tham số $m$ để đồ thị hàm số $y = \dfrac{x^2 + (m - 1)x + m + 2}{x - 1}$ có hai điểm cực trị nằm về hai phía của trục hoành $Ox$?
+\bonpa{$6$.}{$7$.}{$8$.}{$9$.}
+
+\item Thống kê thời gian tự học mỗi tuần (đơn vị: giờ) của $40$ học sinh lớp 12A được cho trong bảng mẫu số liệu ghép nhóm sau (với $a, b \in \mathbb{N}^*$):
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Thời gian (giờ) & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ \\
+\hline
+Số học sinh & $3$ & $a$ & $12$ & $b$ & $5$ \\
+\hline
+\end{tabular}
+\end{center}
+Biết tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên là $Q_1 = 5{,}75$. Phương sai của mẫu số liệu ghép nhóm trên bằng
+\bonpa{$4{,}84$.}{$2{,}24$.}{$5{,}64$.}{$5{,}04$.}
+
+\item Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB = a$, $AD = a\sqrt{6}$ và cạnh bên $SA$ vuông góc với mặt phẳng $(ABCD)$. Biết góc giữa hai mặt phẳng $(SBC)$ và $(SCD)$ bằng $60^\circ$, khoảng cách từ điểm $A$ đến mặt phẳng $(SBD)$ bằng
+\bonpa{$\dfrac{a\sqrt{15}}{5}$.}{$\dfrac{a\sqrt{10}}{5}$.}{$\dfrac{a\sqrt{6}}{3}$.}{$\dfrac{a\sqrt{30}}{10}$.}
+
+\item Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 2)^2 + (y - 3)^2 + (z + 1)^2 = 16$ và hai điểm $A(5; 4; 1)$, $B(-1; 7; 1)$. Xét mặt phẳng $(P)$ đi qua hai điểm $A, B$ sao cho $(P)$ cắt $(S)$ theo giao tuyến là một đường tròn có bán kính nhỏ nhất. Khoảng cách từ gốc tọa độ $O$ đến mặt phẳng $(P)$ bằng
+\bonpa{$3$.}{$\sqrt{7}$.}{$5$.}{$\dfrac{11}{3}$.}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN II.} Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+\begin{enumerate}
+\item Cho hàm số bậc ba $f(x) = x^3 - 3x^2 - 9x + 5$ có đồ thị $(C)$.
+\begin{enumerate}
+\item Hàm số $f(x)$ nghịch biến trên khoảng $(-1; 3)$.
+\item Tâm đối xứng của đồ thị $(C)$ là điểm $I(1; -6)$ và tiếp tuyến của $(C)$ tại $I$ có hệ số góc lớn nhất trong tất cả các tiếp tuyến của $(C)$.
+\item Đường thẳng đi qua hai điểm cực trị của đồ thị $(C)$ tạo với hai trục tọa độ một tam giác có diện tích bằng $\dfrac{1}{4}$.
+\item Qua điểm $M(0; 5)$ kẻ được đúng một tiếp tuyến đến đồ thị $(C)$.
+\end{enumerate}
+
+\item Một đoàn tàu điện cao tốc khởi hành từ trạng thái đứng yên tại ga $A$ lúc $7\text{ giờ } 00\text{ phút}$ để đi đến ga $B$ theo hành trình gồm ba giai đoạn liên tiếp:
+\begin{itemize}
+\item Giai đoạn 1: Tàu tăng tốc với vận tốc theo thời gian $t$ (tính bằng phút kể từ lúc khởi hành) là $v_1(t) = -\dfrac{1}{20}t^2 + \dfrac{3}{5}t$ (km/phút) cho đến khi đạt vận tốc cực đại $v_{\max}$ (tại thời điểm gia tốc triệt tiêu).
+\item Giai đoạn 2: Tàu chuyển động đều với vận tốc không đổi $v_{\max}$.
+\item Giai đoạn 3: Tàu hãm phanh chuyển động chậm dần đều với gia tốc không đổi $a_3 = -0{,}45\text{ km/phút}^2$ cho đến khi dừng hẳn tại ga $B$ lúc $7\text{ giờ } 20\text{ phút}$.
+\end{itemize}
+\begin{enumerate}
+\item Vận tốc cực đại của đoàn tàu bằng $1{,}8\text{ km/phút}$ và đạt được vào lúc $7\text{ giờ } 06\text{ phút}$.
+\item Thời gian đoàn tàu chạy với vận tốc không đổi ở giai đoạn 2 là $10$ phút.
+\item Quãng đường giữa hai ga $A$ và $B$ dài hơn $30\text{ km}$.
+\item Giữ nguyên quãng đường $AB$, quy luật chuyển động ở giai đoạn 1 và vận tốc cực đại ở giai đoạn 2; nếu muốn rút ngắn tổng thời gian hành trình đi đúng $1$ phút bằng cách tăng độ lớn gia tốc hãm phanh đều ở giai đoạn 3 (thời điểm bắt đầu hãm phanh thay đổi cho phù hợp) thì độ lớn gia tốc hãm phanh mới phải bằng $0{,}9\text{ km/phút}^2$.
+\end{enumerate}
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Hai ca nô $A$ và $B$ xuất phát cùng lúc từ cùng một bến cảng và chạy cùng chiều dọc theo một đoạn sông thẳng (coi nước đứng yên). Trong $20$ giây đầu tiên ($0 \le t \le 20$, đơn vị giây), vận tốc của ca nô $A$ là hàm bậc ba $v_1(t) = -\dfrac{1}{500}t^3 + \dfrac{3}{5}t + 6$ (m/s), còn vận tốc của ca nô $B$ là một hàm bậc hai $v_2(t)$ (m/s) có đồ thị là đường parabol như hình vẽ bên. Biết trên đoạn $[0; 20]$, hai đồ thị cắt nhau tại đúng một điểm có hoành độ $t = 10$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+% Filled & hatched regions between v1 and v2 on [0, 2.5] and [2.5, 5]
+% Scale: x = t/4 (0..5), y = v/2.5 (0..4.4)
+% y1(x) = -0.0512*x^3 + 0.96*x + 2.4
+% y2(x) = -0.256*x^2 + 1.6*x + 1.6
+\fill[teal!15]
+  plot[domain=0:2.5, samples=30] (\x, {-0.0512*\x*\x*\x + 0.96*\x + 2.4})
+  -- plot[domain=0:2.5, samples=30] ({2.5-\x}, {-0.256*(2.5-\x)*(2.5-\x) + 1.6*(2.5-\x) + 1.6}) -- cycle;
+\fill[pattern=north east lines, pattern color=blue!55!black]
+  plot[domain=0:2.5, samples=30] (\x, {-0.0512*\x*\x*\x + 0.96*\x + 2.4})
+  -- plot[domain=0:2.5, samples=30] ({2.5-\x}, {-0.256*(2.5-\x)*(2.5-\x) + 1.6*(2.5-\x) + 1.6}) -- cycle;
+\fill[teal!15]
+  plot[domain=2.5:5, samples=30] (\x, {-0.256*\x*\x + 1.6*\x + 1.6})
+  -- plot[domain=0:2.5, samples=30] ({5-\x}, {-0.0512*(5-\x)*(5-\x)*(5-\x) + 0.96*(5-\x) + 2.4}) -- cycle;
+\fill[pattern=north east lines, pattern color=blue!55!black]
+  plot[domain=2.5:5, samples=30] (\x, {-0.256*\x*\x + 1.6*\x + 1.6})
+  -- plot[domain=0:2.5, samples=30] ({5-\x}, {-0.0512*(5-\x)*(5-\x)*(5-\x) + 0.96*(5-\x) + 2.4}) -- cycle;
+
+% Axes
+\draw[->] (-0.4,0) -- (5.6,0) node[below] {$t\,(\text{s})$};
+\draw[->] (0,-0.3) -- (0,4.7) node[left] {$v\,(\text{m/s})$};
+\node[below left] at (0,0) {$O$};
+
+% Dashed projection lines
+\draw[dashed, gray!75!black] (2.5,0) -- (2.5,4.0) -- (0,4.0);
+\draw[dashed, gray!75!black] (5.0,0) -- (5.0,3.2) -- (0,3.2);
+\draw[dashed, gray!75!black] (5.0,0.8) -- (0,0.8);
+
+% Curves
+\draw[blue!65!black, very thick] plot[domain=0:5, samples=40] (\x, {-0.0512*\x*\x*\x + 0.96*\x + 2.4});
+\draw[orange!80!black, very thick] plot[domain=0:5, samples=40] (\x, {-0.256*\x*\x + 1.6*\x + 1.6});
+
+% Key dots
+\foreach \P in {(0,1.6),(0,2.4),(2.5,4.0),(5.0,3.2),(5.0,0.8)}{
+  \fill[black] \P circle (1.8pt);
+}
+
+% Axis ticks and labels
+\node[below] at (2.5,0) {$10$};
+\node[below] at (5.0,0) {$20$};
+\node[left] at (0,0.8) {$2$};
+\node[left] at (0,1.6) {$4$};
+\node[left] at (0,2.4) {$6$};
+\node[left] at (0,3.2) {$8$};
+\node[left] at (0,4.0) {$10$};
+\end{tikzpicture}}\end{minipage}
+\begin{enumerate}
+\item Sau $20$ giây kể từ lúc xuất phát, quãng đường ca nô $A$ đi được là $160\text{ m}$.
+\item Công thức vận tốc của ca nô $B$ là $v_2(t) = -\dfrac{1}{25}t^2 + t + 4$ (m/s).
+\item Khoảng cách giữa hai ca nô tại thời điểm $t = 20$ giây bằng tổng diện tích phần gạch chéo trên hình vẽ (tính theo mét).
+\item Trong $20$ giây đầu tiên kể từ lúc xuất phát, khoảng cách giữa hai ca nô đạt giá trị lớn nhất bằng $\dfrac{25}{3}\text{ m}$.
+\end{enumerate}
+
+\item Cho hàm số $y = \dfrac{2x + 1}{x - 1}$ có đồ thị $(C)$.
+\begin{enumerate}
+\item Hàm số đã cho nghịch biến trên $\mathbb{R} \setminus \{1\}$.
+\item Tiếp tuyến của đồ thị $(C)$ tại giao điểm của $(C)$ với trục tung tạo với hai đường tiệm cận của $(C)$ một tam giác có diện tích bằng $6$.
+\item Với mọi điểm $M$ thuộc đồ thị $(C)$, tổng khoảng cách từ $M$ đến hai đường tiệm cận của $(C)$ đạt giá trị nhỏ nhất bằng $2\sqrt{3}$.
+\item Có đúng $2$ điểm $M$ thuộc đồ thị $(C)$ sao cho khoảng cách từ $M$ đến đường thẳng $\Delta: x + 3y - 8 = 0$ đạt giá trị nhỏ nhất.
+\end{enumerate}
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\textbf{PHẦN III.} Thí sinh trả lời từ câu 1 đến câu 6.
+\begin{enumerate}[itemsep=3pt]
+\item Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mét), một nguồn phát tia laser đặt cố định tại điểm $A(6; 0; 6)$ chiếu một tia sáng tới một tấm gương phẳng lớn nằm trong mặt phẳng $(P): 2x - y + 2z - 6 = 0$, phản xạ tại một điểm $M \in (P)$ rồi đi tới cảm biến đặt tại điểm $N$ di động trên một thanh ray thẳng có phương trình $d: \dfrac{x - 10}{2} = \dfrac{y - 7}{2} = \dfrac{z - 2}{-1}$. Tính tổng độ dài đường truyền ngắn nhất $AM + MN$ của tia sáng (đơn vị: mét, làm tròn kết quả đến hàng phần trăm).
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Hai khu công nghiệp $A$ và $B$ nằm ở hai bờ đối diện của một con sông thẳng có hai bờ song song (xem hình vẽ bên). Gọi $M$ và $N$ lần lượt là hình chiếu vuông góc của $A$ và $B$ lên hai bờ sông tương ứng, biết $AM = 5\text{ km}$, $BN = 12\text{ km}$ và khoảng cách theo phương dọc bờ sông giữa hai hình chiếu là $17\text{ km}$. Chính quyền dự định xây một cây cầu $PQ$ vuông góc với hai bờ sông có chi phí cố định là $35$ tỉ đồng, đồng thời mở hai tuyến đường thẳng dẫn vào cầu là $AQ$ và $PB$. Do địa hình khác nhau, chi phí làm đường phía bờ chứa $A$ là $5$ tỉ đồng/km, còn phía bờ chứa $B$ là $12$ tỉ đồng/km. Tính tổng chi phí thấp nhất (gồm tiền xây cầu và tiền làm hai đoạn đường dẫn, đơn vị: tỉ đồng) để hoàn thành tuyến giao thông $AQPB$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+% River strip
+\fill[cyan!14] (0,0.8) rectangle (5.4,1.6);
+\fill[pattern=north east lines, pattern color=blue!45!black] (0,0.8) rectangle (5.4,1.6);
+\draw[thick, blue!60!black] (0,1.6) -- (5.4,1.6);
+\draw[thick, blue!60!black] (0,0.8) -- (5.4,0.8);
+\node[fill=white, inner sep=1.5pt, font=\footnotesize] at (1.5,1.2) {Sông};
+
+% Points (bridge at generic non-optimal position x = 3.2)
+\coordinate (M) at (4.7,1.6);
+\coordinate (A) at (4.7,2.9);
+\coordinate (N) at (0.7,0.8);
+\coordinate (B) at (0.7,-1.4);
+\coordinate (Q) at (3.2,1.6);
+\coordinate (P) at (3.2,0.8);
+
+% Perpendiculars AM, BN
+\draw[dashed, gray!70!black] (A) -- (M) node[midway, right, black, font=\footnotesize] {$5\text{ km}$};
+\draw[dashed, gray!70!black] (B) -- (N) node[midway, left, black, font=\footnotesize] {$12\text{ km}$};
+
+% Right angle symbols at M, N, Q
+\draw[gray!70!black] ($(M)+(0,0.22)$) -- ($(M)+(-0.22,0.22)$) -- ($(M)+(-0.22,0)$);
+\draw[gray!70!black] ($(N)+(0,-0.22)$) -- ($(N)+(0.22,-0.22)$) -- ($(N)+(0.22,0)$);
+\draw[gray!70!black] ($(Q)+(0,-0.2)$) -- ($(Q)+(-0.2,-0.2)$) -- ($(Q)+(-0.2,0)$);
+
+% Bridge PQ and roads AQ, PB
+\draw[line width=2.4pt, black] (Q) -- (P);
+\draw[orange!80!black, very thick] (A) -- (Q);
+\draw[orange!80!black, very thick] (P) -- (B);
+
+% Dots and labels
+\foreach \pt/\pos/\lbl in {A/above/$A$, B/below/$B$, M/below right/$M$, N/above left/$N$, Q/above left/$Q$, P/below right/$P$}{
+  \fill[black] (\pt) circle (1.7pt);
+  \node[\pos, fill=white, inner sep=1pt, font=\footnotesize] at (\pt) {\lbl};
+}
+\end{tikzpicture}}\end{minipage}
+
+\item \begin{minipage}[t]{0.60\linewidth}
+Từ một tấm bìa hình chữ nhật $ABCD$ có kích thước $AB = 36\text{ cm}$, $AD = 40\text{ cm}$, người ta chia cạnh $AB$ thành $6$ đoạn bằng nhau và cắt bỏ các phần tam giác để trắng theo các đường nét đứt như hình vẽ bên (biết $AH = KD = x$, đơn vị cm). Phần bìa còn lại gồm $6$ hình chữ nhật ở giữa và $12$ tam giác cân bằng nhau (phần gạch chéo) được gấp lại và dán kín các mép để tạo thành một chiếc đèn lồng có phần thân là hình lăng trụ lục giác đều, hai đầu là hai hình chóp lục giác đều. Thể tích lớn nhất của chiếc đèn lồng tạo thành bằng bao nhiêu $\text{cm}^3$? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}\vspace{-0.4\baselineskip}\centering
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[>=Stealth, line join=round, line cap=round]
+% Sheet 4.8 wide (6 columns x 0.8), 5.2 tall; generic x = 1.2 (NOT optimal)
+% Middle strip
+\fill[teal!14] (0,1.2) rectangle (4.8,4.0);
+
+% 6 top & 6 bottom triangles (hatched + tinted)
+\foreach \i in {0,1,2,3,4,5}{
+  \pgfmathsetmacro{\xl}{\i*0.8}
+  \pgfmathsetmacro{\xm}{\i*0.8 + 0.4}
+  \pgfmathsetmacro{\xr}{\i*0.8 + 0.8}
+  \fill[blue!15] (\xl,4.0) -- (\xm,5.2) -- (\xr,4.0) -- cycle;
+  \fill[pattern=north east lines, pattern color=blue!55!black] (\xl,4.0) -- (\xm,5.2) -- (\xr,4.0) -- cycle;
+  \fill[blue!15] (\xl,1.2) -- (\xm,0) -- (\xr,1.2) -- cycle;
+  \fill[pattern=north east lines, pattern color=blue!55!black] (\xl,1.2) -- (\xm,0) -- (\xr,1.2) -- cycle;
+  \draw[dashed, thick, blue!65!black] (\xl,4.0) -- (\xm,5.2) -- (\xr,4.0);
+  \draw[dashed, thick, blue!65!black] (\xl,1.2) -- (\xm,0) -- (\xr,1.2);
+}
+
+% Crease lines
+\draw[thick, teal!65!black] (0,4.0) -- (4.8,4.0);
+\draw[thick, teal!65!black] (0,1.2) -- (4.8,1.2);
+\foreach \i in {1,2,3,4,5}{
+  \pgfmathsetmacro{\xv}{\i*0.8}
+  \draw[thin, teal!65!black] (\xv,1.2) -- (\xv,4.0);
+}
+
+% Outer rectangle
+\draw[thick] (0,0) rectangle (4.8,5.2);
+
+% Vertex labels
+\node[above left, font=\footnotesize] at (0,5.2) {$A$};
+\node[above right, font=\footnotesize] at (4.8,5.2) {$B$};
+\node[below right, font=\footnotesize] at (4.8,0) {$C$};
+\node[below left, font=\footnotesize] at (0,0) {$D$};
+\node[left, font=\footnotesize] at (0,4.0) {$H$};
+\node[left, font=\footnotesize] at (0,1.2) {$K$};
+
+% Dimension arrows
+\draw[<->, gray!70!black] (-0.45,4.0) -- (-0.45,5.2) node[midway, left, black, font=\footnotesize] {$x$};
+\draw[<->, gray!70!black] (-0.45,0) -- (-0.45,1.2) node[midway, left, black, font=\footnotesize] {$x$};
+\draw[<->, gray!70!black] (0,5.6) -- (4.8,5.6) node[midway, above, black, font=\footnotesize] {$36\text{ cm}$};
+\draw[<->, gray!70!black] (5.25,0) -- (5.25,5.2) node[midway, right, black, font=\footnotesize] {$40\text{ cm}$};
+\end{tikzpicture}}\end{minipage}
+
+\item Một trung tâm dữ liệu lắp đặt hệ thống máy chủ gồm hai dòng máy: dòng $A$ có công suất tiêu thụ $7\text{ kW/máy}$ và dòng $B$ có công suất tiêu thụ $11\text{ kW/máy}$. Theo thiết kế kỹ thuật, tổng công suất tiêu thụ của cả hệ thống phải đạt đúng $5390\text{ kW}$, mỗi dòng máy có ít nhất $1$ máy, đồng thời số máy dòng $A$ không nhỏ hơn một nửa số máy dòng $B$ và không vượt quá $2$ lần số máy dòng $B$. Các máy chủ được xếp vào các tủ tiêu chuẩn, mỗi tủ chứa đúng $9$ máy (không phân biệt dòng máy); một phương án lắp đặt được gọi là ``đồng bộ'' nếu tổng số máy của cả hệ thống chia hết cho $9$. Chọn ngẫu nhiên một phương án lắp đặt thỏa mãn đầy đủ các yêu cầu kỹ thuật trên. Tính xác suất để phương án được chọn là phương án đồng bộ (làm tròn kết quả đến hàng phần trăm).
+
+\item Trong không gian $Oxyz$, cho đường thẳng $d: \frac{x}{1} = \frac{y+2}{2} = \frac{z}{2}$ và hai điểm $A(5;-4;4)$, $B(11;8;7)$. Xét mặt phẳng $(P)$ thay đổi luôn chứa đường thẳng $d$ và gọi $H$ là hình chiếu vuông góc của điểm $A$ lên mặt phẳng $(P)$. Tính giá trị lớn nhất của độ dài đoạn thẳng $BH$.
+
+\item Một nhà vườn kinh doanh một loại cây cảnh dịp Tết với chi phí nhập và chăm sóc là $160$ nghìn đồng/cây. Theo khảo sát thị trường, nếu bán với giá $400$ nghìn đồng/cây thì nhà vườn bán được $200$ cây; cứ giảm giá bán đi $20$ nghìn đồng/cây thì lượng tiêu thụ tăng thêm $25$ cây và ngược lại, cứ tăng giá bán thêm $20$ nghìn đồng/cây thì lượng tiêu thụ giảm đi $25$ cây (giả thiết giá bán không thấp hơn $200$ nghìn đồng/cây). Để chở toàn bộ số cây bán được ra điểm tiêu thụ, nhà vườn phải thuê xe tải chuyên dụng có sức chở tối đa $40$ cây/chuyến. Đơn vị vận tải áp dụng chính sách giá theo hợp đồng như sau: nếu thuê từ $1$ đến $5$ chuyến thì cước phí là $4{,}8$ triệu đồng/chuyến; nếu thuê từ $6$ chuyến trở lên thì cước phí giảm xuống còn $4{,}0$ triệu đồng/chuyến cho toàn bộ số chuyến thuê. Để lợi nhuận thu được là lớn nhất, nhà vườn cần định giá bán mỗi cây là bao nhiêu nghìn đồng?
+\end{enumerate}
+\nopagebreak\centerline{\textbf{HẾT}}
+
+\newpage
+\pagestyle{answers}
+\begin{center}{\Large\textbf{BẢNG ĐÁP ÁN TỔNG HỢP}}\end{center}
+
+\medskip
+\noindent\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+\begin{center}
+\begin{tabular}{|c|*{12}{>{\centering\arraybackslash}p{0.62cm}|}}
+\hline
+\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} \\
+\hline
+\textbf{Đáp án} & C & A & D & B & C & A & D & B & B & D & A & C \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN II. Câu trắc nghiệm đúng sai}
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Câu & a) & b) & c) & d)\\\hline
+1 & Đ & S & Đ & S\\\hline
+2 & Đ & Đ & S & Đ\\\hline
+3 & Đ & Đ & S & S\\\hline
+4 & S & Đ & Đ & S\\\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn}
+\begin{center}
+\begin{tabular}{|c|*{6}{>{\centering\arraybackslash}p{1.6cm}|}}
+\hline
+\textbf{Câu} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} \\
+\hline
+\textbf{Đáp án} & $9{,}69$ & $256$ & $2825$ & $0{,}13$ & $15$ & $368$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\newpage
+\begin{center}{\Large\textbf{HƯỚNG DẪN GIẢI CHI TIẾT}}\end{center}
+
+\loigiai{Câu I.1. Đáp án C}
+Mặt cầu $(S)$ có tâm $I(2; -3; 1)$ và bán kính $R = \sqrt{2^2 + (-3)^2 + 1^2 - (-11)} = \sqrt{25} = 5$.\\
+Diện tích mặt cầu $(S)$ là $S = 4\pi R^2 = 4\pi \cdot 5^2 = 100\pi$.
+
+\loigiai{Câu I.2. Đáp án A}
+Điều kiện xác định: $x^2 - 4x - 5 > 0 \Leftrightarrow x < -1$ hoặc $x > 5$.
+
+Vì cơ số $\frac{1}{2} \in (0;1)$ nên bất phương trình tương đương với
+\[
+0 < x^2 - 4x - 5 \le \left(\frac{1}{2}\right)^{-4} \Leftrightarrow \begin{cases} x^2 - 4x - 5 > 0 \\ x^2 - 4x - 21 \le 0 \end{cases} \Leftrightarrow \begin{cases} x < -1 \text{ hoặc } x > 5 \\ -3 \le x \le 7. \end{cases}
+\]
+Suy ra tập nghiệm của bất phương trình là $S = [-3;-1) \cup (5;7]$.
+
+Các nghiệm nguyên của bất phương trình là $x \in \{-3; -2; 6; 7\}$. Vậy bất phương trình có $4$ nghiệm nguyên.
+
+\loigiai{Câu I.3. Đáp án D}
+Ta có $y = \dfrac{2x^2 - 7x + 9}{x - 2} = 2x - 3 + \dfrac{3}{x - 2}$, suy ra tiệm cận xiên của $(C)$ là đường thẳng $d: y = 2x - 3$.\\
+Đường thẳng $d$ cắt $Ox$ tại $A\left(\dfrac{3}{2}; 0\right)$ và cắt $Oy$ tại $B(0; -3)$.\\
+Diện tích tam giác $OAB$ là $S = \dfrac{1}{2} OA \cdot OB = \dfrac{1}{2} \cdot \dfrac{3}{2} \cdot 3 = \dfrac{9}{4}$.
+
+\loigiai{Câu I.4. Đáp án B}
+Gọi $H$ là trung điểm của $AB$. Do $\triangle SAB$ cân tại $S$ và $(SAB) \perp (ABCD)$ nên $SH \perp (ABCD)$.\\
+Vì $ABCD$ là hình thoi cạnh $a$ có $\widehat{ABC} = 60^\circ$ nên $\triangle ABC$ đều cạnh $a$, suy ra $CH = \dfrac{a\sqrt{3}}{2}$ và $S_{ABCD} = 2 S_{\triangle ABC} = \dfrac{a^2\sqrt{3}}{2}$.\\
+Hình chiếu của $SC$ lên $(ABCD)$ là $HC$ nên $\widehat{(SC, (ABCD))} = \widehat{SCH} = 60^\circ \implies SH = CH \tan 60^\circ = \dfrac{a\sqrt{3}}{2} \cdot \sqrt{3} = \dfrac{3a}{2}$.\\
+Thể tích khối chóp $S.ABCD$ là $V = \dfrac{1}{3} SH \cdot S_{ABCD} = \dfrac{1}{3} \cdot \dfrac{3a}{2} \cdot \dfrac{a^2\sqrt{3}}{2} = \dfrac{a^3\sqrt{3}}{4}$.
+
+\loigiai{Câu I.5. Đáp án C}
+Tập xác định $D = (-\infty; -2] \cup (2; +\infty)$.\\
+Ta có $\lim_{x \to 2^+} \dfrac{\sqrt{x^2 - 4} + 2x}{x - 2} = +\infty$ nên $x = 2$ là tiệm cận đứng duy nhất.\\
+Lại có $\lim_{x \to +\infty} y = \lim_{x \to +\infty} \dfrac{\sqrt{1 - \frac{4}{x^2}} + 2}{1 - \frac{2}{x}} = 3$ và $\lim_{x \to -\infty} y = \lim_{x \to -\infty} \dfrac{-\sqrt{1 - \frac{4}{x^2}} + 2}{1 - \frac{2}{x}} = 1$.\\
+Vậy đồ thị có $2$ tiệm cận ngang ($y = 3$, $y = 1$) và $1$ tiệm cận đứng ($x = 2$), tổng cộng $3$ đường tiệm cận.
+
+\loigiai{Câu I.6. Đáp án A}
+Kiểm tra $2(0) - 2 + (-1) - 5 = -8 \ne 0$ nên $A \notin (P)$. Gọi $B = \Delta \cap d \implies B(1 + t; -1 + t; 2t)$.\\
+Ta có $\vec{AB} = (1 + t; t - 3; 2t + 1)$ và vectơ pháp tuyến của $(P)$ là $\vec{n}_P = (2; -1; 1)$.\\
+Vì $\Delta \parallel (P)$ nên $\vec{AB} \cdot \vec{n}_P = 0 \iff 2(1 + t) - (t - 3) + (2t + 1) = 0 \iff 3t + 6 = 0 \iff t = -2$.\\
+Khi đó $\vec{AB} = (-1; -5; -3) = -(1; 5; 3)$, nên $\vec{u}_1 = (1; 5; 3)$ là một vectơ chỉ phương của $\Delta$.
+
+\loigiai{Câu I.7. Đáp án D}
+Điều kiện xác định: $\cos x \ne 0$ và $\tan x \ne \sqrt{3}$, tức $x \ne \dfrac{\pi}{2} + k\pi$ và $x \ne \dfrac{\pi}{3} + k\pi$ ($k \in \mathbb{Z}$).\\
+Phương trình tương đương $\sin 2x - \sqrt{3}\cos x = 0 \iff \cos x (2\sin x - \sqrt{3}) = 0$.\\
+Do $\cos x \ne 0$ nên $\sin x = \dfrac{\sqrt{3}}{2} \iff x = \dfrac{\pi}{3} + k2\pi$ hoặc $x = \dfrac{2\pi}{3} + k2\pi$ ($k \in \mathbb{Z}$).\\
+Đối chiếu điều kiện $\tan x \ne \sqrt{3}$, ta loại họ $x = \dfrac{\pi}{3} + k2\pi$ và chỉ nhận $x = \dfrac{2\pi}{3} + k2\pi$.\\
+Trên $[-2\pi; 3\pi]$, ta có $-2\pi \le \dfrac{2\pi}{3} + k2\pi \le 3\pi \iff -\dfrac{4}{3} \le k \le \dfrac{7}{6} \implies k \in \{-1; 0; 1\}$, tức có $3$ nghiệm.
+
+\loigiai{Câu I.8. Đáp án B}
+Từ $M \in SA$ ($SM = 2MA$), dựng $MN \parallel AC$ ($N \in SC$), $MQ \parallel SB$ ($Q \in AB$) và $NP \parallel SB$ ($P \in BC$).\\
+Theo định lí Thalès, ta có $MN = PQ = \dfrac{2}{3} AC = \dfrac{2a}{3}$ và $MQ = NP = \dfrac{1}{3} SB = \dfrac{a}{3}$, nên thiết diện là hình bình hành $MNPQ$.\\
+Trong tứ diện đều $S.ABC$, hai cạnh đối $AC$ và $SB$ vuông góc nhau ($\vec{AC} \cdot \vec{SB} = (\vec{SC} - \vec{SA}) \cdot \vec{SB} = a^2\cos 60^\circ - a^2\cos 60^\circ = 0$).\\
+Do đó $MN \perp MQ$, suy ra $MNPQ$ là hình chữ nhật có diện tích $S = \dfrac{2a}{3} \cdot \dfrac{a}{3} = \dfrac{2a^2}{9}$.
+
+\loigiai{Câu I.9. Đáp án B}
+Ta có $y = x + m + \dfrac{2m + 2}{x - 1}$ với $x \ne 1$, suy ra $y' = 1 - \dfrac{2m + 2}{(x - 1)^2} = \dfrac{x^2 - 2x - 2m - 1}{(x - 1)^2}$.\\
+Đồ thị có hai điểm cực trị khi $2m + 2 > 0 \iff m > -1$; khi đó hoành độ hai cực trị là nghiệm của $x^2 - 2x - 2m - 1 = 0$ ($x_1 + x_2 = 2$, $x_1 x_2 = -2m - 1$, đều khác $1$).\\
+Tung độ cực trị thỏa mãn $y_i = 2x_i + m - 1$ ($i = 1, 2$). Hai điểm cực trị nằm về hai phía của trục $Ox$ khi và chỉ khi
+$$y_1 y_2 < 0 \iff 4x_1 x_2 + 2(m - 1)(x_1 + x_2) + (m - 1)^2 < 0 \iff m^2 - 6m - 7 < 0 \iff -1 < m < 7.$$
+Kết hợp $m > -1$, các giá trị nguyên thỏa mãn là $m \in \{0; 1; 2; 3; 4; 5; 6\}$, gồm $7$ giá trị.
+
+\loigiai{Câu I.10. Đáp án D}
+Cỡ mẫu $n = 40 \implies 3 + a + 12 + b + 5 = 40 \implies a + b = 20$.\\
+Vì $Q_1 = 5{,}75 \in [4; 6)$ và $\dfrac{n}{4} = 10$ nên nhóm chứa $Q_1$ là $[4; 6)$:
+$$Q_1 = 4 + \dfrac{10 - 3}{a} \cdot 2 = 5{,}75 \iff \dfrac{14}{a} = 1{,}75 \iff a = 8 \implies b = 12.$$
+Giá trị đại diện các nhóm lần lượt là $3; 5; 7; 9; 11$. Số trung bình:
+$$\bar{x} = \dfrac{3 \cdot 3 + 8 \cdot 5 + 12 \cdot 7 + 12 \cdot 9 + 5 \cdot 11}{40} = \dfrac{296}{40} = 7{,}4.$$
+Phương sai của mẫu số liệu ghép nhóm:
+$$s^2 = \dfrac{3 \cdot 3^2 + 8 \cdot 5^2 + 12 \cdot 7^2 + 12 \cdot 9^2 + 5 \cdot 11^2}{40} - 7{,}4^2 = \dfrac{2392}{40} - 54{,}76 = 59{,}8 - 54{,}76 = 5{,}04.$$
+
+\loigiai{Câu I.11. Đáp án A}
+Gắn hệ trục $Axyz$ với $A(0; 0; 0)$, $B(a; 0; 0)$, $D(0; a\sqrt{6}; 0)$, $S(0; 0; h)$ ($h > 0$).\\
+Phương trình $(SBC): hx + az - ah = 0$ có $\vec{n}_1 = (h; 0; a)$; phương trình $(SCD): hy + a\sqrt{6}z - ah\sqrt{6} = 0$ có $\vec{n}_2 = (0; h; a\sqrt{6})$.\\
+Từ $\cos\big((SBC), (SCD)\big) = \cos 60^\circ = \dfrac{1}{2}$ ta có:
+$$\dfrac{a^2\sqrt{6}}{\sqrt{h^2 + a^2}\sqrt{h^2 + 6a^2}} = \dfrac{1}{2} \iff (h^2 + a^2)(h^2 + 6a^2) = 24a^4 \iff h^4 + 7a^2 h^2 - 18a^4 = 0.$$
+Giải ra $h^2 = 2a^2 \implies SA = h = a\sqrt{2}$. Do $SA, AB, AD$ đôi một vuông góc nên
+$$\dfrac{1}{d^2(A, (SBD))} = \dfrac{1}{SA^2} + \dfrac{1}{AB^2} + \dfrac{1}{AD^2} = \dfrac{1}{2a^2} + \dfrac{1}{a^2} + \dfrac{1}{6a^2} = \dfrac{5}{3a^2} \implies d(A, (SBD)) = \dfrac{a\sqrt{15}}{5}.$$
+
+\loigiai{Câu I.12. Đáp án C}
+Mặt cầu $(S)$ có tâm $I(2; 3; -1)$ và bán kính $R = 4$. Đường thẳng $AB$ qua $A(5; 4; 1)$ có vectơ chỉ phương $\vec{u} = (-2; 1; 0)$, phương trình tham số $x = 5 - 2t$, $y = 4 + t$, $z = 1$.\\
+Hình chiếu vuông góc $H$ của $I$ trên $AB$ thỏa mãn $\vec{IH} \cdot \vec{u} = 0 \iff -2(3 - 2t) + (1 + t) = 0 \iff 5t - 5 = 0 \iff t = 1$, suy ra $H(3; 5; 1)$ và $\vec{IH} = (1; 2; 2)$, $IH = 3 < R$.\\
+Mọi mặt phẳng $(P)$ qua $AB$ đều thỏa mãn $d(I, (P)) \le IH = 3$, nên bán kính đường tròn giao tuyến $r = \sqrt{R^2 - d^2(I, (P))}$ nhỏ nhất khi $d(I, (P)) = IH$, tức $(P)$ qua $H(3; 5; 1)$ và nhận $\vec{IH} = (1; 2; 2)$ làm vectơ pháp tuyến.\\
+Phương trình $(P): (x - 3) + 2(y - 5) + 2(z - 1) = 0 \iff x + 2y + 2z - 15 = 0$.\\
+Khoảng cách $d(O, (P)) = \dfrac{|-15|}{\sqrt{1^2 + 2^2 + 2^2}} = 5$.
+
+\loigiai{Câu II.1. a) Đúng -- b) Sai -- c) Đúng -- d) Sai}
+Ta có $f'(x) = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)$ và $f''(x) = 6x - 6$.
+\begin{itemize}
+\item \textbf{a) Đúng:} $f'(x) < 0 \iff x \in (-1; 3)$, nên hàm số nghịch biến trên $(-1; 3)$.
+\item \textbf{b) Sai:} $f''(x) = 0 \iff x = 1 \implies I(1; -6)$ là tâm đối xứng của $(C)$. Tuy nhiên $f'(x) = 3(x - 1)^2 - 12 \ge -12$ với mọi $x \in \mathbb{R}$, nên tiếp tuyến tại $I$ có hệ số góc \emph{nhỏ nhất} (bằng $-12$), không phải lớn nhất.
+\item \textbf{c) Đúng:} Hai điểm cực trị là $A(-1; 10)$ và $B(3; -22)$. Đường thẳng $AB$ có phương trình $y = -8x + 2$, cắt $Ox$ tại $\left(\dfrac{1}{4}; 0\right)$ và $Oy$ tại $(0; 2)$, tạo tam giác có diện tích $\dfrac{1}{2} \cdot \dfrac{1}{4} \cdot 2 = \dfrac{1}{4}$.
+\item \textbf{d) Sai:} Tiếp tuyến của $(C)$ tại điểm có hoành độ $x_0$ đi qua $M(0; 5)$ khi và chỉ khi
+$$5 - (x_0^3 - 3x_0^2 - 9x_0 + 5) = (3x_0^2 - 6x_0 - 9)(0 - x_0) \iff 2x_0^3 - 3x_0^2 = 0 \iff x_0 = 0 \text{ hoặc } x_0 = \dfrac{3}{2}.$$
+Mỗi nghiệm cho một tiếp tuyến phân biệt ($y = -9x + 5$ và $y = -\dfrac{45}{4}x + 5$), nên qua $M$ kẻ được đúng $2$ tiếp tuyến.
+\end{itemize}
+
+\loigiai{Câu II.2. a) Đúng -- b) Đúng -- c) Sai -- d) Đúng}
+\begin{itemize}
+\item \textbf{a) Đúng:} Gia tốc ở giai đoạn 1 là $a_1(t) = v_1'(t) = -\dfrac{1}{10}t + \dfrac{3}{5} = 0 \iff t = 6$ (phút), tức lúc $7\text{ giờ } 06\text{ phút}$. Khi đó $v_{\max} = v_1(6) = -\dfrac{36}{20} + \dfrac{18}{5} = 1{,}8\text{ km/phút}$.
+\item \textbf{b) Đúng:} Thời gian hãm phanh ở giai đoạn 3 là $t_3 = \dfrac{0 - 1{,}8}{-0{,}45} = 4$ phút. Tổng thời gian hành trình là $20$ phút nên thời gian giai đoạn 2 là $t_2 = 20 - 6 - 4 = 10$ phút.
+\item \textbf{c) Sai:} Quãng đường từng giai đoạn:
+$$s_1 = \int_0^6 \left(-\dfrac{1}{20}t^2 + \dfrac{3}{5}t\right)\,\mathrm{d}t = \left[-\dfrac{t^3}{60} + \dfrac{3t^2}{10}\right]_0^6 = 7{,}2\text{ km},$$
+$s_2 = 1{,}8 \cdot 10 = 18\text{ km}$ và $s_3 = \dfrac{1}{2} \cdot 1{,}8 \cdot 4 = 3{,}6\text{ km}$. Tổng quãng đường $AB = 7{,}2 + 18 + 3{,}6 = 28{,}8\text{ km} < 30\text{ km}$.
+\item \textbf{d) Đúng:} Gọi $t_2', t_3'$ là thời gian mới ở giai đoạn 2 và 3. Tổng thời gian giảm $1$ phút nên $t_2' + t_3' = 19 - 6 = 13$. Tổng quãng đường hai giai đoạn sau không đổi:
+$$1{,}8 t_2' + \dfrac{1}{2} \cdot 1{,}8 t_3' = 28{,}8 - 7{,}2 = 21{,}6 \iff t_2' + \dfrac{t_3'}{2} = 12.$$
+Trừ hai phương trình được $\dfrac{t_3'}{2} = 1 \implies t_3' = 2$ phút (và $t_2' = 11$ phút). Do đó độ lớn gia tốc hãm phanh mới là $|a_3'| = \dfrac{1{,}8}{2} = 0{,}9\text{ km/phút}^2$.
+\end{itemize}
+
+\loigiai{Câu II.3. a) Đúng -- b) Đúng -- c) Sai -- d) Sai}
+\begin{itemize}
+\item \textbf{a) Đúng:} Quãng đường ca nô $A$ đi được sau $20$ giây là
+$$s_A(20) = \int_0^{20} \left(-\dfrac{1}{500}t^3 + \dfrac{3}{5}t + 6\right)\,\mathrm{d}t = \left[-\dfrac{t^4}{2000} + \dfrac{3t^2}{10} + 6t\right]_0^{20} = -80 + 120 + 120 = 160\text{ m}.$$
+\item \textbf{b) Đúng:} Vì $v_1(0) = 6$, $v_1(20) = 2$ nên parabol $y = v_2(t) = at^2 + bt + c$ đi qua các điểm $(0; 4)$, $(10; 10)$ và $(20; 8)$. Giải hệ $c = 4$, $100a + 10b + 4 = 10$, $400a + 20b + 4 = 8$ được $a = -\dfrac{1}{25}$, $b = 1$, $c = 4$, hay $v_2(t) = -\dfrac{1}{25}t^2 + t + 4$.
+\item \textbf{c) Sai:} Xét hiệu $D(t) = v_1(t) - v_2(t) = -\dfrac{1}{500}(t - 10)(t^2 - 10t + 100)$, dương trên $[0; 10)$ và âm trên $(10; 20]$. Đặt $F(t) = s_A(t) - s_B(t) = \int_0^t D(u)\,\mathrm{d}u = -\dfrac{t^4}{2000} + \dfrac{t^3}{75} - \dfrac{t^2}{5} + 2t$.\\
+Ta có $S_1 = \int_0^{10} D(t)\,\mathrm{d}t = F(10) = \dfrac{25}{3}$ và $F(20) = -\dfrac{40}{3}$, suy ra $S_2 = \int_{10}^{20} (-D(t))\,\mathrm{d}t = F(10) - F(20) = \dfrac{65}{3}$.\\
+Tổng diện tích phần gạch chéo là $S_1 + S_2 = 30$, trong khi khoảng cách hai ca nô lúc $t = 20$ là $|F(20)| = |S_1 - S_2| = \dfrac{40}{3}\text{ m} \ne 30\text{ m}$.
+\item \textbf{d) Sai:} Trên $[0; 20]$, hàm $F(t)$ tăng từ $F(0) = 0$ lên $F(10) = \dfrac{25}{3}$ rồi giảm xuống $F(20) = -\dfrac{40}{3}$. Do đó khoảng cách $|F(t)|$ đạt giá trị lớn nhất bằng $\max\left\{\dfrac{25}{3}; \dfrac{40}{3}\right\} = \dfrac{40}{3}\text{ m}$ tại $t = 20$ giây, không phải $\dfrac{25}{3}\text{ m}$.
+\end{itemize}
+
+\loigiai{Câu II.4. a) Sai -- b) Đúng -- c) Đúng -- d) Sai}
+Ta có $y = 2 + \dfrac{3}{x - 1}$, $y' = -\dfrac{3}{(x - 1)^2} < 0$ với mọi $x \ne 1$. Hai tiệm cận là $x = 1$ và $y = 2$, giao điểm $I(1; 2)$.
+\begin{itemize}
+\item \textbf{a) Sai:} Hàm số nghịch biến trên từng khoảng $(-\infty; 1)$ và $(1; +\infty)$, không kết luận nghịch biến trên hợp $\mathbb{R} \setminus \{1\}$ (chẳng hạn $0 < 2$ nhưng $y(0) = -1 < 5 = y(2)$).
+\item \textbf{b) Đúng:} Giao điểm với $Oy$ là $M_0(0; -1)$, hệ số góc $y'(0) = -3$, tiếp tuyến $y = -3x - 1$ cắt $x = 1$ tại $A(1; -4)$ và cắt $y = 2$ tại $B(-1; 2)$. Tam giác $IAB$ vuông tại $I$ có $IA = 6$, $IB = 2$, diện tích $S = \dfrac{1}{2} \cdot 6 \cdot 2 = 6$.
+\item \textbf{c) Đúng:} Với $M\left(x; 2 + \dfrac{3}{x - 1}\right) \in (C)$, tổng khoảng cách đến hai tiệm cận là
+$$d_1 + d_2 = |x - 1| + \dfrac{3}{|x - 1|} \ge 2\sqrt{3},$$
+dấu bằng xảy ra khi $|x - 1| = \sqrt{3}$.
+\item \textbf{d) Sai:} Đặt $u = x - 1 \ne 0$, ta có $M\left(u + 1; 2 + \dfrac{3}{u}\right)$ và
+$$d(M, \Delta) = \dfrac{\left|(u + 1) + 3\left(2 + \dfrac{3}{u}\right) - 8\right|}{\sqrt{1^2 + 3^2}} = \dfrac{\left|u + \dfrac{9}{u} - 1\right|}{\sqrt{10}}.$$
+Nếu $u > 0$ thì $u + \dfrac{9}{u} \ge 6 \implies \left|u + \dfrac{9}{u} - 1\right| \ge 5$, đạt bằng $5$ tại $u = 3$ (tức $M_1(4; 3)$).\\
+Nếu $u < 0$ thì $u + \dfrac{9}{u} \le -6 \implies u + \dfrac{9}{u} - 1 \le -7 \implies \left|u + \dfrac{9}{u} - 1\right| \ge 7$, đạt bằng $7$ tại $u = -3$ (tức $M_2(-2; 1)$).\\
+Vì $\dfrac{5}{\sqrt{10}} < \dfrac{7}{\sqrt{10}}$ nên chỉ có \emph{duy nhất $1$ điểm} $M_1(4; 3)$ cho khoảng cách nhỏ nhất.
+\end{itemize}
+
+\loigiai{Câu III.1. Đáp án: 9,69}
+Mặt phẳng $(P): 2x - y + 2z - 6 = 0$ có vectơ pháp tuyến $\vec{n} = (2; -1; 2)$, $|\vec{n}| = 3$.\\
+Đường thẳng $d$ đi qua $B(10; 7; 2)$ và có vectơ chỉ phương $\vec{u} = (2; 2; -1)$ thỏa mãn $\vec{u} \cdot \vec{n} = 0$, nên $d \parallel (P)$.\\
+Thay tọa độ $A(6; 0; 6)$ và $B(10; 7; 2)$ vào vế trái của $(P)$ lần lượt được $18 > 0$ và $11 > 0$, nên $A$ và $d$ nằm cùng phía đối với $(P)$.\\
+Gọi $H$ là hình chiếu của $A$ lên $(P)$ và $A'$ là điểm đối xứng của $A$ qua $(P)$:
+$$H = A - \dfrac{18}{9}\vec{n} = (2; 2; 2) \implies A' = 2H - A = (-2; 4; -2).$$
+Do $A'$ và $d$ nằm khác phía đối với $(P)$, với mọi $M \in (P)$ và $N \in d$ ta có $AM + MN = A'M + MN \ge A'N \ge d(A', d)$. Dấu bằng xảy ra khi $N = N_0$ là hình chiếu của $A'$ lên $d$ và $M = M_0 = A'N_0 \cap (P)$.\\
+Ta có $\vec{A'B} = (12; 3; 4)$, $\vec{A'B} \cdot \vec{u} = 24 + 6 - 4 = 26$, $A'B^2 = 169$, $|\vec{u}|^2 = 9$. Suy ra
+$$d(A', d) = \sqrt{A'B^2 - \dfrac{(\vec{A'B} \cdot \vec{u})^2}{|\vec{u}|^2}} = \sqrt{169 - \dfrac{676}{9}} = \dfrac{\sqrt{845}}{3} = \dfrac{13\sqrt{5}}{3} \approx 9{,}69\text{ m}.$$
+
+\loigiai{Câu III.2. Đáp án: 256}
+Đặt $QM = x$ (km) với $0 \le x \le 17$, khi đó $NP = 17 - x$ (km).\\
+Độ dài hai đoạn đường dẫn là $AQ = \sqrt{x^2 + 25}$ và $PB = \sqrt{(17 - x)^2 + 144}$.\\
+Tổng chi phí (tỉ đồng) là hàm số
+$$C(x) = 5\sqrt{x^2 + 25} + 12\sqrt{(17 - x)^2 + 144} + 35, \quad x \in [0; 17].$$
+Đạo hàm cấp một và cấp hai:
+$$C'(x) = \dfrac{5x}{\sqrt{x^2 + 25}} - \dfrac{12(17 - x)}{\sqrt{(17 - x)^2 + 144}}, \qquad C''(x) = \dfrac{125}{(x^2 + 25)^{3/2}} + \dfrac{1728}{\big((17 - x)^2 + 144\big)^{3/2}} > 0.$$
+Vì $C'(x)$ đồng biến nghiêm ngặt trên $[0; 17]$ và $C'(12) = \dfrac{5 \cdot 12}{13} - \dfrac{12 \cdot 5}{13} = 0$, nên $x = 12$ là nghiệm duy nhất của $C'(x) = 0$ và là điểm cực tiểu duy nhất của $C(x)$ trên $[0; 17]$.\\
+Tổng chi phí thấp nhất là $C(12) = 5 \cdot 13 + 12 \cdot 13 + 35 = 65 + 156 + 35 = 256$ (tỉ đồng).
+
+\loigiai{Câu III.3. Đáp án: 2825}
+Khi gấp kín tấm bìa, đáy của lăng trụ lục giác đều có cạnh $a = \dfrac{36}{6} = 6\text{ cm}$.\\
+Diện tích đáy lục giác đều là $S_{\text{đáy}} = 6 \cdot \dfrac{a^2\sqrt{3}}{4} = 54\sqrt{3}\text{ cm}^2$.\\
+Khoảng cách từ tâm đáy lục giác đều đến trung điểm một cạnh đáy là $r = \dfrac{a\sqrt{3}}{2} = 3\sqrt{3}\text{ cm}$.\\
+Chiều cao của mỗi tam giác cân là $x$ (chính là trung đoạn của hình chóp lục giác đều) nên chiều cao mỗi hình chóp là $h_p = \sqrt{x^2 - r^2} = \sqrt{x^2 - 27}$, còn chiều cao phần thân lăng trụ là $h_0 = 40 - 2x$, với điều kiện $3\sqrt{3} < x < 20$.\\
+Thể tích chiếc đèn lồng là:
+$$V(x) = S_{\text{đáy}} h_0 + 2 \cdot \dfrac{1}{3} S_{\text{đáy}} h_p = 54\sqrt{3}\left(40 - 2x + \dfrac{2}{3}\sqrt{x^2 - 27}\right).$$
+Xét $f(x) = 40 - 2x + \dfrac{2}{3}\sqrt{x^2 - 27}$ trên $(3\sqrt{3}; 20)$:
+$$f'(x) = -2 + \dfrac{2x}{3\sqrt{x^2 - 27}} = 0 \iff \dfrac{x}{\sqrt{x^2 - 27}} = 3 \iff 8x^2 = 243 \iff x = \dfrac{9\sqrt{6}}{4} \in (3\sqrt{3}; 20).$$
+Vì $f'(x) > 0$ trên $\left(3\sqrt{3}; \dfrac{9\sqrt{6}}{4}\right)$ và $f'(x) < 0$ trên $\left(\dfrac{9\sqrt{6}}{4}; 20\right)$, hàm đạt cực đại duy nhất tại $x_0 = \dfrac{9\sqrt{6}}{4}$.\\
+Khi đó $\sqrt{x_0^2 - 27} = \dfrac{x_0}{3} = \dfrac{3\sqrt{6}}{4}$, nên $f(x_0) = 40 - 4\sqrt{6}$ và
+$$V_{\max} = 54\sqrt{3}(40 - 4\sqrt{6}) = 2160\sqrt{3} - 648\sqrt{2} \approx 2824{,}82 \approx 2825\text{ cm}^3.$$
+
+\loigiai{Câu III.4. Đáp án: 0,13}
+Gọi $x, y \in \mathbb{N}^*$ lần lượt là số máy dòng $A$ và dòng $B$. Ta có $7x + 11y = 5390 \iff 7x = 11(490 - y)$.\\
+Vì $\gcd(7, 11) = 1$ nên $x = 11k$ và $y = 490 - 7k$ với $k \in \mathbb{Z}$.\\
+Điều kiện $\dfrac{1}{2}y \le x \le 2y$ tương đương:
+$$\begin{cases} 22k \ge 490 - 7k \\ 11k \le 980 - 14k \end{cases} \iff \begin{cases} 29k \ge 490 \\ 25k \le 980 \end{cases} \iff \dfrac{490}{29} \le k \le \dfrac{980}{25} \iff 17 \le k \le 39.$$
+Với mọi $k \in \{17; 18; \dots; 39\}$ đều thỏa mãn $x \ge 1, y \ge 1$. Số phương án hợp lệ là $|\Omega| = 39 - 17 + 1 = 23$.\\
+Tổng số máy của hệ thống là $S = x + y = 490 + 4k = 9 \cdot 54 + 4(k + 1)$.\\
+Phương án đồng bộ khi và chỉ khi $S \vdots 9 \iff 4(k + 1) \vdots 9 \iff k + 1 \vdots 9 \iff k = 9m - 1$ ($m \in \mathbb{Z}$).\\
+Trong đoạn $[17; 39]$ có $3$ giá trị thỏa mãn là $k \in \{17; 26; 35\}$.\\
+Xác suất cần tìm là $P = \dfrac{3}{23} \approx 0{,}13$.
+
+\loigiai{Câu III.5. Đáp số 15}
+Đường thẳng $d$ có một vectơ chỉ phương $\vec{u} = (1;2;2)$ và phương trình tham số $x = t, y = -2 + 2t, z = 2t$.
+
+Gọi $K$ là hình chiếu vuông góc của $A(5;-4;4)$ lên $d$. Ta có $K(t;-2+2t;2t)$ và $\overrightarrow{AK} = (t-5; 2t+2; 2t-4)$. Từ $\overrightarrow{AK} \cdot \vec{u} = 0$ suy ra
+\[
+(t-5) + 2(2t+2) + 2(2t-4) = 0 \Leftrightarrow 9t - 9 = 0 \Leftrightarrow t = 1.
+\]
+Do đó $K(1;0;2)$ và $AK = \sqrt{(1-5)^2 + (0+4)^2 + (2-4)^2} = 6$.
+
+Vì $AH \perp (P)$ và $d \subset (P)$ nên $AH \perp d$. Kết hợp với $AK \perp d$, ta suy ra $d \perp (AHK)$, tức là $H$ luôn thuộc mặt phẳng $(\alpha)$ đi qua $K(1;0;2)$ và vuông góc với $d$:
+\[
+(\alpha): 1(x-1) + 2(y-0) + 2(z-2) = 0 \Leftrightarrow x + 2y + 2z - 5 = 0.
+\]
+Hơn nữa, do $K \in d \subset (P)$ và $AH \perp (P)$ nên $AH \perp HK$. Vậy $H$ luôn thuộc đường tròn $(C)$ nằm trong mặt phẳng $(\alpha)$, có đường kính $AK$, tâm $I(3;-2;3)$ là trung điểm $AK$ và bán kính $R = \frac{AK}{2} = 3$. Ngược lại, mọi điểm $H \in (C)$ đều đạt được (khi $H \equiv A$ chọn $(P) = (d, A)$; khi $H \equiv K$ chọn $(P)$ chứa $d$ có vectơ pháp tuyến $\overrightarrow{AK}$; khi $H \notin \{A, K\}$ chọn $(P) = (d, H)$).
+
+Gọi $B'$ là hình chiếu vuông góc của $B(11;8;7)$ lên $(\alpha)$. Ta có $B'(11+s; 8+2s; 7+2s) \in (\alpha)$ nên
+\[
+(11+s) + 2(8+2s) + 2(7+2s) - 5 = 0 \Leftrightarrow 9s + 36 = 0 \Leftrightarrow s = -4.
+\]
+Suy ra $B'(7;0;-1)$, $BB' = \sqrt{(-4)^2 + (-8)^2 + (-8)^2} = 12$\newline và $B'I = \sqrt{(3-7)^2 + (-2-0)^2 + (3+1)^2} = 6$.
+
+Vì $BB' \perp (\alpha)$ và $H \in (C) \subset (\alpha)$ nên
+\[
+BH = \sqrt{BB'^2 + B'H^2} \le \sqrt{BB'^2 + (B'I + R)^2} = \sqrt{12^2 + (6+3)^2} = \sqrt{225} = 15.
+\]
+Dấu bằng xảy ra khi $H$ là giao điểm của tia $B'I$ với $(C)$, tức là $H(1;-3;5)$ (ứng với mặt phẳng $(P): 4x - y - z - 2 = 0$ chứa $d$). Vậy giá trị lớn nhất của $BH$ là $15$.
+
+\loigiai{Câu III.6. Đáp án: 368}
+Gọi $q \in \mathbb{N}^*$ là số cây bán được và $p$ (nghìn đồng/cây) là giá bán mỗi cây ($p \ge 200$).\\
+Từ quy luật cầu tuyến tính, ta có $p = 400 - \dfrac{20}{25}(q - 200) = 560 - 0{,}8q$ (điều kiện $p \ge 200 \iff 1 \le q \le 450$).\\
+Lợi nhuận trước chi phí vận chuyển (nghìn đồng) là $G(q) = q(p - 160) = 400q - 0{,}8q^2$.\\
+Hàm $G(q)$ đồng biến trên $[1; 250]$, đạt giá trị lớn nhất $G(250) = 50\,000$ tại $q = 250$ và nghịch biến trên $[250; 450]$.\\
+Gọi $k \in \mathbb{N}^*$ là số chuyến xe cần thuê, khi đó $40(k - 1) < q \le 40k$. Xét lợi nhuận ròng $L(q) = G(q) - C_{\text{xe}}(k)$ theo từng trường hợp của $k$:
+\begin{itemize}
+\item Với $1 \le k \le 5$: do $40k \le 200 < 250$, trên mỗi khoảng $(40(k - 1); 40k]$ hàm $G(q)$ đạt cực đại tại $q = 40k$, cho lợi nhuận:
+$$h_1(k) = G(40k) - 4800k = 16000k - 1280k^2 - 4800k = -1280k^2 + 11200k.$$
+Đỉnh parabol tại $k = \dfrac{11200}{2560} = 4{,}375$, so sánh $h_1(4) = 24\,320$ và $h_1(5) = 24\,000$, nên giá trị lớn nhất ở nhóm này là $24\,320$ nghìn đồng (tại $k = 4$, $q = 160$).
+\item Với $k = 6$ ($200 < q \le 240$): cước phí giảm còn $4000$ nghìn đồng/chuyến, $G(q)$ đồng biến trên $(200; 240]$ nên lợi nhuận lớn nhất đạt tại $q = 240$:
+$$L(240) = G(240) - 6 \cdot 4000 = 49\,920 - 24\,000 = 25\,920\text{ nghìn đồng}.$$
+\item Với $k = 7$ ($240 < q \le 280$): $G(q)$ đạt lớn nhất tại $q = 250$, cho $L(250) = 50\,000 - 7 \cdot 4000 = 22\,000$ nghìn đồng.
+\item Với $k \ge 8$: $G(q) < 50\,000$ và $C_{\text{xe}}(k) \ge 8 \cdot 4000 = 32\,000$ nên $L(q) < 18\,000$ nghìn đồng.
+\end{itemize}
+Vậy lợi nhuận lớn nhất đạt $25{,}92$ triệu đồng khi bán $q = 240$ cây, tương ứng giá bán $p = 560 - 0{,}8 \cdot 240 = 368$ nghìn đồng/cây.
+\end{document}
